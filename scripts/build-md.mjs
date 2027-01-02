@@ -701,6 +701,8 @@ function writeReadme() {
   out += '- **[Question Bank — ' + counts.quiz + ' questions](md/' + QB_NAME + ')** — all questions by subject and topic, with answers and explanations.\n';
   out += '- **[Flashcards — ' + counts.cards + ' cards](md/' + FC_NAME + ')** — active-recall cards by subject and topic.\n';
   out += '- **[Topper Playbook](md/RRB-NTPC-Topper-Playbook.md)** — 13 research sources, 10 principles, resources, current-affairs workflow and mock-test system.\n\n';
+  out += '## After 5 January — government job roadmap\n\n';
+  out += '- **[Government Job Roadmap — every exam family](md/career/README.md)** — Railways, SSC, UPSC, banking, Maharashtra state, GATE/PSU, defence and postal exams; official portals; your first eligible attempt in each; certificates and the study plan from 6 Jan 2027.\n\n';
   out += '## How every chapter works\n\n';
   out += '- **Concept from zero → worked examples → traps and memory tricks → Remember this.**\n';
   out += '- **Chapter practice** — questions from that chapter only. **Answer + How to solve** follows each question in step-by-step detail.\n';

@@ -21,6 +21,10 @@
 - **[Flashcards — 195 cards](md/RRB-NTPC-Flashcards-195.md)** — active-recall cards by subject and topic.
 - **[Topper Playbook](md/RRB-NTPC-Topper-Playbook.md)** — 13 research sources, 10 principles, resources, current-affairs workflow and mock-test system.
 
+## After 5 January — government job roadmap
+
+- **[Government Job Roadmap — every exam family](md/career/README.md)** — Railways, SSC, UPSC, banking, Maharashtra state, GATE/PSU, defence and postal exams; official portals; your first eligible attempt in each; certificates and the study plan from 6 Jan 2027.
+
 ## How every chapter works
 
 - **Concept from zero → worked examples → traps and memory tricks → Remember this.**
