@@ -671,4 +671,4 @@ Active-recall cards from the app, grouped by subject and topic. **Maths 42 · Re
 
 ---
 
-**See also:** [Question Bank](RRB-NTPC-Question-Bank-178.md) · [Last 24 Hours Revision](RRB-NTPC-Last-24-Hours-Revision.md) · [All files](README.md)
+**See also:** [Question Bank](RRB-NTPC-Question-Bank-312.md) · [Last 24 Hours Revision](RRB-NTPC-Last-24-Hours-Revision.md) · [All files](README.md)

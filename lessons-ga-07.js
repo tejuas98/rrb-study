@@ -8,7 +8,7 @@
     title: "Chemistry: bonds, reactions & everyday chemicals",
     subtitle: "Atomic structure, periodic table, acids–bases, metals and the channel's flagged laws.",
     read: 11,
-    intro: "Chemistry questions in NTPC usually test one clear fact: which bond is formed, what is the chemical name or formula of a common substance, what happens when an acid meets a base, or who gave a particular law. Learn the tables and formulas here; you do not need long reaction mechanisms for 5 January.",
+    intro: "Chemistry questions in NTPC usually test one clear fact: which bond is formed, what is the chemical name or formula of a common substance, what happens when an acid meets a base, or who gave a particular law. Learn the tables and formulas here; you do not need long reaction mechanisms for CBT-1.",
     sections: [
       {
         h: "1 · Matter, atom & the periodic table",

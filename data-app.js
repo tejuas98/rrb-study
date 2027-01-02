@@ -5,7 +5,7 @@ window.NTPC = {
     tagline: "Zero to selected.",
     examName: "RRB NTPC UG CBT-1",
     examDate: "2027-01-05T00:00:00+05:30",
-    examDateLabel: "Tuesday, 5 January 2027",
+    examDateLabel: "CBT-1 · CEN 07/2026",
     version: "1.0",
     built: "1 January 2027"
   },
@@ -13,15 +13,15 @@ window.NTPC = {
   tracks: {
     sprint: {
       id: "sprint",
-      label: "Sprint · 5 Jan",
+      label: "Sprint",
       short: "Sprint",
       title: "4-Day Sprint",
-      subtitle: "Maximise sure marks for Tuesday, 5 January 2027.",
+      subtitle: "Maximise sure marks with a ruthless four-day plan.",
       description: "A ruthless zero-base plan: high-yield only, no blind guesses, and enough revision loops to make the easy 50–60% of the paper stick."
     },
     full: {
       id: "full",
-      label: "Full Prep · 2027",
+      label: "Full Prep",
       short: "Full Prep",
       title: "Full Prep: Zero to Top",
       subtitle: "The complete system for the next NTPC UG attempt.",
@@ -35,8 +35,7 @@ window.NTPC = {
       days: [
         {
           id: "day1",
-          date: "2027-01-01",
-          label: "Day 1 · Fri 1 Jan",
+          label: "Day 1 · Start here",
           short: "Day 1",
           title: "Foundations: Percentage + Reasoning basics",
           focus: "Start where marks are cheapest: percentage, one-line reasoning and art & culture.",
@@ -52,8 +51,7 @@ window.NTPC = {
         },
         {
           id: "day2",
-          date: "2027-01-02",
-          label: "Day 2 · Sat 2 Jan",
+          label: "Day 2 · Build",
           short: "Day 2",
           title: "Arithmetic marks + diagram reasoning",
           focus: "Profit–loss, interest, blood relations, directions and ranking are repeatable marks.",
@@ -70,8 +68,7 @@ window.NTPC = {
         },
         {
           id: "day3",
-          date: "2027-01-03",
-          label: "Day 3 · Sun 3 Jan",
+          label: "Day 3 · Mock #1",
           short: "Day 3",
           title: "Mock #1: find your 45 sure marks",
           focus: "Mixed practice, mensuration formulas, remaining GA and a full 90-minute mock.",
@@ -88,8 +85,7 @@ window.NTPC = {
         },
         {
           id: "day4",
-          date: "2027-01-04",
-          label: "Day 4 · Mon 4 Jan",
+          label: "Day 4 · Revision + Mock #2",
           short: "Day 4",
           title: "No new topics — revision + Mock #2",
           focus: "Convert what you know into marks. Protect your sleep and your confidence.",
@@ -139,7 +135,7 @@ window.NTPC = {
     },
 
     full: {
-      intro: "For the next NTPC UG cycle. The exact exam month is unknown, so this roadmap is built in phases from your current date; slide the final phases when the official CEN is released. The goal is not 'finish books' — it is score, speed and accuracy on a full-length exam.",
+      intro: "For your next NTPC UG attempt. The exact exam month is unknown, so this roadmap is built in flexible phases; stretch or compress them to suit your own start date and the official CEN when it is released. The goal is not 'finish books' — it is score, speed and accuracy on a full-length exam.",
       principles: [
         "One book / one playlist per subject. Revise the same limited material multiple times.",
         "Concepts first, then chapter-wise PYQs, then timed sectionals, then full mocks. Analysis is part of the study, not an optional extra.",
@@ -150,10 +146,10 @@ window.NTPC = {
       ],
       phases: [
         {
-          id: "f0", when: "6–12 Jan 2027", name: "Phase 0 · Reset & diagnose",
+          id: "f0", when: "7–10 days", name: "Phase 0 · Reset & diagnose",
           goal: "Close the exam chapter, restart your routine, and find your real starting level.",
           focus: [
-            "Take 2–3 days of genuine rest after 5 January — no guilt, no books.",
+            "Take 2–3 days of genuine rest before starting — no guilt, no books.",
             "Take one baseline mock or the 30-Q self-test in this app. Record the score honestly.",
             "Set up: one notebook per subject, an error log, a current-affairs notebook, and a fixed study place.",
             "Pick one source per subject from the Library. Delete the rest of the PDF collection from your home screen."
@@ -161,7 +157,7 @@ window.NTPC = {
           milestones: ["Baseline score recorded", "Notebooks and folders set up", "One source per subject chosen"]
         },
         {
-          id: "f1", when: "13 Jan – 31 Mar 2027 (11 weeks)", name: "Phase 1 · Foundation from zero",
+          id: "f1", when: "Next 10–12 weeks", name: "Phase 1 · Foundation from zero",
           goal: "Build the basic language of Maths, Reasoning and GA. No timed pressure yet.",
           focus: [
             "Maths: 2 chapters per week (Percentage, P&L, SI/CI, Ratio-Average, Time-Work, Speed, Number System, Mensuration, DI basics) + 30–40 questions per chapter.",
@@ -173,7 +169,7 @@ window.NTPC = {
           milestones: ["Core Maths arithmetic completed", "Core Reasoning topics completed", "First static-GK pass completed"]
         },
         {
-          id: "f2", when: "Apr – May 2027 (8 weeks)", name: "Phase 2 · Build with PYQs",
+          id: "f2", when: "Next 8 weeks", name: "Phase 2 · Build with PYQs",
           goal: "Convert concepts into exam-style question recognition using previous-year questions.",
           focus: [
             "Finish remaining syllabus chapters: geometry, trigonometry basics, DI, puzzles, non-verbal reasoning, remaining science/geography/economy.",
@@ -185,7 +181,7 @@ window.NTPC = {
           milestones: ["Topic-wise PYQs completed for core chapters", "1 full mock per week started", "Error log has at least 50 analysed entries"]
         },
         {
-          id: "f3", when: "Jun – Jul 2027 (8 weeks)", name: "Phase 3 · Speed & exam temperament",
+          id: "f3", when: "Next 8 weeks", name: "Phase 3 · Speed & exam temperament",
           goal: "Increase timed accuracy and learn which questions to skip under pressure.",
           focus: [
             "2 full-length mocks per week (CBT-1 pattern) + 1 sectional for your weakest area.",
@@ -197,7 +193,7 @@ window.NTPC = {
           milestones: ["Last 5 mock scores show stable accuracy", "Average time per section planned", "2 complete CA months revised"]
         },
         {
-          id: "f4", when: "Aug – Sep 2027 (8 weeks)", name: "Phase 4 · Exam mode",
+          id: "f4", when: "Next 8 weeks", name: "Phase 4 · Exam mode",
           goal: "Think only in exam questions. Close weak-but-high-yield gaps.",
           focus: [
             "2–3 full mocks per week; every mock must be followed by a written analysis.",
@@ -383,15 +379,15 @@ window.NTPC = {
           "Advice: NTPC has more current-affairs weight; add it to your preparation rather than relying only on SSC-style GS.",
           "Keep one CA source and revise it repeatedly."
         ],
-        steal: "Every day, 20–30 minutes of current affairs. In the last 4 days, use the verified 2026 CA lesson and the monthly capsule."
+        steal: "Every day, 20–30 minutes of current affairs — one source and one monthly capsule, revised repeatedly."
       },
       {
         id: "web-adda-pattern", type: "Coaching · exam pattern", source: "Adda247", date: "23 Oct 2026", url: "https://www.adda247.com/jobs/rrb-ntpc-exam-pattern/",
         title: "RRB NTPC 2026 exam pattern: CBT-1, CBT-2, qualifying marks",
         takeaway: "CBT-1 has 40 GA + 30 Maths + 30 Reasoning in 90 minutes. CBT-2 (120 Qs, 90 min) has 50 GA + 35 Maths + 35 Reasoning. Both have −1/3 negative marking.",
         points: [
-          "CBT-1 is qualifying; its normalized score shortlists roughly 20× vacancies for CBT-2. So a strong CBT-1 helps your next stage.",
-          "CBT-2 is both screening and scoring — its marks enter the final merit list.",
+          "CBT-1 is screening in nature: its normalized score is used to shortlist candidates at 15 times the community-wise vacancies for CBT-2 (Para 13.2). A strong CBT-1 gets you to the next stage — that is all.",
+          "CBT-2 is the scoring stage: its normalized score decides the 1:1 shortlist for Document Verification and empanelment (Para 13.2.3). The CBT-1 score is not carried into the final merit.",
           "Minimum qualifying: 40% General/EWS, 30% OBC/SC, 25% ST. Qualifying is not the same as the shortlisting cutoff.",
           "For CEN 07/2026 UG, the typing skill test was dispensed with. Re-check the next CEN; rules can change."
         ],
@@ -438,10 +434,10 @@ window.NTPC = {
         takeaway: "Resource collections save search time, but collecting files is not studying. Pick one item and finish it.",
         points: [
           "Contains timelines, exam lists, notes and PDFs across many exams.",
-          "Large repositories are 100+ MB — not a 4-day resource and not something to scroll instead of solving questions.",
-          "Use it after this exam only when you need a specific book/notes source."
+          "Large repositories are 100+ MB — use them only when you need a specific book or notes source, never as a substitute for solving questions.",
+          "Use it when you need a specific book or notes source."
         ],
-        steal: "After 5 Jan, pick at most one Maths, one Reasoning and one GA resource from the Library and close the rest."
+        steal: "Pick at most one Maths, one Reasoning and one GA resource from the Library and close the rest."
       },
       {
         id: "gh-pyq", type: "GitHub · PYQ collection", source: "Urten/indian_govt_exam", date: "archived", url: "https://github.com/Urten/indian_govt_exam",

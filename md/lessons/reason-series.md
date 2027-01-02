@@ -2,7 +2,7 @@
 
 > Check differences first; then ratios, squares and alternating patterns.
 
-**Subject:** Reasoning · **Chapter 2 of 8** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
+**Subject:** Reasoning · **Chapter 2 of 16** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
 
 A series is a sequence with a hidden rule. Most NTPC series use only five rules: add a changing number, multiply, squares/cubes, primes, or alternate between two series. If you check in the right order, you will not waste 60 seconds guessing.
 
@@ -75,22 +75,22 @@ You may see a mixed string like `5 R T 7 # A 9 & K 2` followed by "How many numb
 
 ### Q1. Find the next number: 2, 6, 12, 20, 30, ?
 
-- **A.** 36
-- **B.** 40
-- **C.** 42
+- **A.** 42
+- **B.** 36
+- **C.** 40
 - **D.** 44
 
-**Answer: C — 42**
+**Answer: A — 42**
 **How to solve:** Differences are +4, +6, +8, +10 — increasing by 2 each time. Next difference = +12, so 30 + 12 = 42. (Pattern: n(n+1): 1×2, 2×3, 3×4, 4×5, 5×6, 6×7 = 42.)
 
 ### Q2. Find the next number: 3, 7, 15, 31, ?
 
-- **A.** 47
-- **B.** 61
-- **C.** 63
+- **A.** 63
+- **B.** 47
+- **C.** 61
 - **D.** 65
 
-**Answer: C — 63**
+**Answer: A — 63**
 **How to solve:** Each term is 2 × previous + 1: 3×2+1=7, 7×2+1=15, 15×2+1=31. Next = 31×2+1 = 63. (Differences 4, 8, 16, 32 double each time.)
 
 ### Q3. Find the next number: 5, 11, 23, 47, ?
@@ -105,32 +105,32 @@ You may see a mixed string like `5 R T 7 # A 9 & K 2` followed by "How many numb
 
 ### Q4. Find the next letter: A, C, F, J, O, ?
 
-- **A.** P
-- **B.** Q
-- **C.** T
-- **D.** U
+- **A.** U
+- **B.** P
+- **C.** Q
+- **D.** T
 
-**Answer: D — U**
+**Answer: A — U**
 **How to solve:** Positions: A=1, C=3, F=6, J=10, O=15. Differences are +2, +3, +4, +5; next is +6 → 15 + 6 = 21 = U.
 
 ### Q5. Find the next term: AZ, BY, CX, ?
 
 - **A.** DV
-- **B.** DW
-- **C.** EW
-- **D.** DX
+- **B.** EW
+- **C.** DX
+- **D.** DW
 
-**Answer: B — DW**
+**Answer: D — DW**
 **How to solve:** First letters move forward A, B, C, D; second letters move backward Z, Y, X, W. So the next term is DW.
 
 ### Q6. Find the missing number: (2, 5, 10), (3, 4, 12), (5, 6, ?)
 
 - **A.** 25
-- **B.** 30
-- **C.** 35
-- **D.** 36
+- **B.** 35
+- **C.** 36
+- **D.** 30
 
-**Answer: B — 30**
+**Answer: D — 30**
 **How to solve:** In each pair, the third number is the product of the first two: 2 × 5 = 10, 3 × 4 = 12. So 5 × 6 = 30.
 
 ---

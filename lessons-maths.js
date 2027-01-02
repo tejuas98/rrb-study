@@ -490,7 +490,7 @@ Then multiplication: 2 × 2 = 4 → 12 + 4 − 4 = <strong>12</strong>.<br>
     title: "Mensuration, mean & easy DI",
     subtitle: "Formula recall + one careful look at units = direct marks.",
     read: 9,
-    intro: "Mensuration questions rarely hide the formula — they test whether you remember it and whether you convert units. Learn the formulas below, do one example per shape, and do not go into proofs before 5 January.",
+    intro: "Mensuration questions rarely hide the formula — they test whether you remember it and whether you convert units. Learn the formulas below, do one example per shape, and do not spend time on proofs while practising.",
     sections: [
       {
         h: "1 · 2D shapes",
@@ -569,9 +569,9 @@ Then multiplication: 2 × 2 = 4 → 12 + 4 − 4 = <strong>12</strong>.<br>
     subject: "Maths",
     mustSprint: false,
     title: "Full Prep: algebra, geometry, trigonometry & probability",
-    subtitle: "The chapters to learn after 5 January — with the formulas you will reuse.",
+    subtitle: "The extra chapters to master in Full Prep — with the formulas you will reuse.",
     read: 11,
-    intro: "Do not try to cram this lesson before 5 January. It is your map for the next cycle: the extra chapters that appear in NTPC Maths but were ruthlessly skipped in the 4-day sprint. Learn each one slowly in Full Prep Phase 1–2.",
+    intro: "This lesson maps the extra chapters that appear in NTPC Maths but are easy to skip when time is short. Learn each one slowly in Full Prep Phase 1–2 — no cramming.",
     sections: [
       {
         h: "1 · Algebra",
@@ -633,6 +633,626 @@ tan 30° = height/distance → 1/√3 = 30/d → d = 30√3 ≈ <strong>51.96 m<
       "Probability = favourable/total. nCr for selection, nPr for arrangement.",
       "Alligation ratio = (q − m) : (m − p).",
       "Full Prep: one chapter per week + 30–40 questions + PYQs. Do not just read."
+    ]
+  }
+,
+
+  {
+    id: "maths-decimals-fractions",
+    track: "full",
+    subject: "Maths",
+    mustSprint: false,
+    title: "Decimals & fractions from zero",
+    subtitle: "Place value, decimal operations, fraction types and comparison — the base of every calculation.",
+    read: 11,
+    intro: "Decimals and fractions are two ways of writing the same idea: parts of a whole. A decimal uses place value (0.5 means five tenths); a fraction uses a numerator and denominator (1/2 means one part out of two equal parts). If you can line up decimal points, convert between decimals and fractions, and compare fractions correctly, chapters like percentage, profit & loss, ratio, interest and mensuration become much easier. Work through every example with a pen — do not just read.",
+    sections: [
+      {
+        h: "1 · Decimal place value",
+        body: `<p>A decimal point separates the whole part from the fractional part. Each place to the right of the point is one-tenth of the place before it:</p>
+<table>
+<thead><tr><th>Place</th><th>Thousands</th><th>Hundreds</th><th>Tens</th><th>Ones</th><th>.</th><th>Tenths</th><th>Hundredths</th><th>Thousandths</th></tr></thead>
+<tbody><tr><td>Value</td><td>1000</td><td>100</td><td>10</td><td>1</td><td>.</td><td>1/10 = 0.1</td><td>1/100 = 0.01</td><td>1/1000 = 0.001</td></tr></tbody>
+</table>
+<p>So <strong>47.285</strong> means 40 + 7 + 2/10 + 8/100 + 5/1000. The digit 2 is in the tenths place, 8 in the hundredths place, and 5 in the thousandths place.</p>
+<p><strong>Annexing zeros:</strong> adding a zero at the end of a decimal does not change its value: 0.5 = 0.50 = 0.500. This is useful when comparing or subtracting.</p>
+<p><strong>Comparing decimals:</strong> write both numbers with the same number of decimal places (or line up the decimal points) and compare from left to right, just like whole numbers.</p>
+<div class="example"><strong>Example 1.</strong> Compare 0.7 and 0.65.<br>
+Write 0.7 as 0.70. Compare tenths: 7 &gt; 6, so <strong>0.7 &gt; 0.65</strong>.<br>
+<strong>Example 2.</strong> Arrange in increasing order: 0.5, 0.05, 0.55, 0.505.<br>
+Write with three decimal places: 0.500, 0.050, 0.550, 0.505.<br>
+Smallest is 0.050 → 0.05; then 0.500 → 0.5; then 0.505; largest 0.550 → 0.55.<br>
+Answer: <strong>0.05 &lt; 0.5 &lt; 0.505 &lt; 0.55</strong>.</div>
+<div class="trap"><strong>Trap:</strong> 0.7 is <em>not</em> smaller than 0.65 just because 65 looks bigger. A longer decimal is not automatically larger; 0.65 has only 65 hundredths, while 0.7 is 70 hundredths.</div>`
+      },
+      {
+        h: "2 · Converting between decimals and fractions",
+        body: `<p><strong>Decimal → fraction:</strong> count the digits after the decimal point. If there are 1, 2, 3 digits, put 10, 100, 1000 in the denominator, then simplify.</p>
+<div class="example"><strong>Example 3.</strong> 0.7 = 7/10.<br>
+<strong>Example 4.</strong> 0.125 = 125/1000. Divide numerator and denominator by 125 → <strong>1/8</strong>.<br>
+<strong>Example 5.</strong> 2.75 = 275/100 = 11/4 = 2¾.</div>
+<p><strong>Fraction → decimal:</strong> divide the numerator by the denominator. Many exam fractions give terminating decimals; some repeat.</p>
+<table>
+<thead><tr><th>Fraction</th><th>Decimal</th><th>Fraction</th><th>Decimal</th></tr></thead>
+<tbody>
+<tr><td>1/2</td><td>0.5</td><td>1/3</td><td>0.333… = 0.3̄</td></tr>
+<tr><td>1/4</td><td>0.25</td><td>2/3</td><td>0.666… = 0.6̄</td></tr>
+<tr><td>3/4</td><td>0.75</td><td>1/6</td><td>0.1666… = 0.16̄</td></tr>
+<tr><td>1/5</td><td>0.2</td><td>1/7</td><td>0.142857142857…</td></tr>
+<tr><td>1/8</td><td>0.125</td><td>1/9</td><td>0.111… = 0.1̄</td></tr>
+<tr><td>3/8</td><td>0.375</td><td>1/11</td><td>0.0909… = 0.09̄</td></tr>
+</tbody>
+</table>
+<div class="example"><strong>Example 6.</strong> Write 7/20 as a decimal.<br>
+Multiply numerator and denominator by 5: 7/20 = 35/100 = <strong>0.35</strong>.<br>
+<strong>Example 7.</strong> Write 5/6 as a decimal.<br>
+5 ÷ 6 = 0.8333… (the 3 repeats).<br>
+<strong>Example 8.</strong> Which is greater: 3/8 or 0.4?<br>
+3/8 = 0.375; 0.375 &lt; 0.400 → <strong>0.4 is greater</strong>.</div>`
+      },
+      {
+        h: "3 · Decimal arithmetic without mistakes",
+        body: `<p><strong>Addition and subtraction:</strong> line up the decimal points, fill missing places with zeros, then add or subtract normally.</p>
+<p><strong>Multiplication:</strong> ignore the decimal points and multiply as whole numbers. Count the total digits after the decimal point in both numbers; put the decimal point that many places from the right in the answer.</p>
+<p><strong>Division:</strong> make the divisor a whole number by shifting the decimal point the same number of places in both the divisor and the dividend, then divide.</p>
+<p><strong>Multiply/divide by 10, 100, 1000:</strong> move the decimal point right for multiplication, left for division. For ×10 move 1 place, ×100 move 2 places, ×1000 move 3 places. Divide by 1000? Move 3 places left: 4.5 ÷ 1000 = 0.0045.</p>
+<div class="example"><strong>Example 9.</strong> 14.6 + 7.85 = ?<br>
+Write 14.60 + 7.85. Add: 14.60 + 7.85 = <strong>22.45</strong>.<br>
+<strong>Example 10.</strong> 20.5 − 8.75 = ?<br>
+20.50 − 8.75 = <strong>11.75</strong>.<br>
+<strong>Example 11.</strong> 0.25 × 0.4 = ?<br>
+25 × 4 = 100. There are 2 + 1 = 3 decimal places in the question → 0.100 = <strong>0.1</strong>.<br>
+<strong>Example 12.</strong> 7.2 ÷ 0.08 = ?<br>
+Shift 2 places: 720 ÷ 8 = <strong>90</strong>.<br>
+<strong>Example 13 (BODMAS).</strong> 4.5 + 3.2 × 0.5.<br>
+Multiplication first: 3.2 × 0.5 = 1.6. Then 4.5 + 1.6 = <strong>6.1</strong>.</div>
+<div class="trap"><strong>Trap:</strong> 0.5 × 0.2 = 0.1, not 1.0 (1 decimal place + 1 decimal place = 2 decimal places: 10/100 = 0.1). And 3.6 ÷ 0.4 = 36 ÷ 4 = 9, not 0.9. Shifting the decimal in the divisor is the step most students skip.</div>`
+      },
+      {
+        h: "4 · Fractions: meaning, types and equivalence",
+        body: `<p>A fraction <code>a/b</code> has numerator <em>a</em> (parts taken) and denominator <em>b</em> (equal parts in the whole). The denominator can never be zero.</p>
+<ul>
+<li><strong>Proper fraction:</strong> numerator &lt; denominator (3/5). Value less than 1.</li>
+<li><strong>Improper fraction:</strong> numerator ≥ denominator (7/4). Value 1 or more.</li>
+<li><strong>Mixed number:</strong> whole number + proper fraction (1¾). Convert to improper: multiply whole × denominator + numerator → 1¾ = (4+3)/4 = 7/4.</li>
+<li><strong>Equivalent fractions:</strong> multiply or divide numerator and denominator by the same non-zero number (2/3 = 4/6 = 6/9).</li>
+<li><strong>Simplest form:</strong> divide numerator and denominator by their HCF.</li>
+</ul>
+<div class="example"><strong>Example 14.</strong> Simplify 42/56.<br>
+HCF of 42 and 56 is 14. 42 ÷ 14 = 3; 56 ÷ 14 = 4 → <strong>3/4</strong>.<br>
+<strong>Example 15.</strong> Convert 3⅖ to an improper fraction: (3 × 5 + 2)/5 = <strong>17/5</strong>.<br>
+Convert 19/6 to a mixed number: 19 ÷ 6 = 3 remainder 1 → <strong>3⅙</strong>.</div>
+<p><strong>Comparing fractions:</strong> if denominators are the same, the larger numerator gives the larger fraction. If denominators are different, either make them equal (LCM) or cross-multiply: compare <code>a/b</code> and <code>c/d</code> by comparing <strong>a × d</strong> with <strong>b × c</strong>.</p>
+<div class="example"><strong>Example 16.</strong> Compare 3/5 and 5/8.<br>
+Cross-multiply: 3 × 8 = 24; 5 × 5 = 25. Since 24 &lt; 25, <strong>3/5 &lt; 5/8</strong>.<br>
+<strong>Example 17.</strong> Arrange 2/3, 3/4, 5/6, 7/12 in increasing order.<br>
+LCM of denominators 3, 4, 6, 12 is 12. Convert: 8/12, 9/12, 10/12, 7/12.<br>
+Order: 7/12 &lt; 8/12 &lt; 9/12 &lt; 10/12 → <strong>7/12 &lt; 2/3 &lt; 3/4 &lt; 5/6</strong>.</div>`
+      },
+      {
+        h: "5 · Fraction operations step by step",
+        body: `<p><strong>Addition and subtraction:</strong> find the LCM of the denominators, convert each fraction to that denominator, then add or subtract numerators. Convert mixed numbers to improper fractions first.</p>
+<p><strong>Multiplication:</strong> multiply numerators together and denominators together. Cancel common factors before multiplying to keep numbers small.</p>
+<p><strong>Division:</strong> divide by a fraction = multiply by its reciprocal (flip the second fraction).</p>
+<div class="example"><strong>Example 18.</strong> 2/3 + 1/4.<br>
+LCM of 3 and 4 is 12. 2/3 = 8/12; 1/4 = 3/12. Sum = 8/12 + 3/12 = <strong>11/12</strong>.<br>
+<strong>Example 19.</strong> 5/6 − 3/8.<br>
+LCM of 6 and 8 is 24. 5/6 = 20/24; 3/8 = 9/24. Difference = <strong>11/24</strong>.<br>
+<strong>Example 20.</strong> 3/4 × 8/9.<br>
+(3 × 8)/(4 × 9) = 24/36 = 2/3. Or cancel: 3 with 9 → 1/3; 8 with 4 → 2/1; multiply → <strong>2/3</strong>.<br>
+<strong>Example 21.</strong> 2/5 ÷ 4/15.<br>
+2/5 × 15/4 = (2 × 15)/(5 × 4) = 30/20 = <strong>3/2 = 1½</strong>.<br>
+<strong>Example 22.</strong> 2½ + 1⅔.<br>
+5/2 + 5/3; LCM 6 → 15/6 + 10/6 = 25/6 = <strong>4⅙</strong>.</div>
+<div class="callout"><strong>Rule to remember:</strong> dividing by a fraction smaller than 1 makes the answer <em>larger</em> (2/5 ÷ 4/15 = 1.5 &gt; 0.4). Multiplying by a fraction smaller than 1 makes the answer <em>smaller</em>. This helps you check whether your answer is reasonable.</div>`
+      },
+      {
+        h: "6 · Mixed forms, estimation and exam traps",
+        body: `<p>In an exam question, the same quantity may be given as a fraction in one line and a decimal in the next. Convert everything to one form before comparing or calculating. Usually decimals are easiest for addition, subtraction and money; fractions are faster for multiplication, division and percentages.</p>
+<div class="example"><strong>Example 23.</strong> Which is largest: 3/5, 0.65, 7/10, 0.6?<br>
+Convert to decimals: 3/5 = 0.6; 0.65; 7/10 = 0.7; 0.6. Largest = <strong>7/10 (0.7)</strong>.<br>
+<strong>Example 24.</strong> A shop gives 1/4 off a ₹1,200 shirt. What do you pay?<br>
+Discount = 1/4 × 1200 = 300; pay = 1200 − 300 = <strong>₹900</strong>. (Or pay 3/4 × 1200 = 900.)</div>
+<div class="trap"><strong>Trap list:</strong> (1) <strong>0.5% is not 0.5</strong> — 0.5% = 0.5/100 = 0.005. (2) <strong>1/2% = 0.5% = 0.005</strong>, not 50%. (3) Cross-multiplication only compares fractions; do not add by cross-multiplying. (4) When subtracting decimals, align the points, not the last digits. (5) In 1/2 + 1/3, the answer is 5/6, not 2/5. (6) A mixed number like 2½ means 2 + 1/2, not 2 × 1/2.</div>`
+      },
+      {
+        h: "7 · A repeatable method for word problems",
+        body: `<ol>
+<li><strong>Read and identify the quantities:</strong> what is the whole, what part is taken, or what operation is described?</li>
+<li><strong>Convert to one form:</strong> decimals for money/length/weight addition; fractions for "part of a whole" multiplication.</li>
+<li><strong>Estimate first:</strong> is the answer more or less than the original? If a fraction less than 1 is taken, the remaining part is smaller.</li>
+<li><strong>Calculate carefully</strong> with the decimal point or LCM written down.</li>
+<li><strong>Check units and reasonableness:</strong> pieces, rupees, kg, metres, remaining quantity.</li>
+</ol>
+<div class="example"><strong>Example 25.</strong> A 2.4 m ribbon is cut into pieces of 0.15 m each. How many pieces are made?<br>
+Number = 2.4 ÷ 0.15. Shift 2 places: 240 ÷ 15 = <strong>16 pieces</strong>.<br>
+<strong>Example 26.</strong> Ravi spent 3/8 of ₹4,800 on books. How much money is left?<br>
+Spent = 3/8 × 4800 = 3 × 600 = ₹1,800. Left = 4800 − 1800 = <strong>₹3,000</strong>.<br>
+<strong>Example 27.</strong> A tank is 2/5 full. After adding 12 litres it becomes 3/4 full. What is the capacity of the tank?<br>
+Difference = 3/4 − 2/5 = 15/20 − 8/20 = 7/20. So 7/20 of capacity = 12 litres.<br>
+Capacity = 12 × 20/7 = 240/7 ≈ 34.29 litres. (Check: 7/20 = 0.35; 12 ÷ 0.35 ≈ 34.29.)</div>`
+      }
+    ],
+    takeaways: [
+      "Decimal places: tenths 0.1, hundredths 0.01, thousandths 0.001. Add trailing zeros to compare.",
+      "Decimal → fraction: count decimal places and put 10/100/1000; simplify. Fraction → decimal: divide numerator by denominator.",
+      "Add/subtract decimals: align decimal points. Multiply: count total decimal places. Divide: shift decimal in divisor and dividend.",
+      "Proper < 1, improper ≥ 1, mixed = whole + fraction. Improper = (whole × denominator + numerator)/denominator.",
+      "Compare fractions by cross-multiplication: a/b vs c/d → compare ad with bc.",
+      "Add/subtract fractions using LCM; multiply numerators and denominators; divide by flipping the second fraction.",
+      "Common values: 1/8 = 0.125, 3/8 = 0.375, 1/3 = 0.333…, 2/3 = 0.666…, 1/7 = 0.142857…",
+      "0.5% = 0.005, not 0.5; dividing by a fraction below 1 increases the value."
+    ]
+  },
+
+  {
+    id: "maths-algebra",
+    track: "full",
+    subject: "Maths",
+    mustSprint: false,
+    title: "Elementary algebra from zero",
+    subtitle: "Variables, expressions, identities, linear equations, word problems and quadratic basics.",
+    read: 12,
+    intro: "Algebra simply uses letters for unknown numbers so that we can write a rule once and apply it to many numbers. You already do algebra mentally when you say \"the number plus 5 is 12\". This chapter turns that instinct into a reliable method: form expressions, simplify them, solve equations step by step, and translate word problems into equations. Everything is explained from the meaning of a variable, so no previous algebra is assumed.",
+    sections: [
+      {
+        h: "1 · Why letters appear in maths",
+        body: `<p>A <strong>constant</strong> is a fixed number (7, −3, 2.5). A <strong>variable</strong> is a letter that stands for a number we do not yet know or that can change (x, y, a, n). An <strong>algebraic expression</strong> is a combination of variables, constants and operations — for example <code>3x + 5</code>, <code>2a − 3b</code>, <code>x/4</code>.</p>
+<p>In <strong>3x + 5</strong>: 3 is the <strong>coefficient</strong> of x (3 copies of x), x is the variable, 5 is a constant. The expression has two <strong>terms</strong>: 3x and 5. Terms with the same variable part are <strong>like terms</strong>: 5x and −2x are like terms; 5x and 5y are not.</p>
+<p>An <strong>equation</strong> says two expressions are equal (<code>3x + 5 = 20</code>). An <strong>identity</strong> is true for every value of the variable (<code>x + x = 2x</code>; <code>(x+1)² = x² + 2x + 1</code>).</p>
+<p><strong>Writing expressions from words:</strong></p>
+<ul>
+<li>"five more than a number" → x + 5</li>
+<li>"twice a number, decreased by 3" → 2x − 3</li>
+<li>"one-third of a number" → x/3</li>
+<li>"a number multiplied by itself" → x × x = x²</li>
+<li>"consecutive integers" → x, x+1, x+2 (or three consecutive even integers: x, x+2, x+4)</li>
+</ul>
+<div class="example"><strong>Example 1.</strong> Evaluate 3x + 2 when x = 4.<br>
+Substitute x = 4: 3 × 4 + 2 = 12 + 2 = <strong>14</strong>.<br>
+<strong>Example 2.</strong> Evaluate 2a − 3b when a = 5 and b = 2.<br>
+2 × 5 − 3 × 2 = 10 − 6 = <strong>4</strong>.<br>
+<strong>Example 3.</strong> Evaluate 4x² − 2x + 1 when x = 3.<br>
+4 × 3² − 2 × 3 + 1 = 4 × 9 − 6 + 1 = 36 − 6 + 1 = <strong>31</strong>. (Square first; then multiply.)</div>`
+      },
+      {
+        h: "2 · Simplifying expressions",
+        body: `<p><strong>Collect like terms:</strong> add or subtract only the coefficients of terms with the same variable part.</p>
+<p><strong>Distributive law:</strong> <code>a(b + c) = ab + ac</code> and <code>a(b − c) = ab − ac</code>. Every term inside the bracket is multiplied by the number outside.</p>
+<div class="example"><strong>Example 4.</strong> Simplify 5x + 3x − 2.<br>
+5x + 3x = 8x, so the answer is <strong>8x − 2</strong>.<br>
+<strong>Example 5.</strong> Simplify 3(2x − 4) + 5x.<br>
+3 × 2x = 6x; 3 × (−4) = −12 → 6x − 12 + 5x = <strong>11x − 12</strong>.<br>
+<strong>Example 6.</strong> Simplify 2(x + 3) − (x − 5).<br>
+2(x + 3) = 2x + 6. The minus sign outside the bracket changes both signs inside: −(x − 5) = −x + 5.<br>
+So 2x + 6 − x + 5 = <strong>x + 11</strong>.<br>
+<strong>Example 7.</strong> Simplify (2x)(3x²).<br>
+Multiply coefficients 2 × 3 = 6; multiply powers x × x² = x³ → <strong>6x³</strong>.<br>
+<strong>Example 8.</strong> Multiply (x + 2)(x + 3).<br>
+Use each term of the first bracket with each term of the second: x·x + x·3 + 2·x + 2·3 = x² + 3x + 2x + 6 = <strong>x² + 5x + 6</strong>.</div>
+<div class="trap"><strong>Sign trap:</strong> a minus sign before a bracket applies to every term inside: <code>−(x − 5) = −x + 5</code>, not −x − 5. And <code>x + x = 2x</code>, but <code>x · x = x²</code> — addition and multiplication are not the same. Also <code>2x + 3</code> cannot be simplified to 5x.</div>`
+      },
+      {
+        h: "3 · Algebraic identities (useful shortcuts)",
+        body: `<p>An identity is an equation true for all values of the variables. Learn these five and you can square numbers and factorise quickly:</p>
+<div class="formula">(a + b)² = a² + 2ab + b²<br>(a − b)² = a² − 2ab + b²<br>(a + b)(a − b) = a² − b²<br>(x + a)(x + b) = x² + (a + b)x + ab<br>(a + b)³ = a³ + 3a²b + 3ab² + b³</div>
+<div class="example"><strong>Example 9.</strong> Find 101² using an identity.<br>
+101² = (100 + 1)² = 100² + 2 × 100 × 1 + 1² = 10000 + 200 + 1 = <strong>10,201</strong>.<br>
+<strong>Example 10.</strong> Find 99².<br>
+(100 − 1)² = 10000 − 200 + 1 = <strong>9,801</strong>.<br>
+<strong>Example 11.</strong> Find 103 × 97.<br>
+(100 + 3)(100 − 3) = 100² − 3² = 10000 − 9 = <strong>9,991</strong>.<br>
+<strong>Example 12.</strong> Find 52 × 48.<br>
+(50 + 2)(50 − 2) = 50² − 2² = 2500 − 4 = <strong>2,496</strong>.</div>
+<p><strong>Factorisation:</strong> the reverse of expansion. Always check for a common factor first; then test identities.</p>
+<div class="example"><strong>Example 13.</strong> Factorise 6x² + 9x.<br>
+Common factor 3x: 3x(2x + 3).<br>
+<strong>Example 14.</strong> Factorise x² − 25.<br>
+Difference of squares: x² − 5² = <strong>(x + 5)(x − 5)</strong>.<br>
+<strong>Example 15.</strong> Factorise x² + 7x + 12.<br>
+Find two numbers whose product is 12 and sum is 7: 3 and 4. So x² + 7x + 12 = <strong>(x + 3)(x + 4)</strong>.<br>
+<strong>Example 16.</strong> Factorise x² − 5x + 6.<br>
+Product +6, sum −5 → numbers −2 and −3 → <strong>(x − 2)(x − 3)</strong>.</div>`
+      },
+      {
+        h: "4 · Linear equations in one variable",
+        body: `<p>An equation is like a balance: whatever you do to the left side, do to the right side. Goal: isolate the variable (get x alone on one side).</p>
+<ol>
+<li>Remove brackets using the distributive law.</li>
+<li>Clear fractions by multiplying every term by the LCM of denominators.</li>
+<li>Collect all variable terms on one side and constants on the other (move a term across the equals sign and change its sign).</li>
+<li>Combine like terms.</li>
+<li>Divide by the coefficient of the variable.</li>
+<li>Check the answer by substituting it back into the original equation.</li>
+</ol>
+<div class="example"><strong>Example 17.</strong> Solve 3x + 5 = 20.<br>
+3x = 20 − 5 = 15 → x = 15/3 = <strong>5</strong>. Check: 3(5) + 5 = 20 ✓.<br>
+<strong>Example 18.</strong> Solve 5(x − 2) = 2x + 8.<br>
+5x − 10 = 2x + 8 → 5x − 2x = 8 + 10 → 3x = 18 → <strong>x = 6</strong>. Check: 5(4) = 20; 2(6)+8 = 20 ✓.<br>
+<strong>Example 19.</strong> Solve x/2 + x/3 = 10.<br>
+LCM of 2 and 3 is 6. Multiply every term by 6: 3x + 2x = 60 → 5x = 60 → <strong>x = 12</strong>.<br>
+<strong>Example 20.</strong> Solve (2x − 3)/4 = 5.<br>
+Multiply both sides by 4: 2x − 3 = 20 → 2x = 23 → <strong>x = 11.5</strong>.<br>
+<strong>Example 21.</strong> Solve 4(2x − 1) − 3(x − 2) = 2(x + 5).<br>
+Left: 8x − 4 − 3x + 6 = 5x + 2. Right: 2x + 10.<br>
+5x + 2 = 2x + 10 → 3x = 8 → <strong>x = 8/3</strong>.</div>
+<div class="trap"><strong>Trap:</strong> when a fraction is equal to a number, multiply the whole other side by the denominator. And when moving a term across the equals sign, change its sign: x + 7 = 12 becomes x = 12 − 7, not 12 + 7.</div>`
+      },
+      {
+        h: "5 · Word problems turned into equations",
+        body: `<p><strong>Method:</strong> (1) Read the problem twice. (2) Choose a variable for the unknown quantity the question asks for. (3) Write every other quantity in terms of that variable. (4) Translate the condition into an equation. (5) Solve and check against the story and units.</p>
+<div class="example"><strong>Example 22.</strong> The sum of a number and five times the same number is 48. Find the number.<br>
+Let the number be x. x + 5x = 48 → 6x = 48 → <strong>x = 8</strong>.<br>
+<strong>Example 23.</strong> The sum of three consecutive even numbers is 54. Find them.<br>
+Let them be x, x + 2, x + 4.<br>
+x + x + 2 + x + 4 = 54 → 3x + 6 = 54 → 3x = 48 → x = 16.<br>
+Numbers: <strong>16, 18, 20</strong>. Check: 16 + 18 + 20 = 54 ✓.<br>
+<strong>Example 24.</strong> A father is 3 times as old as his son. After 10 years, he will be twice as old as his son. Find their present ages.<br>
+Let son = x, father = 3x. After 10 years: father 3x + 10, son x + 10.<br>
+3x + 10 = 2(x + 10) → 3x + 10 = 2x + 20 → x = 10.<br>
+Son = <strong>10 years</strong>, father = <strong>30 years</strong>. Check: after 10 years, 40 = 2 × 20 ✓.<br>
+<strong>Example 25.</strong> The length of a rectangle is 3 cm more than its breadth. Its perimeter is 46 cm. Find length and breadth.<br>
+Let breadth = x, length = x + 3. Perimeter = 2(length + breadth) = 2(x + 3 + x) = 2(2x + 3) = 4x + 6.<br>
+4x + 6 = 46 → 4x = 40 → x = 10. Breadth = <strong>10 cm</strong>, length = <strong>13 cm</strong>. Check: 2(10 + 13) = 46 ✓.<br>
+<strong>Example 26.</strong> A number is increased by 20% and the result is 360. Find the number.<br>
+Let the number be x. x × 1.20 = 360 → x = 360/1.2 = <strong>300</strong>.</div>
+<div class="callout"><strong>Word-problem habit:</strong> write "Let … = x" explicitly, and write what every expression represents. Most mistakes come from translating the wrong quantity, not from solving the equation.</div>`
+      },
+      {
+        h: "6 · Two variables and quadratic basics",
+        body: `<p><strong>Linear equations in two variables</strong> have the form ax + by = c. A single equation has many solutions; two independent equations can be solved together.</p>
+<p><strong>Substitution method:</strong> express one variable from one equation, substitute into the other. <strong>Elimination method:</strong> make coefficients of one variable equal (or opposite), then add or subtract the equations.</p>
+<div class="example"><strong>Example 27.</strong> Solve x + y = 10 and x − y = 2.<br>
+Add the equations: 2x = 12 → x = 6. Then 6 + y = 10 → y = 4. Answer: <strong>x = 6, y = 4</strong>.<br>
+<strong>Example 28.</strong> Solve 2x + 3y = 12 and x − y = 1.<br>
+From second: x = y + 1. Substitute: 2(y + 1) + 3y = 12 → 2y + 2 + 3y = 12 → 5y = 10 → y = 2. Then x = 3. Answer: <strong>x = 3, y = 2</strong>.</div>
+<p><strong>Quadratic equations</strong> have the form <code>ax² + bx + c = 0</code> (a ≠ 0). A quadratic can have two, one or no real roots. To solve by factorisation, split the middle term; to solve by formula:</p>
+<div class="formula">x = [−b ± √(b² − 4ac)] / 2a &nbsp;·&nbsp; Discriminant D = b² − 4ac<br>D &gt; 0: two distinct real roots · D = 0: equal roots · D &lt; 0: no real roots</div>
+<div class="example"><strong>Example 29.</strong> Solve x² − 5x + 6 = 0.<br>
+Product +6, sum −5 → −2 and −3: (x − 2)(x − 3) = 0 → <strong>x = 2 or x = 3</strong>.<br>
+<strong>Example 30.</strong> Solve x² + 5x + 6 = 0.<br>
+Product 6, sum +5 → 2 and 3: (x + 2)(x + 3) = 0 → <strong>x = −2 or x = −3</strong>.<br>
+<strong>Example 31.</strong> Solve 2x² − 7x + 3 = 0.<br>
+Product 2 × 3 = 6; sum −7 → −6 and −1: 2x² − 6x − x + 3 = 2x(x − 3) − 1(x − 3) = (2x − 1)(x − 3) = 0.<br>
+So x = <strong>1/2 or 3</strong>.<br>
+<strong>Example 32 (formula).</strong> Solve x² − 4x + 1 = 0.<br>
+a = 1, b = −4, c = 1; D = 16 − 4 = 12.<br>
+x = [4 ± √12]/2 = [4 ± 2√3]/2 = <strong>2 ± √3</strong> (≈ 3.73 or 0.27).</div>`
+      },
+      {
+        h: "7 · Traps and a reliable exam method",
+        body: `<ul>
+<li><strong>Unlike terms:</strong> 3x + 2y cannot become 5xy. Only like terms combine.</li>
+<li><strong>Negative signs:</strong> −2(x − 3) = −2x + 6. Multiply both terms.</li>
+<li><strong>Exponents:</strong> x² · x³ = x⁵ (add exponents); (x²)³ = x⁶ (multiply); 2x² means 2 × x², not (2x)².</li>
+<li><strong>Equations with fractions:</strong> multiply <em>every</em> term by the LCM, not just the fractions.</li>
+<li><strong>Quadratic signs:</strong> (x − 2)(x + 3) = 0 gives x = 2 or x = −3 (set each factor to zero, then change the sign).</li>
+<li><strong>Word problems:</strong> check the answer satisfies the original words, not just your equation.</li>
+</ul>
+<p><strong>Exam method:</strong> for simplification, do brackets → powers → multiplication → collect terms. For equations, isolate x in the same order every time. For word problems, define the variable in words before algebra. In objective papers, you can also substitute the answer options into the equation — especially useful for ages, numbers and quadratic roots — but learn the direct method first.</p>
+<div class="example"><strong>Example 33 (option check).</strong> If 3(x − 2) = x + 8, which option works: x = 5, 7, 8, 9?<br>
+Direct: 3x − 6 = x + 8 → 2x = 14 → x = 7.<br>
+Check x = 7: 3(5) = 15 and 7 + 8 = 15 ✓.</div>`
+      }
+    ],
+    takeaways: [
+      "Variable = unknown number; coefficient = number multiplying it; only like terms can be added or subtracted.",
+      "Distributive law: a(b ± c) = ab ± ac. A minus before a bracket flips every sign inside.",
+      "(a+b)² = a²+2ab+b²; (a−b)² = a²−2ab+b²; a²−b² = (a+b)(a−b).",
+      "Linear equation steps: remove brackets → clear fractions by LCM → variables one side, constants other → divide → check.",
+      "Word problems: define the variable, write other quantities in terms of it, translate the condition, solve, verify units.",
+      "Two equations: add/subtract (elimination) or substitute; solve the pair together.",
+      "Quadratic ax²+bx+c=0: factorise or use x = [−b ± √(b²−4ac)]/2a; D tells the nature of roots.",
+      "Check answers by substituting back — especially signs, fractions and word-problem conditions."
+    ]
+  },
+
+  {
+    id: "maths-geometry-trig",
+    track: "full",
+    subject: "Maths",
+    mustSprint: false,
+    title: "Geometry & trigonometry from zero",
+    subtitle: "Angles, triangles, circles, polygons, coordinate basics and right-triangle trigonometry with heights & distances.",
+    read: 13,
+    intro: "Geometry is the study of shapes, sizes and positions. Trigonometry uses the sides of a right-angled triangle to connect angles with lengths. NTPC questions are usually direct: use an angle property, apply Pythagoras, find a circle's area, or use sin/cos/tan in a height-and-distance figure. This chapter explains every term from the beginning and shows the exact step-by-step method for each question type. Draw a rough diagram for every example — geometry is learned with the hand, not only the eyes.",
+    sections: [
+      {
+        h: "1 · Lines, angles and parallel lines",
+        body: `<p><strong>Basic terms:</strong> a <em>point</em> has position only; a <em>line</em> extends endlessly both ways; a <em>ray</em> starts at one point and goes on; a <em>line segment</em> has two endpoints. An <strong>angle</strong> is formed where two rays meet at a vertex. We measure angles in degrees (°); a full turn is 360°.</p>
+<table>
+<thead><tr><th>Type of angle</th><th>Measure</th></tr></thead>
+<tbody>
+<tr><td>Acute</td><td>Between 0° and 90°</td></tr>
+<tr><td>Right</td><td>Exactly 90°</td></tr>
+<tr><td>Obtuse</td><td>Between 90° and 180°</td></tr>
+<tr><td>Straight</td><td>Exactly 180°</td></tr>
+<tr><td>Reflex</td><td>Between 180° and 360°</td></tr>
+</tbody>
+</table>
+<p><strong>Angle facts:</strong></p>
+<ul>
+<li><strong>Complementary angles</strong> add up to 90° (complement of 35° = 55°).</li>
+<li><strong>Supplementary angles</strong> add up to 180° (supplement of 35° = 145°).</li>
+<li><strong>Vertically opposite angles</strong> (formed by two crossing lines) are equal.</li>
+<li>Angles on a straight line add to 180°; angles around a point add to 360°.</li>
+<li><strong>Parallel lines cut by a transversal:</strong> corresponding angles are equal; alternate interior angles are equal; co-interior (same-side interior) angles add to 180°.</li>
+</ul>
+<div class="example"><strong>Example 1.</strong> Two supplementary angles are in the ratio 2 : 3. Find them.<br>
+Let them be 2x and 3x. 2x + 3x = 180 → 5x = 180 → x = 36.<br>
+Angles = <strong>72° and 108°</strong>.<br>
+<strong>Example 2.</strong> One angle of a linear pair is 65°. Find the other.<br>
+They add to 180° → 180 − 65 = <strong>115°</strong>.<br>
+<strong>Example 3.</strong> Two parallel lines are cut by a transversal. One interior angle is 70°. Find its alternate interior angle and its co-interior angle.<br>
+Alternate interior = <strong>70°</strong> (equal); co-interior = 180 − 70 = <strong>110°</strong> (supplementary).</div>`
+      },
+      {
+        h: "2 · Triangles and their properties",
+        body: `<p>A triangle has three sides and three angles. <strong>By sides:</strong> equilateral (all 3 equal), isosceles (2 equal), scalene (all unequal). <strong>By angles:</strong> acute (all angles &lt; 90°), right (one 90°), obtuse (one &gt; 90°).</p>
+<p><strong>Key properties:</strong></p>
+<ul>
+<li>Sum of angles = 180°.</li>
+<li>An <strong>exterior angle</strong> equals the sum of the two opposite interior angles.</li>
+<li>Angles opposite equal sides are equal (isosceles: base angles are equal), and sides opposite equal angles are equal.</li>
+<li><strong>Triangle inequality:</strong> the sum of any two sides is greater than the third side; the difference of two sides is less than the third side.</li>
+<li><strong>Congruence</strong> (exactly same shape and size): SSS, SAS, ASA, AAS, RHS. <strong>Similarity</strong> (same shape, proportional size): AA (or AAA), SSS ratio, SAS ratio. In similar triangles corresponding angles are equal and corresponding sides are in the same ratio.</li>
+<li><strong>Pythagoras theorem</strong> (only right-angled triangles): <code>hypotenuse² = base² + height²</code> (c² = a² + b²).</li>
+</ul>
+<p><strong>Common Pythagorean triples:</strong> 3-4-5, 5-12-13, 6-8-10, 7-24-25, 8-15-17, 9-12-15, 9-40-41, 12-16-20, 20-21-29. Multiples of a triple are also triples.</p>
+<p><strong>Area:</strong> <code>Area = ½ × base × height</code>. For a right triangle, the two perpendicular legs can be taken as base and height. <strong>Heron's formula</strong> (when all three sides are known): <code>s = (a+b+c)/2; Area = √[s(s−a)(s−b)(s−c)]</code>.</p>
+<div class="example"><strong>Example 4.</strong> The angles of a triangle are 2x, 3x and 4x. Find the largest angle.<br>
+2x + 3x + 4x = 180 → 9x = 180 → x = 20.<br>
+Angles = 40°, 60°, 80° → largest = <strong>80°</strong>.<br>
+<strong>Example 5.</strong> In an isosceles triangle the vertex angle is 40°. Find each base angle.<br>
+The two base angles are equal. Sum of base angles = 180 − 40 = 140° → each = <strong>70°</strong>.<br>
+<strong>Example 6.</strong> A right triangle has legs 9 cm and 12 cm. Find the hypotenuse.<br>
+c² = 9² + 12² = 81 + 144 = 225 → c = √225 = <strong>15 cm</strong>.<br>
+<strong>Example 7.</strong> A ladder leans against a wall. Its foot is 6 m from the wall and the ladder is 10 m long. How high does it reach?<br>
+height² + 6² = 10² → height² = 100 − 36 = 64 → height = <strong>8 m</strong>.<br>
+<strong>Example 8.</strong> Triangles PQR and XYZ are similar. PQ = 3 cm, QR = 4 cm, PR = 5 cm and XY = 6 cm. Find XZ.<br>
+Scale factor = 6/3 = 2. Corresponding side XZ = 2 × PR = <strong>10 cm</strong>.</div>`
+      },
+      {
+        h: "3 · Quadrilaterals, circles and polygons",
+        body: `<p><strong>Quadrilaterals:</strong> four-sided figures; sum of angles = 360°.</p>
+<table>
+<thead><tr><th>Shape</th><th>Key properties</th></tr></thead>
+<tbody>
+<tr><td>Parallelogram</td><td>Opposite sides equal and parallel; opposite angles equal; diagonals bisect each other. Area = base × height.</td></tr>
+<tr><td>Rectangle</td><td>Parallelogram with all angles 90°; diagonals equal. Area = length × breadth; Perimeter = 2(l + b).</td></tr>
+<tr><td>Square</td><td>All sides equal, all angles 90°; diagonals equal and perpendicular. Area = side²; Perimeter = 4 × side; diagonal = side√2.</td></tr>
+<tr><td>Rhombus</td><td>All sides equal; opposite angles equal; diagonals bisect each other at 90°. Area = ½ × d₁ × d₂.</td></tr>
+<tr><td>Trapezium</td><td>One pair of opposite sides parallel. Area = ½ × (sum of parallel sides) × height.</td></tr>
+</tbody>
+</table>
+<p><strong>Circles:</strong> centre O; radius r = distance from centre to any point on the circle; diameter d = 2r; chord = segment joining two points on the circle; arc = part of the circle; tangent = line touching the circle at exactly one point; secant = line cutting the circle at two points. A tangent is perpendicular to the radius at the point of contact.</p>
+<div class="formula">Circumference = 2πr = πd &nbsp;·&nbsp; Area = πr² &nbsp;·&nbsp; Diameter = 2r<br>Use π = 22/7 when the radius/diameter is a multiple of 7; otherwise use π ≈ 3.14.</div>
+<p><strong>Polygons:</strong> a polygon with n sides has interior-angle sum = <code>(n − 2) × 180°</code>; exterior-angle sum = 360° (for any convex polygon). For a regular polygon, each exterior angle = 360°/n and each interior angle = 180° − 360°/n.</p>
+<div class="example"><strong>Example 9.</strong> Each exterior angle of a regular polygon is 24°. Find the number of sides.<br>
+n = 360/24 = <strong>15 sides</strong>. (Interior angle = 180 − 24 = 156°.)<br>
+<strong>Example 10.</strong> Find the sum of interior angles of a pentagon.<br>
+n = 5 → (5 − 2) × 180 = 3 × 180 = <strong>540°</strong>.<br>
+<strong>Example 11.</strong> Find the area and circumference of a circle of radius 7 cm (π = 22/7).<br>
+Area = (22/7) × 7 × 7 = 22 × 7 = <strong>154 cm²</strong>.<br>
+Circumference = 2 × (22/7) × 7 = 2 × 22 = <strong>44 cm</strong>.<br>
+<strong>Example 12.</strong> The diameter of a circle is 14 cm. Find its area (π = 22/7).<br>
+r = 7 cm → area = <strong>154 cm²</strong>.<br>
+<strong>Example 13.</strong> A cyclic quadrilateral has one angle 75°. Find the opposite angle.<br>
+Opposite angles of a cyclic quadrilateral add to 180° → 180 − 75 = <strong>105°</strong>.</div>`
+      },
+      {
+        h: "4 · Coordinate geometry basics",
+        body: `<p>A <strong>Cartesian plane</strong> has a horizontal x-axis and a vertical y-axis meeting at the origin (0, 0). A point is written as (x, y): x tells how far right/left, y tells how far up/down. The axes divide the plane into four quadrants:</p>
+<ul>
+<li>Quadrant I: (+, +)</li>
+<li>Quadrant II: (−, +)</li>
+<li>Quadrant III: (−, −)</li>
+<li>Quadrant IV: (+, −)</li>
+</ul>
+<div class="formula">Distance between (x₁, y₁) and (x₂, y₂) = √[(x₂ − x₁)² + (y₂ − y₁)²]<br>Distance from origin (0,0) = √(x² + y²)<br>Midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)</div>
+<div class="example"><strong>Example 14.</strong> Find the distance of (3, 4) from the origin.<br>
+√(3² + 4²) = √(9 + 16) = √25 = <strong>5 units</strong>.<br>
+<strong>Example 15.</strong> Find the distance between (0, 0) and (6, 8).<br>
+√(6² + 8²) = √(36 + 64) = √100 = <strong>10 units</strong>.<br>
+<strong>Example 16.</strong> Find the midpoint of (2, 6) and (8, 10).<br>
+((2+8)/2, (6+10)/2) = (10/2, 16/2) = <strong>(5, 8)</strong>.<br>
+<strong>Example 17.</strong> In which quadrant does (−4, 5) lie?<br>
+x negative, y positive → <strong>Quadrant II</strong>.</div>`
+      },
+      {
+        h: "5 · Trigonometry: ratios in a right triangle",
+        body: `<p>In a right-angled triangle, choose an acute angle θ. Label the three sides <em>relative to θ</em>:</p>
+<ul>
+<li><strong>Hypotenuse</strong> — side opposite the right angle (the longest side).</li>
+<li><strong>Opposite</strong> — side facing angle θ.</li>
+<li><strong>Adjacent</strong> — the remaining side, touching θ.</li>
+</ul>
+<p>The three basic ratios are remembered by <strong>SOH CAH TOA</strong>:</p>
+<div class="formula">sin θ = Opposite / Hypotenuse &nbsp;·&nbsp; cos θ = Adjacent / Hypotenuse &nbsp;·&nbsp; tan θ = Opposite / Adjacent<br>Reciprocals: cosec θ = 1/sin θ; sec θ = 1/cos θ; cot θ = 1/tan θ</div>
+<p><strong>Standard values (memorise the table):</strong></p>
+<table>
+<thead><tr><th>Angle θ</th><th>0°</th><th>30°</th><th>45°</th><th>60°</th><th>90°</th></tr></thead>
+<tbody>
+<tr><td>sin θ</td><td>0</td><td>1/2</td><td>1/√2</td><td>√3/2</td><td>1</td></tr>
+<tr><td>cos θ</td><td>1</td><td>√3/2</td><td>1/√2</td><td>1/2</td><td>0</td></tr>
+<tr><td>tan θ</td><td>0</td><td>1/√3</td><td>1</td><td>√3</td><td>not defined</td></tr>
+</tbody>
+</table>
+<p><strong>Useful identities:</strong> sin²θ + cos²θ = 1; tan θ = sin θ / cos θ; sin(90° − θ) = cos θ; cos(90° − θ) = sin θ. Remember √3 ≈ 1.732 and √2 ≈ 1.414.</p>
+<div class="example"><strong>Example 18.</strong> In a right triangle, the sides opposite and adjacent to θ are 3 and 4; the hypotenuse is 5. Find sin θ, cos θ and tan θ.<br>
+sin θ = 3/5 = 0.6; cos θ = 4/5 = 0.8; tan θ = 3/4 = 0.75.<br>
+<strong>Example 19.</strong> If sin θ = 5/13 in a right triangle, find cos θ and tan θ.<br>
+sin = opposite/hypotenuse = 5/13. Let opposite = 5, hypotenuse = 13. Adjacent = √(13² − 5²) = √(169 − 25) = √144 = 12.<br>
+cos θ = 12/13; tan θ = 5/12.<br>
+<strong>Example 20.</strong> Find the value of tan 45° + sin 30°.<br>
+tan 45° = 1; sin 30° = 1/2 → 1 + 1/2 = <strong>3/2 = 1.5</strong>.<br>
+<strong>Example 21.</strong> Simplify sin² 30° + cos² 30°.<br>
+Using sin²θ + cos²θ = 1, the value is <strong>1</strong> (check: (1/2)² + (√3/2)² = 1/4 + 3/4 = 1).</div>
+<div class="trap"><strong>Which ratio should I use?</strong> Look at what you know and what you want: known opposite + want hypotenuse → sin; known adjacent + want hypotenuse → cos; known opposite + want adjacent → tan. Write SOH CAH TOA at the top of your rough sheet.</div>`
+      },
+      {
+        h: "6 · Heights and distances",
+        body: `<p><strong>Angle of elevation</strong> is the angle between the horizontal and the line of sight when you look <em>up</em> at an object. <strong>Angle of depression</strong> is the angle between the horizontal and the line of sight when you look <em>down</em> at an object. The angle of elevation from A to B equals the angle of depression from B to A (alternate angles).</p>
+<p><strong>Method:</strong> (1) Draw a right triangle with the ground/horizontal line and the vertical height. (2) Mark the given angle at the correct corner. (3) Label known side and unknown side relative to that angle. (4) Choose sin/cos/tan and solve. (5) Attach units; use √3 ≈ 1.732 when a decimal is needed.</p>
+<div class="example"><strong>Example 22.</strong> From a point 30 m away from the foot of a tower, the angle of elevation of the top is 45°. Find the height of the tower.<br>
+The horizontal distance is adjacent = 30 m; height is opposite = h; angle = 45°.<br>
+tan 45° = opposite/adjacent = h/30 → 1 = h/30 → <strong>h = 30 m</strong>.<br>
+<strong>Example 23.</strong> A ladder 10 m long makes an angle of 60° with the ground. How high up the wall does it reach?<br>
+Ladder is hypotenuse = 10 m; height is opposite to 60°.<br>
+sin 60° = h/10 → h = 10 × (√3/2) = 5√3 ≈ 5 × 1.732 = <strong>8.66 m</strong>.<br>
+<strong>Example 24.</strong> From the top of a 20 m tall building, the angle of depression to a car on the ground is 30°. How far is the car from the foot of the building?<br>
+Height is opposite to the 30° angle at the car? Better: at the car, the angle of elevation to the top is 30° (alternate angle). Height = 20 m = opposite; distance d = adjacent.<br>
+tan 30° = 20/d → 1/√3 = 20/d → d = 20√3 ≈ 20 × 1.732 = <strong>34.64 m</strong>.<br>
+<strong>Example 25.</strong> A pole casts a shadow 10 m long on the ground when the sun's elevation is 60°. Find the height of the pole.<br>
+Height h = opposite; shadow = adjacent = 10; tan 60° = h/10 → h = 10√3 ≈ <strong>17.32 m</strong>.</div>`
+      },
+      {
+        h: "7 · Exam strategy & traps",
+        body: `<ul>
+<li><strong>Draw a diagram first.</strong> Label angles and sides; mark the right angle. A neat diagram prevents most mistakes.</li>
+<li><strong>Do not confuse similarity with congruence.</strong> Congruent = same size and shape; similar = same shape, sides proportional.</li>
+<li><strong>Pythagoras only works in right triangles.</strong> Check for the right-angle symbol before using it.</li>
+<li><strong>Radius vs diameter:</strong> area uses r, so halve the diameter first. Circumference uses 2πr or πd.</li>
+<li><strong>π choice:</strong> if radius is 7, 14, 21, 3.5 use 22/7 to cancel; otherwise use 3.14. Read whether the question says π = 22/7.</li>
+<li><strong>Trigonometric ratios:</strong> always label opposite/adjacent relative to the given angle; the opposite side can change if you switch angles.</li>
+<li><strong>Units:</strong> convert metres to cm (1 m = 100 cm) or km to m (1 km = 1000 m) before calculating; areas use square units, volumes cubic units.</li>
+<li><strong>Estimate:</strong> a ladder's height cannot exceed its own length; a tower's height should be positive; an angle in a triangle cannot be ≥ 180°.</li>
+</ul>
+<div class="callout"><strong>Study tip:</strong> write the formula, draw one example, and solve it with the formula immediately. Geometry and trigonometry become easy only after your hand has drawn the figure and labelled the sides a few times.</div>`
+      }
+    ],
+    takeaways: [
+      "Complementary angles sum to 90°; supplementary to 180°; angles on a straight line 180°; around a point 360°.",
+      "Triangle angle sum = 180°; exterior angle = sum of opposite interior angles; Pythagorean triples 3-4-5, 5-12-13, 8-15-17.",
+      "Similar triangles: corresponding angles equal, corresponding sides proportional. Congruent: identical size and shape.",
+      "Quadrilateral angle sum = 360°; polygon interior sum = (n−2)×180°; exterior sum = 360°.",
+      "Circle: circumference = 2πr, area = πr²; diameter = 2r; use π = 22/7 for multiples of 7.",
+      "Distance = √[(x₂−x₁)²+(y₂−y₁)²]; midpoint = average of coordinates.",
+      "SOH CAH TOA: sin = opposite/hypotenuse, cos = adjacent/hypotenuse, tan = opposite/adjacent.",
+      "Standard values: sin 30° = 1/2, sin 45° = 1/√2, sin 60° = √3/2; tan 45° = 1; sin²θ + cos²θ = 1.",
+      "Heights & distances: draw the right triangle, use elevation/depression angle, choose the ratio connecting known and unknown sides."
+    ]
+  },
+
+  {
+    id: "maths-statistics",
+    track: "full",
+    subject: "Maths",
+    mustSprint: false,
+    title: "Elementary statistics & probability",
+    subtitle: "Mean, median, mode, range, frequency tables, chart reading and basic probability — step by step.",
+    read: 11,
+    intro: "Statistics collects, organises and summarises data. The three most important averages are the mean, median and mode; the simplest measure of spread is the range. Probability measures how likely an event is, as a number from 0 to 1. Both topics are easy marks once you learn the exact definitions and the order of steps. Every formula here is explained with an example you can copy on paper.",
+    sections: [
+      {
+        h: "1 · Data and frequency tables",
+        body: `<p><strong>Data</strong> is a collection of facts or numbers. A single number in the data is an <strong>observation</strong>. <strong>Raw data</strong> is unorganised; when arranged in order it is called an array.</p>
+<p>A <strong>frequency table</strong> shows how many times each value occurs. The <strong>frequency (f)</strong> of a value is its count; the total frequency is the number of observations. <strong>Cumulative frequency</strong> is the running total of frequencies.</p>
+<div class="example"><strong>Example 1.</strong> Marks scored by 10 students: 4, 6, 6, 8, 9, 4, 6, 10, 8, 6.<br>
+Frequency table: 4 → 2; 6 → 4; 8 → 2; 9 → 1; 10 → 1.<br>
+Check total: 2 + 4 + 2 + 1 + 1 = <strong>10 observations</strong> (matches 10 students).<br>
+Cumulative frequencies: 2, 6, 8, 9, 10.</div>
+<div class="callout"><strong>Exam habit:</strong> before calculating any average, count the observations. For a frequency table, sum the frequencies (Σf = n) — the number of rows is not n.</div>`
+      },
+      {
+        h: "2 · Mean (average)",
+        body: `<p>The <strong>mean</strong> is the sum of all observations divided by the number of observations.</p>
+<div class="formula">Mean = Sum of observations / Number of observations = Σx / n<br>From a frequency table: Mean = Σ(f × x) / Σf<br>Combined mean of two groups: (n₁ × mean₁ + n₂ × mean₂) / (n₁ + n₂)</div>
+<div class="example"><strong>Example 2.</strong> Find the mean of 12, 18, 25, 30, 15.<br>
+Sum = 12 + 18 + 25 + 30 + 15 = 100; n = 5 → mean = 100/5 = <strong>20</strong>.<br>
+<strong>Example 3.</strong> Find the mean of the first 10 natural numbers.<br>
+Sum = 1 + 2 + … + 10 = 10 × 11/2 = 55; n = 10 → mean = 55/10 = <strong>5.5</strong>.<br>
+<strong>Example 4.</strong> The mean of 5 numbers is 18. One number, 20, is removed. Find the mean of the remaining numbers.<br>
+Total sum = 5 × 18 = 90. Remaining sum = 90 − 20 = 70; remaining count = 4 → mean = 70/4 = <strong>17.5</strong>.<br>
+<strong>Example 5.</strong> From the frequency table in Example 1, find the mean.<br>
+Σfx = 4×2 + 6×4 + 8×2 + 9×1 + 10×1 = 8 + 24 + 16 + 9 + 10 = 67; Σf = 10.<br>
+Mean = 67/10 = <strong>6.7</strong>.<br>
+<strong>Example 6 (combined mean).</strong> Class A has 20 students with mean marks 60; Class B has 30 students with mean marks 70. Find the combined mean.<br>
+Total = 20 × 60 + 30 × 70 = 1200 + 2100 = 3300; total students = 50 → mean = 3300/50 = <strong>66</strong>.</div>
+<p><strong>Properties of mean:</strong> it uses every observation; it can be a decimal not present in the data; it is affected strongly by very large or very small values (outliers). If every observation is multiplied by k, the mean is multiplied by k; if a constant is added to every observation, the mean increases by that constant.</p>`
+      },
+      {
+        h: "3 · Median and mode",
+        body: `<p><strong>Median</strong> is the middle value when the data is arranged in ascending or descending order.</p>
+<div class="formula">n odd → median = value at position (n + 1)/2<br>n even → median = average of the two middle values at positions n/2 and (n/2 + 1)</div>
+<p><strong>Mode</strong> is the value that occurs most frequently. A data set can have one mode (unimodal), more than one mode (bimodal/multimodal), or no mode if every value occurs equally often.</p>
+<div class="example"><strong>Example 7.</strong> Find the median of 7, 3, 9, 5, 11.<br>
+Arrange ascending: 3, 5, 7, 9, 11. n = 5 (odd) → middle position (5+1)/2 = 3rd → median = <strong>7</strong>.<br>
+<strong>Example 8.</strong> Find the median of 12, 7, 15, 9, 20, 11.<br>
+Arrange: 7, 9, 11, 12, 15, 20. n = 6 (even) → middle values 3rd and 4th = 11 and 12 → median = (11 + 12)/2 = <strong>11.5</strong>.<br>
+<strong>Example 9.</strong> Find the mode of 3, 5, 5, 7, 9, 5, 2.<br>
+5 occurs three times, more than any other value → mode = <strong>5</strong>.<br>
+<strong>Example 10.</strong> Find the median from the frequency table in Example 1: values 4, 6, 8, 9, 10 with frequencies 2, 4, 2, 1, 1.<br>
+n = 10 (even), positions 5 and 6. Cumulative frequencies: 4 appears at positions 1–2; 6 at 3–6; so both 5th and 6th values are 6 → median = (6 + 6)/2 = <strong>6</strong>.<br>
+<strong>Example 11.</strong> Find the median and mode of 2, 4, 4, 6, 8, 8, 10.<br>
+n = 7 → median = 4th value = 6. Both 4 and 8 occur twice → modes = <strong>4 and 8</strong> (bimodal).</div>
+<div class="trap"><strong>Never find the median without sorting.</strong> In 12, 7, 15, 9, 20, 11 the middle written number (15) is not the median. Also, the mode is about <em>frequency</em>, not size: the largest number is not automatically the mode.</div>`
+      },
+      {
+        h: "4 · Range and reading charts",
+        body: `<p><strong>Range</strong> = largest value − smallest value. It shows how spread out the data is; a small range means values are close together.</p>
+<div class="formula">Range = Maximum − Minimum<br>Pie chart: whole circle = 360° = 100% · Value of a sector = (angle/360°) × total<br>Central angle for a category = (value/total) × 360°</div>
+<div class="example"><strong>Example 12.</strong> Find the range of 14, 22, 9, 31, 18.<br>
+Maximum = 31, minimum = 9 → range = 31 − 9 = <strong>22</strong>.<br>
+<strong>Example 13.</strong> A pie chart represents 720 students. What does a 90° sector represent?<br>
+90/360 × 720 = 1/4 × 720 = <strong>180 students</strong>.<br>
+<strong>Example 14.</strong> In a pie chart of 3,600 people, 25% belong to category A. Find the central angle and the number of people.<br>
+Angle = 25% of 360° = 90°. Number = 25% of 3600 = <strong>900</strong>.<br>
+<strong>Example 15.</strong> A 60° sector represents 300 items. Find the total.<br>
+If 60° = 300, then 1° = 300/60 = 5, and 360° = 360 × 5 = <strong>1800 items</strong>.</div>
+<p><strong>Reading a bar graph or line graph:</strong> first check the title and the scale on each axis. In a bar graph, compare bar heights; in a line graph, a rising line means increase and the steepest rise is the fastest increase. In a pie chart, angles (or percentages) are proportional to values. For a cumulative frequency graph (ogive), the median is the value at half the total frequency (n/2).</p>`
+      },
+      {
+        h: "5 · Probability basics",
+        body: `<p><strong>Probability</strong> measures the chance of an event. For equally likely outcomes:</p>
+<div class="formula">P(Event) = Number of favourable outcomes / Total number of possible outcomes<br>0 ≤ P(Event) ≤ 1 · P(not E) = 1 − P(E) · P(sure event) = 1 · P(impossible event) = 0</div>
+<p><strong>Standard sample spaces:</strong> one coin: {H, T} (2 outcomes); two coins: {HH, HT, TH, TT} (4 outcomes); one die: {1, 2, 3, 4, 5, 6} (6 outcomes); two dice: 36 outcomes (6 × 6). Playing cards: 52 cards = 26 red + 26 black; 4 suits (hearts, diamonds — red; spades, clubs — black); 13 cards per suit; 12 face cards (J, Q, K — 4 each); 4 aces.</p>
+<div class="example"><strong>Example 16.</strong> A fair die is rolled once. Find the probability of getting an even number.<br>
+Even outcomes = 2, 4, 6 → 3 favourable out of 6 → P = 3/6 = <strong>1/2</strong>.<br>
+<strong>Example 17.</strong> Find the probability of getting a prime number on one roll of a fair die.<br>
+Prime outcomes = 2, 3, 5 (note 1 is not prime) → P = 3/6 = <strong>1/2</strong>.<br>
+<strong>Example 18.</strong> Two coins are tossed. Find the probability of getting at least one head.<br>
+Sample space: HH, HT, TH, TT. At least one head = HH, HT, TH → P = <strong>3/4</strong>.<br>
+<strong>Example 19.</strong> A bag has 4 red, 5 blue and 6 green balls. One ball is drawn at random. Find the probability that it is green.<br>
+Total = 4 + 5 + 6 = 15; green = 6 → P = 6/15 = <strong>2/5</strong>.<br>
+<strong>Example 20.</strong> From a standard deck of 52 cards, one card is drawn. Find the probability of getting a red card or an ace? Let us do "an ace": 4 aces/52 = <strong>1/13</strong>. "A red card": 26/52 = <strong>1/2</strong>.<br>
+<strong>Example 21.</strong> If the probability that it will rain tomorrow is 0.35, what is the probability that it will not rain?<br>
+P(not rain) = 1 − 0.35 = <strong>0.65</strong>.</div>
+<div class="trap"><strong>Probability traps:</strong> probability cannot be negative or greater than 1; "at least one" is easiest via 1 − P(none); when drawing without replacement, the total decreases after the first draw (for a second draw); 1 is not a prime number; in two-coin questions HT and TH are two different outcomes.</div>`
+      },
+      {
+        h: "6 · Statistics in exam questions & traps",
+        body: `<p><strong>Word-problem method:</strong></p>
+<ol>
+<li>Identify whether the question asks for mean, median, mode, range, chart value or probability.</li>
+<li>For mean: find the sum and the count; or use total = mean × count when the mean and count are given.</li>
+<li>For median: sort the values first; count carefully for odd/even n.</li>
+<li>For mode: count frequencies; do not confuse with median.</li>
+<li>For charts: match the angle/percentage/bar height to the correct category and read the scale.</li>
+<li>For probability: list the sample space or count favourable and total outcomes; simplify the fraction.</li>
+</ol>
+<div class="example"><strong>Example 22.</strong> The average of 7 numbers is 24. What is their sum?<br>
+Sum = 7 × 24 = <strong>168</strong>.<br>
+<strong>Example 23.</strong> The average of 5 numbers is 15. If one number is 19, find the average of the remaining four.<br>
+Total = 5 × 15 = 75; remaining sum = 75 − 19 = 56; remaining average = 56/4 = <strong>14</strong>.<br>
+<strong>Example 24.</strong> A student's marks are 40, 60, 50, 70. What marks must she get in the fifth test to make the average exactly 60?<br>
+Required total for 5 tests = 5 × 60 = 300. Current total = 40 + 60 + 50 + 70 = 220.<br>
+Required marks = 300 − 220 = <strong>80</strong>.<br>
+<strong>Example 25.</strong> The mean of 10 observations was calculated as 25. Later it was found that one observation was wrongly read as 40 instead of 30. Find the correct mean.<br>
+Old sum = 10 × 25 = 250. Correct sum = 250 − 40 + 30 = 240. Correct mean = 240/10 = <strong>24</strong>.<br>
+(Shortcut: correct mean = old mean + (correct value − wrong value)/n = 25 + (30 − 40)/10 = 25 − 1 = 24.)</div>
+<div class="trap"><strong>Common traps:</strong> (1) Mean of a frequency table divides by Σf, not by the number of distinct rows. (2) Median requires sorting; the value written in the middle may be wrong. (3) When an observation is removed, both sum and count change. (4) "Average" usually means mean unless median/mode is specified. (5) In pie charts, total angle is 360°, not 100; do not add percentages and degrees together. (6) Probability must be written between 0 and 1; simplify fractions but compare options carefully (1/2 = 0.5 = 50%).</div>`
+      }
+    ],
+    takeaways: [
+      "Mean = sum of values ÷ number of values; from a frequency table, mean = Σfx ÷ Σf.",
+      "Median: arrange in order; odd n → middle value; even n → average of the two middle values.",
+      "Mode = most frequent value; can be more than one or none. Range = maximum − minimum.",
+      "If mean and count are known, total = mean × count; removing one value changes both sum and count.",
+      "Pie chart: 360° = 100% = total; sector value = (angle/360) × total; angle = (value/total) × 360°.",
+      "Probability = favourable outcomes ÷ total outcomes; 0 ≤ P ≤ 1; P(not E) = 1 − P(E).",
+      "Two coins: 4 outcomes; one die: 6 outcomes; two dice: 36 outcomes; cards: 52 with 26 red, 26 black, 4 aces, 12 face cards.",
+      "Sort data before median; count frequencies before mode; use total = mean × count in word problems."
     ]
   }
 );

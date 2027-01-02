@@ -2,7 +2,7 @@
 
 > The basics RRB asks — plus the channel's exact economy facts.
 
-**Subject:** General Awareness · **Chapter 5 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 12 min
+**Subject:** General Awareness · **Chapter 5 of 20** · **Sprint must-do (also in Full Prep)** · **Read time:** 12 min
 
 Economy questions in NTPC are usually definition-based or "who does what": Who issues currency? Who chairs the GST Council? What is repo rate? When was GST launched? Read this lesson for the logic, then memorise the tables and channel facts.
 
@@ -165,21 +165,21 @@ Economy questions in NTPC are usually definition-based or "who does what": Who i
 ### Q1. Who developed the Human Development Index (HDI), and in which year?
 
 - **A.** Amartya Sen, 1995
-- **B.** Mahbub ul Haq with Amartya Sen, 1990
-- **C.** Robert Engle, 1980
+- **B.** Robert Engle, 1980
+- **C.** Mahbub ul Haq with Amartya Sen, 1990
 - **D.** Simon Kuznets, 1970
 
-**Answer: B — Mahbub ul Haq with Amartya Sen, 1990**
+**Answer: C — Mahbub ul Haq with Amartya Sen, 1990**
 **How to solve:** HDI was created by Pakistani economist Mahbub ul Haq with Amartya Sen and launched in the first Human Development Report in 1990 by UNDP. It combines life expectancy (health), education and per-capita income (standard of living).
 
 ### Q2. Which policy resolution gave the public sector the 'commanding heights' of the economy?
 
-- **A.** Industrial Policy Resolution, 1956
-- **B.** Industrial Policy, 1991
+- **A.** Industrial Policy, 1991
+- **B.** Industrial Policy Resolution, 1956
 - **C.** New Economic Policy, 1980
 - **D.** MRTP Act, 1969
 
-**Answer: A — Industrial Policy Resolution, 1956**
+**Answer: B — Industrial Policy Resolution, 1956**
 **How to solve:** The Industrial Policy Resolution of 1956 (based on the Mahalanobis/Avadi model) gave the public sector a leading role in heavy, strategic and infrastructure industries — the 'commanding heights'. The 1991 policy moved towards liberalisation and reduced the public sector's monopoly.
 
 ### Q3. The GST Council is a constitutional body created under which Article?
@@ -194,22 +194,22 @@ Economy questions in NTPC are usually definition-based or "who does what": Who i
 
 ### Q4. GST came into force in India on:
 
-- **A.** 1 April 2016
-- **B.** 1 July 2017
+- **A.** 1 July 2017
+- **B.** 1 April 2016
 - **C.** 1 April 2018
 - **D.** 1 January 2017
 
-**Answer: B — 1 July 2017**
+**Answer: A — 1 July 2017**
 **How to solve:** The Goods and Services Tax (GST) was launched at midnight on 30 June 2017 and came into force on 1 July 2017. It replaced a host of indirect taxes (excise, service tax, VAT, etc.) and is a destination-based tax on value addition.
 
 ### Q5. Who is called the father of modern economics?
 
 - **A.** John Maynard Keynes
-- **B.** Adam Smith
-- **C.** Alfred Marshall
+- **B.** Alfred Marshall
+- **C.** Adam Smith
 - **D.** David Ricardo
 
-**Answer: B — Adam Smith**
+**Answer: C — Adam Smith**
 **How to solve:** Adam Smith, a Scottish economist, is called the father of modern economics. His book 'An Enquiry into the Nature and Causes of the Wealth of Nations' (1776) argued that free markets guided by an 'invisible hand' allocate resources. Keynes is the father of macroeconomics.
 
 ### Q6. India's First Five-Year Plan (1951–56) focused mainly on:

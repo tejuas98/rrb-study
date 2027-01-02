@@ -2,9 +2,9 @@
 
 > Physical features, rivers, climate, soils, forests and the terms the channel flagged.
 
-**Subject:** General Awareness · **Chapter 4 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 12 min
+**Subject:** General Awareness · **Chapter 4 of 20** · **Sprint must-do (also in Full Prep)** · **Read time:** 12 min
 
-Geography questions are usually one-line: which state does the Tropic of Cancer pass through, which river is called Dakshin Ganga, which soil is best for cotton, which is the highest peak of the Andaman & Nicobar Islands. You do not need a detailed atlas for 5 January. Learn this India map plus the world superlatives and the channel's flagged terms.
+Geography questions are usually one-line: which state does the Tropic of Cancer pass through, which river is called Dakshin Ganga, which soil is best for cotton, which is the highest peak of the Andaman & Nicobar Islands. You do not need a detailed atlas for CBT-1. Learn this India map plus the world superlatives and the channel's flagged terms.
 
 ## 1 · India's location, size and neighbours
 
@@ -165,7 +165,7 @@ India is divided into six major physiographic units:
 
 ---
 
-## Chapter practice — 5 questions
+## Chapter practice — 9 questions
 
 > **How to do this:** attempt each question on paper (or in your head) first, then check **Answer** and **How to solve**. Every solution is written step by step, so you learn the method — not just the answer.
 
@@ -181,12 +181,12 @@ India is divided into six major physiographic units:
 
 ### Q2. What is the formula for physiological density of population?
 
-- **A.** Total population ÷ total area
-- **B.** Total population ÷ net cultivated area
+- **A.** Total population ÷ net cultivated area
+- **B.** Total population ÷ total area
 - **C.** Rural population ÷ total area
 - **D.** Net sown area ÷ total area
 
-**Answer: B — Total population ÷ net cultivated area**
+**Answer: A — Total population ÷ net cultivated area**
 **How to solve:** Physiological density = total population ÷ net cultivated area. It shows how many people depend on each unit of cultivable land. Arithmetic density = total population ÷ total geographical area.
 
 ### Q3. Which is the highest mountain peak located in India?
@@ -212,12 +212,52 @@ India is divided into six major physiographic units:
 ### Q5. Which Indian state has the longest coastline?
 
 - **A.** Tamil Nadu
-- **B.** Gujarat
-- **C.** Andhra Pradesh
-- **D.** Maharashtra
+- **B.** Andhra Pradesh
+- **C.** Maharashtra
+- **D.** Gujarat
 
-**Answer: B — Gujarat**
+**Answer: D — Gujarat**
 **How to solve:** Gujarat has the longest coastline among Indian states (about 1,600 km), followed by Andhra Pradesh and Tamil Nadu. India's total coastline is about 7,517 km (mainland plus islands).
+
+### Q6. Which of the following is the national animal of India?
+
+- **A.** Asiatic lion
+- **B.** Indian elephant
+- **C.** Bengal tiger
+- **D.** Snow leopard
+
+**Answer: C — Bengal tiger**
+**How to solve:** The Bengal tiger (Panthera tigris tigris) is India's national animal, adopted in 1972-73; Project Tiger was launched in 1973 and the National Tiger Conservation Authority now oversees tiger conservation. The Indian elephant is the national heritage animal (2010), the Ganges river dolphin the national aquatic animal (2009), the Indian peacock the national bird and the banyan the national tree.
+
+### Q7. Kaziranga National Park, famous for the great Indian one-horned rhinoceros, is located in which state?
+
+- **A.** Assam
+- **B.** West Bengal
+- **C.** Odisha
+- **D.** Arunachal Pradesh
+
+**Answer: A — Assam**
+**How to solve:** Kaziranga National Park lies in the Brahmaputra floodplain of Assam and is a UNESCO World Heritage Site (inscribed in 1985). It holds the largest population of the great Indian one-horned rhinoceros, and also shelters wild water buffalo, swamp deer, elephants and tigers. Manas National Park is Assam's other World Heritage natural site; Sundarbans is in West Bengal and Simlipal in Odisha.
+
+### Q8. The Great Indian Bustard (Godawan) is the state bird of which Indian state?
+
+- **A.** Gujarat
+- **B.** Maharashtra
+- **C.** Madhya Pradesh
+- **D.** Rajasthan
+
+**Answer: D — Rajasthan**
+**How to solve:** The Great Indian Bustard (Ardeotis nigriceps), locally called Godawan, is the state bird of Rajasthan. It is a critically endangered grassland bird, with the largest remaining population in the Desert National Park area of Jaisalmer. Other state birds: Gujarat — greater flamingo; Maharashtra — yellow-footed green pigeon; Madhya Pradesh — Indian paradise flycatcher (dudhraj).
+
+### Q9. Which of the following is the only ape found in India?
+
+- **A.** Rhesus macaque
+- **B.** Nilgiri langur
+- **C.** Hoolock gibbon
+- **D.** Hanuman langur
+
+**Answer: C — Hoolock gibbon**
+**How to solve:** The hoolock gibbon (the western hoolock gibbon, Hoolock hoolock) is the only ape found in India; it lives in the tropical forests of the Northeast (Assam, Meghalaya, Arunachal Pradesh, Nagaland, Manipur, Mizoram and Tripura) and is threatened by habitat loss. Macaques and langurs are monkeys, not apes. Key difference: apes have no tail and generally larger brains; monkeys have tails.
 
 ---
 

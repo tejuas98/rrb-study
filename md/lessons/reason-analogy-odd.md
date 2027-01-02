@@ -2,7 +2,7 @@
 
 > Find the relationship first; then apply the same relationship.
 
-**Subject:** Reasoning · **Chapter 1 of 8** · **Sprint must-do (also in Full Prep)** · **Read time:** 7 min
+**Subject:** Reasoning · **Chapter 1 of 16** · **Sprint must-do (also in Full Prep)** · **Read time:** 7 min
 
 Analogy asks: A is related to B in the same way C is related to what? Odd one out asks: which item does not belong to the group? Both are pattern-recognition questions, and both can be solved in under 30 seconds once you know what to look for.
 
@@ -80,21 +80,21 @@ Ask: what do three of these share that the fourth does not? Check categories in 
 ### Q1. Book : Pages :: Ladder : ?
 
 - **A.** Wood
-- **B.** Rungs
-- **C.** Height
-- **D.** Climb
+- **B.** Height
+- **C.** Climb
+- **D.** Rungs
 
-**Answer: B — Rungs**
+**Answer: D — Rungs**
 **How to solve:** A book is made up of pages; a ladder is made up of rungs (steps). The relation is 'whole : parts'.
 
 ### Q2. Doctor : Hospital :: Teacher : ?
 
-- **A.** Students
-- **B.** Book
-- **C.** School
+- **A.** School
+- **B.** Students
+- **C.** Book
 - **D.** Lesson
 
-**Answer: C — School**
+**Answer: A — School**
 **How to solve:** A doctor works in a hospital; a teacher works in a school. The relation is 'person : workplace'.
 
 ### Q3. Find the odd one out: 3, 5, 7, 9
@@ -111,12 +111,12 @@ Ask: what do three of these share that the fourth does not? Check categories in 
 
 - **A.** Rose
 - **B.** Lily
-- **C.** Lotus
-- **D.** Mango
+- **C.** Mango
+- **D.** Lotus
 
-**Answer: D — Mango**
+**Answer: C — Mango**
 **How to solve:** Rose, Lily and Lotus are flowers; Mango is a fruit. So Mango is the odd one out.
 
 ---
 
-**Previous chapter:** [Full Prep: algebra, geometry, trigonometry & probability](maths-full-extra.md) · **Next chapter:** [Number & letter series](reason-series.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)
+**Previous chapter:** [Elementary statistics & probability](maths-statistics.md) · **Next chapter:** [Number & letter series](reason-series.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)

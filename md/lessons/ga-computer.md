@@ -2,7 +2,7 @@
 
 > Hardware, memory, shortcuts, internet, MS Office and the channel's exact list.
 
-**Subject:** General Awareness · **Chapter 9 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 10 min
+**Subject:** General Awareness · **Chapter 9 of 20** · **Sprint must-do (also in Full Prep)** · **Read time:** 10 min
 
 Computer questions are free marks if you memorise the vocabulary. NTPC asks about input/output devices, memory, generations, shortcuts, file extensions and basic internet terms. The channel's review flagged computers as a core area, so learn every table below and do the Computer quiz.
 
@@ -149,21 +149,21 @@ Computer questions are free marks if you memorise the vocabulary. NTPC asks abou
 ### Q2. What does OMR read?
 
 - **A.** Magnetic ink characters
-- **B.** Marks made by pencil or pen on answer sheets
-- **C.** Fingerprints
-- **D.** Printed text
+- **B.** Fingerprints
+- **C.** Printed text
+- **D.** Marks made by pencil or pen on answer sheets
 
-**Answer: B — Marks made by pencil or pen on answer sheets**
+**Answer: D — Marks made by pencil or pen on answer sheets**
 **How to solve:** OMR = Optical Mark Recognition/Reader. It detects marks (bubbles) on answer sheets by reflected light and is widely used in competitive exam evaluation. OMR does not read magnetic ink (that is MICR) or printed text (OCR).
 
 ### Q3. What is virtual memory?
 
-- **A.** RAM built into the CPU
-- **B.** Hard disk or SSD space used as an extension of RAM
+- **A.** Hard disk or SSD space used as an extension of RAM
+- **B.** RAM built into the CPU
 - **C.** A type of permanent ROM
 - **D.** Storage on a remote server only
 
-**Answer: B — Hard disk or SSD space used as an extension of RAM**
+**Answer: A — Hard disk or SSD space used as an extension of RAM**
 **How to solve:** Virtual memory is a technique in which a portion of secondary storage (hard disk/SSD) is used as an extension of RAM when RAM is full or short. The operating system manages it by paging/swapping data between RAM and disk.
 
 ### Q4. Which of the following is volatile memory?
@@ -188,12 +188,12 @@ Computer questions are free marks if you memorise the vocabulary. NTPC asks abou
 
 ### Q6. What is the full form of LAN?
 
-- **A.** Long Area Network
-- **B.** Local Area Network
+- **A.** Local Area Network
+- **B.** Long Area Network
 - **C.** Linked Access Node
 - **D.** Local Access Network
 
-**Answer: B — Local Area Network**
+**Answer: A — Local Area Network**
 **How to solve:** LAN = Local Area Network, a network covering a small area such as an office, school or home. WAN = Wide Area Network (e.g., the Internet); MAN = Metropolitan Area Network. LANs typically use Ethernet or Wi-Fi.
 
 ### Q7. In a web browser, which shortcut opens a new tab?
@@ -208,12 +208,12 @@ Computer questions are free marks if you memorise the vocabulary. NTPC asks abou
 
 ### Q8. Which device is used to print large maps, engineering drawings and blueprints?
 
-- **A.** Dot matrix printer
-- **B.** Plotter
+- **A.** Plotter
+- **B.** Dot matrix printer
 - **C.** Laser printer
 - **D.** Scanner
 
-**Answer: B — Plotter**
+**Answer: A — Plotter**
 **How to solve:** A plotter is a specialised output device that draws continuous lines with one or more pens, making it ideal for large maps, blueprints, charts and CAD drawings. A scanner is an input device; laser and dot-matrix printers print text/pages.
 
 ---

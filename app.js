@@ -31,7 +31,6 @@
 
   const KEY = 'railwayPrep.v1';
   const DAY = 86400000;
-  const EXAM_LOCAL = new Date(2027, 0, 5);
 
   /* ------------------------------------------------------------------ icons */
   const ICONS = {
@@ -128,9 +127,6 @@
   function startOfDay(d) {
     const x = d || new Date();
     return new Date(x.getFullYear(), x.getMonth(), x.getDate());
-  }
-  function daysLeft() {
-    return Math.round((EXAM_LOCAL - startOfDay(new Date())) / DAY);
   }
   function fmtShortDate(iso) {
     const d = new Date(iso);
@@ -293,9 +289,6 @@
     const days = sprintDays();
     if (!days.length) return 0;
     if (ui.sprintDay !== null && ui.sprintDay >= 0 && ui.sprintDay < days.length) return ui.sprintDay;
-    const today = dateKey();
-    const exact = days.findIndex((d) => d.date === today);
-    if (exact >= 0) return exact;
     let idx = days.findIndex((d) => d.tasks.some((t) => !state.tasks[t.id]));
     if (idx < 0) idx = days.length - 1;
     return idx;
@@ -563,7 +556,7 @@
   function renderToday() {
     const top = topbarHTML({
       brand: true,
-      kicker: state.track === 'sprint' ? 'Sprint · 5 Jan 2027' : 'Full Prep · Next attempt',
+      kicker: state.track === 'sprint' ? 'Sprint · 4-day plan' : 'Full Prep · Next attempt',
       title: META.appName || 'Railway Prep',
       actions: TOP_ACTIONS
     });
@@ -578,20 +571,10 @@
     const done = dayDone(day);
     const total = day.tasks.length;
     const pct = total ? Math.round(done / total * 100) : 0;
-    const dl = daysLeft();
-    let kicker = day.label + ' · ' + (dl > 1 ? dl + ' days to go' : dl === 1 ? '1 day to go' : dl === 0 ? 'Exam day' : 'Exam done');
-    let title, sub;
-    if (dl < 0) {
-      title = 'The exam is done.';
-      sub = 'Rest, then switch to Full Prep to start the next attempt.';
-    } else if (dl === 0) {
-      title = 'Exam day. Collect sure marks.';
-      sub = 'No new topics. Breathe, follow the 90-minute plan, and skip blind guesses.';
-    } else {
-      const head = day.title.split(':')[0];
-      title = day.id === 'day1' && idx === 0 ? greet() + '. ' + head + '.' : 'Day ' + (idx + 1) + ': ' + head + '.';
-      sub = day.focus;
-    }
+    const kicker = day.label;
+    const head = day.title.split(':')[0];
+    const title = day.id === 'day1' && idx === 0 ? greet() + '. ' + head + '.' : 'Day ' + (idx + 1) + ': ' + head + '.';
+    const sub = day.focus;
     let html = heroHTML({
       seg: true,
       kicker: kicker,
@@ -600,21 +583,15 @@
       ringPct: pct,
       stats: [
         { v: done + '/' + total, l: 'tasks today' },
-        { v: dl > 0 ? String(dl) : dl === 0 ? 'Today' : 'Done', l: dl > 0 ? 'days to exam' : 'exam status' }
+        { v: 'Day ' + (idx + 1) + ' of ' + days.length, l: '4-day plan' }
       ]
     });
-    if (dl < 0) {
-      html += '<div class="note-box mt16"><strong>This exam date has passed.</strong> Switch to Full Prep to begin the next-attempt roadmap, or keep reviewing these lessons.' +
-        '<div class="mt8"><button class="btn small primary" data-act="set-track" data-track="full">Switch to Full Prep</button></div></div>';
-    }
-    if (dl >= 0) {
-      html += '<div class="chips mt16" aria-label="Jump to sprint day">' +
-        days.map((d, i) => '<button class="chip ' + (i === idx ? 'active' : '') + '" data-act="pick-day" data-i="' + i + '">' + esc(d.short || ('Day ' + (i + 1))) + ' <span class="count">' + dayDone(d) + '/' + d.tasks.length + '</span></button>').join('') +
-        '</div>';
-    }
+    html += '<div class="chips mt16" aria-label="Jump to sprint day">' +
+      days.map((d, i) => '<button class="chip ' + (i === idx ? 'active' : '') + '" data-act="pick-day" data-i="' + i + '">' + esc(d.short || ('Day ' + (i + 1))) + ' <span class="count">' + dayDone(d) + '/' + d.tasks.length + '</span></button>').join('') +
+      '</div>';
     html += '<div class="section-head"><div class="h2">Today\u2019s mission</div><span class="small muted">' + done + ' of ' + total + ' done</span></div>';
     html += '<div class="stack">' + day.tasks.map((t) => taskHTML(t, !!state.tasks[t.id])).join('') + '</div>';
-    if (day.id === 'day4' && dl >= 0) {
+    if (day.id === 'day4') {
       html += '<div class="note-box mt12"><strong>No new topics today.</strong> Revise your notes, look only at your error log and formula sheets, pack your documents, and sleep early. Trust what you already know.</div>';
     }
     html += '<div class="section-head"><div class="h2">Quick actions</div></div>' + quickGridHTML();
@@ -680,7 +657,7 @@
   /* ------------------------------------------------------------------ learn */
   function renderLearn() {
     const top = topbarHTML({
-      kicker: state.track === 'sprint' ? 'Sprint · 5 Jan 2027' : 'Full Prep · Next attempt',
+      kicker: state.track === 'sprint' ? 'Sprint · 4-day plan' : 'Full Prep · Next attempt',
       title: 'Learn',
       actions: TOP_ACTIONS
     });
@@ -753,7 +730,7 @@
       (l.mustSprint ? '<span class="pill primary">Sprint must-do</span>' : '<span class="pill">Full Prep</span>') +
       (done ? '<span class="pill green">' + icon('check', 2.6) + ' Completed</span>' : '') + '</div></div>';
     if (l.track === 'full' && state.track === 'sprint') {
-      html += '<div class="note-box mt12"><strong>Full Prep lesson.</strong> This is not needed for the 5 Jan sprint. It is here for the next attempt \u2014 switch to Full Prep when you are ready to go deeper.</div>';
+      html += '<div class="note-box mt12"><strong>Full Prep lesson.</strong> This chapter goes deeper than the sprint essentials and is part of the complete course \u2014 come back to it whenever you are ready to go deeper.</div>';
     }
     html += '<div class="reader-tools"><div class="font-toggle" role="group" aria-label="Lesson text size">' + fontBtns + '</div>' +
       '<span class="small muted">' + (idx + 1) + ' of ' + list.length + '</span></div>';
@@ -1534,7 +1511,7 @@
         '<span class="deck-counts">' + (ds.dueAll ? '<b>' + ds.dueAll + '</b> ready' : (ds.known === ds.total ? 'All learned' : '\u2014')) + '<br>' + ds.known + '/' + ds.total + ' learned</span>' +
         '</button>';
     }).join('');
-    html += '<div class="note-box mt16"><strong>How it works:</strong> tap a card to reveal the answer, then grade yourself. <em>Again</em> brings it back in 10 minutes, <em>Good</em> in 1 day, <em>Easy</em> in 3 days. New cards are always ready. For the 5 Jan sprint, study the <em>Sprint</em>-friendly topics: formulas, art &amp; culture, polity, geography, economy, science, static GK and current affairs.</div>';
+    html += '<div class="note-box mt16"><strong>How it works:</strong> tap a card to reveal the answer, then grade yourself. <em>Again</em> brings it back in 10 minutes, <em>Good</em> in 1 day, <em>Easy</em> in 3 days. New cards are always ready. In the Sprint track, study the <em>Sprint</em>-friendly topics: formulas, art &amp; culture, polity, geography, economy, science, static GK and current affairs.</div>';
     html += '</div>';
     return { top: top, view: html };
   }
@@ -1632,7 +1609,7 @@
   /* ------------------------------------------------------------------ plan */
   function renderPlan() {
     const top = topbarHTML({
-      kicker: state.track === 'sprint' ? 'Sprint · 5 Jan 2027' : 'Full Prep · Next attempt',
+      kicker: state.track === 'sprint' ? 'Sprint · 4-day plan' : 'Full Prep · Next attempt',
       title: 'Plan',
       actions: TOP_ACTIONS
     });
@@ -1656,7 +1633,7 @@
     days.forEach((d) => { total += d.tasks.length; done += dayDone(d); });
     const pct = total ? Math.round(done / total * 100) : 0;
     const t = TRACKS.sprint || {};
-    let html = '<div class="card mt12"><div class="eyebrow">1\u20134 January 2027 \u00b7 exam on 5 January</div><div class="h2 mt4">' + esc(t.title || '4-Day Sprint') + '</div>' +
+    let html = '<div class="card mt12"><div class="eyebrow">Four days \u00b7 zero to marks</div><div class="h2 mt4">' + esc(t.title || '4-Day Sprint') + '</div>' +
       '<p class="small muted mt8" style="line-height:1.55">' + esc(t.description || '') + '</p>' +
       '<div class="between mt16 small strong"><span>' + done + ' of ' + total + ' tasks done</span><span>' + pct + '%</span></div>' +
       '<div class="progress mt8"><i style="width:' + pct + '%"></i></div></div>';
@@ -1669,7 +1646,7 @@
       return '<div class="acc card ' + (open ? 'open' : '') + '">' +
         '<button class="acc-head" data-act="toggle-day" data-id="' + d.id + '" aria-expanded="' + open + '">' +
         '<span class="acc-day"><small>DAY</small><b>' + (i + 1) + '</b></span>' +
-        '<span class="grow"><span class="acc-title" style="display:block">' + esc(d.title) + '</span><span class="acc-sub" style="display:block">' + esc(parts[1] || d.date) + ' \u00b7 ' + dn + '/' + d.tasks.length + ' done</span></span>' +
+        '<span class="grow"><span class="acc-title" style="display:block">' + esc(d.title) + '</span><span class="acc-sub" style="display:block">' + esc(parts[1] || '') + ' \u00b7 ' + dn + '/' + d.tasks.length + ' done</span></span>' +
         '<span class="acc-chev">' + icon('down') + '</span></button>' +
         '<div class="acc-body">' + (d.focus ? '<p class="small muted" style="padding:0 4px 10px;line-height:1.5">' + esc(d.focus) + '</p>' : '') +
         d.tasks.map((tk) => taskHTML(tk, !!state.tasks[tk.id])).join('') + '</div></div>';
@@ -1680,7 +1657,7 @@
   function planExamDay() {
     const e = SPRINT.examDay;
     if (!e) return '<div class="note-box mt12">No exam-day plan found.</div>';
-    let html = '<div class="card mt12"><div class="eyebrow">Tuesday, 5 January 2027</div><div class="h2 mt4">' + esc(e.title) + '</div>' +
+    let html = '<div class="card mt12"><div class="eyebrow">Exam day \u00b7 100 questions, 90 minutes</div><div class="h2 mt4">' + esc(e.title) + '</div>' +
       '<p class="small muted mt8" style="line-height:1.55">' + esc(e.intro) + '</p></div>';
     html += '<div class="card mt12"><div class="eyebrow">The 90-minute order</div><div class="mt8">' + (e.blocks || []).map((b) =>
       '<div class="exam-block"><div class="exam-window">' + esc(b.window) + '</div><div><div class="exam-sec">' + esc(b.section) + '</div><div class="exam-plan">' + esc(b.plan) + '</div></div></div>'

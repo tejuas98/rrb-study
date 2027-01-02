@@ -1,6 +1,6 @@
 # General Awareness — Zero to Top (RRB NTPC CBT-1)
 
-**13 complete chapters** · **92 chapter-practice questions with step-by-step solutions** · zero-base explanations, worked examples, memory hooks and "Remember this" boxes.
+**20 complete chapters** · **146 chapter-practice questions with step-by-step solutions** · zero-base explanations, worked examples, memory hooks and "Remember this" boxes.
 
 > **How this book works:** read one chapter slowly (concept → worked examples → "Remember this"), then solve the **Chapter practice** at the end of that chapter, check each **How to solve**, and only then move to the next chapter. Every chapter is included below in full. The chapter links open the same chapter as a single file with the practice and next-chapter link at the end.
 
@@ -9,16 +9,23 @@
 1. [Art & culture: the easiest GA marks](lessons/ga-art-culture.md) — Classical dances, folk arts, UNESCO tags and academies — learn the pairs. · *3 practice Qs* **(Sprint must-do)**
 2. [History: ancient, medieval & modern India](lessons/ga-history.md) — The names, dates and 'who did what' that RRB actually asks. · *4 practice Qs* **(Sprint must-do)**
 3. [Indian polity & Constitution](lessons/ga-polity.md) — Parts, Articles, rights, Parliament and amendments — the channel's second favourite zone. · *4 practice Qs* **(Sprint must-do)**
-4. [Geography: India & the world in one map](lessons/ga-geography.md) — Physical features, rivers, climate, soils, forests and the terms the channel flagged. · *5 practice Qs* **(Sprint must-do)**
+4. [Geography: India & the world in one map](lessons/ga-geography.md) — Physical features, rivers, climate, soils, forests and the terms the channel flagged. · *9 practice Qs* **(Sprint must-do)**
 5. [Economy: money, banks, budget & taxes](lessons/ga-economy.md) — The basics RRB asks — plus the channel's exact economy facts. · *7 practice Qs* **(Sprint must-do)**
 6. [Physics one-liners that actually get asked](lessons/ga-physics.md) — Units, motion, light, electricity and the channel's exact science facts. · *5 practice Qs* **(Sprint must-do)**
 7. [Chemistry: bonds, reactions & everyday chemicals](lessons/ga-chemistry.md) — Atomic structure, periodic table, acids–bases, metals and the channel's flagged laws. · *5 practice Qs* **(Sprint must-do)**
 8. [Biology: the human body, plants & life processes](lessons/ga-biology.md) — Cell, tissues, digestion, circulation, genetics, vitamins and the channel's reproduction facts. · *8 practice Qs* **(Sprint must-do)**
 9. [Computer awareness: every one-liner RRB asks](lessons/ga-computer.md) — Hardware, memory, shortcuts, internet, MS Office and the channel's exact list. · *8 practice Qs* **(Sprint must-do)**
-10. [Static GK + Railways: symbols, awards, days, sports & schemes](lessons/ga-static-gk.md) — The mixed bag RRB loves — with a full railway section because this is a railway exam. · *11 practice Qs* **(Sprint must-do)**
+10. [Static GK + Railways: symbols, awards, days, sports & schemes](lessons/ga-static-gk.md) — The mixed bag RRB loves — with a full railway section because this is a railway exam. · *15 practice Qs* **(Sprint must-do)**
 11. [Current Affairs 2026: the verified capsule](lessons/ga-current-affairs.md) — Nobel, awards, sports, summits, defence, films and the channel's high-probability list — all checked. · *32 practice Qs* **(Sprint must-do)**
 12. [Full Prep: extended history, polity, economy & railways](lessons/ga-full-history-polity.md) — The next layer after the sprint lessons — for the aspirant who wants 30+ in GA. *(Full Prep)*
-13. [Full Prep: environment, science–tech & the current-affairs system](lessons/ga-full-environment-tech.md) — Climate conventions, space and defence, biotech, computers and a repeatable monthly CA method. *(Full Prep)*
+13. [Full Prep: environment, science–tech & the current-affairs system](lessons/ga-full-environment-tech.md) — Climate conventions, space and defence, biotech, computers and a repeatable monthly CA method. · *4 practice Qs* *(Full Prep)*
+14. [Indian literature from zero](lessons/ga-literature.md) — Classical languages, ancient epics, Bhakti & Sufi poets, modern authors, regional writers and literary awards. · *6 practice Qs* *(Full Prep)*
+15. [Monuments & places from zero](lessons/ga-monuments.md) — UNESCO World Heritage Sites, famous monuments and their builders, natural landmarks, dams and city nicknames. · *6 practice Qs* *(Full Prep)*
+16. [World & social–economic geography from zero](lessons/ga-world-geography.md) — Earth basics, continents and oceans, world rivers and mountains, capitals and currencies, and human/economic geography. · *6 practice Qs* *(Full Prep)*
+17. [Abbreviations & full forms from zero](lessons/ga-abbreviations.md) — Government, banking, railway, defence, international organisations, science, computer and everyday abbreviations in organised tables. · *6 practice Qs* *(Full Prep)*
+18. [Transport systems from zero](lessons/ga-transport.md) — Indian Railways, roads, aviation, waterways, ports, pipelines, freight corridors and multimodal logistics — facts NTPC loves. · *6 practice Qs* *(Full Prep)*
+19. [Great personalities & awards from zero](lessons/ga-personalities.md) — National awards, Bharat Ratna, freedom fighters, scientists, artists, sportspersons and the famous titles attached to them. · *6 practice Qs* *(Full Prep)*
+20. [Organisations & institutions from zero](lessons/ga-organizations.md) — United Nations system, world financial and trade bodies, regional groupings, and India's constitutional, regulatory, research and railway organisations with headquarters. · *6 practice Qs* *(Full Prep)*
 
 ---
 
@@ -26,7 +33,7 @@
 
 > Classical dances, folk arts, UNESCO tags and academies — learn the pairs.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 9 min · **Chapter 1 of 13**
+**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 9 min · **Chapter 1 of 20**
 
 Art and culture questions are pure memory, and the same names repeat: dance ↔ state, dance ↔ founder, item ↔ dance, folk art ↔ state. The Telegram channel review flagged art & culture as a favourite area. Learn the tables below and you should walk into the exam with 3–5 sure marks.
 
@@ -132,32 +139,32 @@ UNESCO's ICH list protects living traditions — songs, dances, festivals, craft
 
 ### Q1. Who founded Sattriya dance?
 
-- **A.** Siddhendra Yogi
-- **B.** Srimanta Sankardeva
+- **A.** Srimanta Sankardeva
+- **B.** Siddhendra Yogi
 - **C.** Kelucharan Mohapatra
 - **D.** Birju Maharaj
 
-**Answer: B — Srimanta Sankardeva**
+**Answer: A — Srimanta Sankardeva**
 **How to solve:** Sattriya was founded by the 15th-century saint-reformer Srimanta Sankardeva in the satras (monasteries) of Assam. It was recognised as a classical dance in 2000 — the 8th and latest addition to the classical list. Siddhendra Yogi is linked to Kuchipudi and Kelucharan Mohapatra to Odissi.
 
 ### Q2. Which dance uses Tarangam and Bhamakalapam?
 
 - **A.** Bharatanatyam
-- **B.** Kathakali
-- **C.** Kuchipudi
+- **B.** Kuchipudi
+- **C.** Kathakali
 - **D.** Manipuri
 
-**Answer: C — Kuchipudi**
+**Answer: B — Kuchipudi**
 **How to solve:** Tarangam is Kuchipudi's famous item where the dancer performs on the rim of a brass pot, often balancing a pot of water on the head. Bhamakalapam is a Kuchipudi dance-drama centred on Satyabhama. Kuchipudi comes from Andhra Pradesh and was systematised by Siddhendra Yogi.
 
 ### Q3. Which classical dance is associated with Tribhangi?
 
 - **A.** Kathak
-- **B.** Manipuri
-- **C.** Odissi
+- **B.** Odissi
+- **C.** Manipuri
 - **D.** Mohiniyattam
 
-**Answer: C — Odissi**
+**Answer: B — Odissi**
 **How to solve:** Tribhangi is the three-bend posture — bends at the head/neck, torso and knee — that gives Odissi its sculptural grace. Odissi belongs to Odisha; Kelucharan Mohapatra was its great exponent. Tribhanga (three bends) is also seen in Odissi temple sculpture.
 
 ---
@@ -168,7 +175,7 @@ UNESCO's ICH list protects living traditions — songs, dances, festivals, craft
 
 > The names, dates and 'who did what' that RRB actually asks.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 12 min · **Chapter 2 of 13**
+**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 12 min · **Chapter 2 of 20**
 
 History looks huge, but NTPC tests a small set of high-frequency facts: IVC sites, Buddhism/Jainism, Mauryas, Guptas, Delhi Sultanate, Mughals and the freedom struggle. The channel review flagged history as a core area. Read this as a story with dates, then hammer the tables and the quiz.
 
@@ -334,11 +341,11 @@ History looks huge, but NTPC tests a small set of high-frequency facts: IVC site
 ### Q1. In which language is the Tripitaka written?
 
 - **A.** Sanskrit
-- **B.** Pali
-- **C.** Prakrit
-- **D.** Tamil
+- **B.** Prakrit
+- **C.** Tamil
+- **D.** Pali
 
-**Answer: B — Pali**
+**Answer: D — Pali**
 **How to solve:** The Tripitaka ('three baskets' — Vinaya, Sutta and Abhidhamma Pitaka) is the Buddhist canon written in Pali. Ashoka's inscriptions were largely in Prakrit (written in Brahmi), which is a related but different point.
 
 ### Q2. Who wrote the Prayag Prashasti, and about whom?
@@ -364,11 +371,11 @@ History looks huge, but NTPC tests a small set of high-frequency facts: IVC site
 ### Q4. Which three dynasties fought the Tripartite Struggle?
 
 - **A.** Palas, Cholas and Chalukyas
-- **B.** Palas, Rashtrakutas and Gurjara-Pratiharas
-- **C.** Cholas, Pandyas and Cheras
-- **D.** Ghaznavids, Ghurids and Khiljis
+- **B.** Cholas, Pandyas and Cheras
+- **C.** Ghaznavids, Ghurids and Khiljis
+- **D.** Palas, Rashtrakutas and Gurjara-Pratiharas
 
-**Answer: B — Palas, Rashtrakutas and Gurjara-Pratiharas**
+**Answer: D — Palas, Rashtrakutas and Gurjara-Pratiharas**
 **How to solve:** The Tripartite Struggle (roughly 8th–9th centuries) was fought for control of Kannauj among the Palas of Bengal, the Gurjara-Pratiharas of western/central India and the Rashtrakutas of the Deccan. It weakened all three.
 
 ---
@@ -379,7 +386,7 @@ History looks huge, but NTPC tests a small set of high-frequency facts: IVC site
 
 > Parts, Articles, rights, Parliament and amendments — the channel's second favourite zone.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 13 min · **Chapter 3 of 13**
+**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 13 min · **Chapter 3 of 20**
 
 Polity is the most predictable part of GA: the same Articles and concepts come back in different words. Do not try to memorise the whole Constitution. Learn the parts and Article numbers below, understand how Parliament and the courts work, and practise the quiz.
 
@@ -554,11 +561,11 @@ Polity is the most predictable part of GA: the same Articles and concepts come b
 ### Q1. Which Article of the Constitution contains Fundamental Duties?
 
 - **A.** Article 32
-- **B.** Article 44
-- **C.** Article 51A
+- **B.** Article 51A
+- **C.** Article 44
 - **D.** Article 105
 
-**Answer: C — Article 51A**
+**Answer: B — Article 51A**
 **How to solve:** Fundamental Duties are in Part IVA, Article 51A — added by the 42nd Amendment (1976) on the Swaran Singh Committee's recommendation. There were originally 10 duties; the 86th Amendment (2002) added the 11th (education of children aged 6–14).
 
 ### Q2. Which Article protects the privileges of Members of Parliament?
@@ -599,9 +606,9 @@ Polity is the most predictable part of GA: the same Articles and concepts come b
 
 > Physical features, rivers, climate, soils, forests and the terms the channel flagged.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 12 min · **Chapter 4 of 13**
+**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 12 min · **Chapter 4 of 20**
 
-Geography questions are usually one-line: which state does the Tropic of Cancer pass through, which river is called Dakshin Ganga, which soil is best for cotton, which is the highest peak of the Andaman & Nicobar Islands. You do not need a detailed atlas for 5 January. Learn this India map plus the world superlatives and the channel's flagged terms.
+Geography questions are usually one-line: which state does the Tropic of Cancer pass through, which river is called Dakshin Ganga, which soil is best for cotton, which is the highest peak of the Andaman & Nicobar Islands. You do not need a detailed atlas for CBT-1. Learn this India map plus the world superlatives and the channel's flagged terms.
 
 ## 1 · India's location, size and neighbours
 
@@ -762,7 +769,7 @@ India is divided into six major physiographic units:
 
 ---
 
-## Chapter practice — 5 questions
+## Chapter practice — 9 questions
 
 > **How to do this:** attempt each question on paper (or in your head) first, then check **Answer** and **How to solve**. Every solution is written step by step, so you learn the method — not just the answer.
 
@@ -778,12 +785,12 @@ India is divided into six major physiographic units:
 
 ### Q2. What is the formula for physiological density of population?
 
-- **A.** Total population ÷ total area
-- **B.** Total population ÷ net cultivated area
+- **A.** Total population ÷ net cultivated area
+- **B.** Total population ÷ total area
 - **C.** Rural population ÷ total area
 - **D.** Net sown area ÷ total area
 
-**Answer: B — Total population ÷ net cultivated area**
+**Answer: A — Total population ÷ net cultivated area**
 **How to solve:** Physiological density = total population ÷ net cultivated area. It shows how many people depend on each unit of cultivable land. Arithmetic density = total population ÷ total geographical area.
 
 ### Q3. Which is the highest mountain peak located in India?
@@ -809,12 +816,52 @@ India is divided into six major physiographic units:
 ### Q5. Which Indian state has the longest coastline?
 
 - **A.** Tamil Nadu
-- **B.** Gujarat
-- **C.** Andhra Pradesh
-- **D.** Maharashtra
+- **B.** Andhra Pradesh
+- **C.** Maharashtra
+- **D.** Gujarat
 
-**Answer: B — Gujarat**
+**Answer: D — Gujarat**
 **How to solve:** Gujarat has the longest coastline among Indian states (about 1,600 km), followed by Andhra Pradesh and Tamil Nadu. India's total coastline is about 7,517 km (mainland plus islands).
+
+### Q6. Which of the following is the national animal of India?
+
+- **A.** Asiatic lion
+- **B.** Indian elephant
+- **C.** Bengal tiger
+- **D.** Snow leopard
+
+**Answer: C — Bengal tiger**
+**How to solve:** The Bengal tiger (Panthera tigris tigris) is India's national animal, adopted in 1972-73; Project Tiger was launched in 1973 and the National Tiger Conservation Authority now oversees tiger conservation. The Indian elephant is the national heritage animal (2010), the Ganges river dolphin the national aquatic animal (2009), the Indian peacock the national bird and the banyan the national tree.
+
+### Q7. Kaziranga National Park, famous for the great Indian one-horned rhinoceros, is located in which state?
+
+- **A.** Assam
+- **B.** West Bengal
+- **C.** Odisha
+- **D.** Arunachal Pradesh
+
+**Answer: A — Assam**
+**How to solve:** Kaziranga National Park lies in the Brahmaputra floodplain of Assam and is a UNESCO World Heritage Site (inscribed in 1985). It holds the largest population of the great Indian one-horned rhinoceros, and also shelters wild water buffalo, swamp deer, elephants and tigers. Manas National Park is Assam's other World Heritage natural site; Sundarbans is in West Bengal and Simlipal in Odisha.
+
+### Q8. The Great Indian Bustard (Godawan) is the state bird of which Indian state?
+
+- **A.** Gujarat
+- **B.** Maharashtra
+- **C.** Madhya Pradesh
+- **D.** Rajasthan
+
+**Answer: D — Rajasthan**
+**How to solve:** The Great Indian Bustard (Ardeotis nigriceps), locally called Godawan, is the state bird of Rajasthan. It is a critically endangered grassland bird, with the largest remaining population in the Desert National Park area of Jaisalmer. Other state birds: Gujarat — greater flamingo; Maharashtra — yellow-footed green pigeon; Madhya Pradesh — Indian paradise flycatcher (dudhraj).
+
+### Q9. Which of the following is the only ape found in India?
+
+- **A.** Rhesus macaque
+- **B.** Nilgiri langur
+- **C.** Hoolock gibbon
+- **D.** Hanuman langur
+
+**Answer: C — Hoolock gibbon**
+**How to solve:** The hoolock gibbon (the western hoolock gibbon, Hoolock hoolock) is the only ape found in India; it lives in the tropical forests of the Northeast (Assam, Meghalaya, Arunachal Pradesh, Nagaland, Manipur, Mizoram and Tripura) and is threatened by habitat loss. Macaques and langurs are monkeys, not apes. Key difference: apes have no tail and generally larger brains; monkeys have tails.
 
 ---
 
@@ -824,7 +871,7 @@ India is divided into six major physiographic units:
 
 > The basics RRB asks — plus the channel's exact economy facts.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 12 min · **Chapter 5 of 13**
+**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 12 min · **Chapter 5 of 20**
 
 Economy questions in NTPC are usually definition-based or "who does what": Who issues currency? Who chairs the GST Council? What is repo rate? When was GST launched? Read this lesson for the logic, then memorise the tables and channel facts.
 
@@ -987,21 +1034,21 @@ Economy questions in NTPC are usually definition-based or "who does what": Who i
 ### Q1. Who developed the Human Development Index (HDI), and in which year?
 
 - **A.** Amartya Sen, 1995
-- **B.** Mahbub ul Haq with Amartya Sen, 1990
-- **C.** Robert Engle, 1980
+- **B.** Robert Engle, 1980
+- **C.** Mahbub ul Haq with Amartya Sen, 1990
 - **D.** Simon Kuznets, 1970
 
-**Answer: B — Mahbub ul Haq with Amartya Sen, 1990**
+**Answer: C — Mahbub ul Haq with Amartya Sen, 1990**
 **How to solve:** HDI was created by Pakistani economist Mahbub ul Haq with Amartya Sen and launched in the first Human Development Report in 1990 by UNDP. It combines life expectancy (health), education and per-capita income (standard of living).
 
 ### Q2. Which policy resolution gave the public sector the 'commanding heights' of the economy?
 
-- **A.** Industrial Policy Resolution, 1956
-- **B.** Industrial Policy, 1991
+- **A.** Industrial Policy, 1991
+- **B.** Industrial Policy Resolution, 1956
 - **C.** New Economic Policy, 1980
 - **D.** MRTP Act, 1969
 
-**Answer: A — Industrial Policy Resolution, 1956**
+**Answer: B — Industrial Policy Resolution, 1956**
 **How to solve:** The Industrial Policy Resolution of 1956 (based on the Mahalanobis/Avadi model) gave the public sector a leading role in heavy, strategic and infrastructure industries — the 'commanding heights'. The 1991 policy moved towards liberalisation and reduced the public sector's monopoly.
 
 ### Q3. The GST Council is a constitutional body created under which Article?
@@ -1016,22 +1063,22 @@ Economy questions in NTPC are usually definition-based or "who does what": Who i
 
 ### Q4. GST came into force in India on:
 
-- **A.** 1 April 2016
-- **B.** 1 July 2017
+- **A.** 1 July 2017
+- **B.** 1 April 2016
 - **C.** 1 April 2018
 - **D.** 1 January 2017
 
-**Answer: B — 1 July 2017**
+**Answer: A — 1 July 2017**
 **How to solve:** The Goods and Services Tax (GST) was launched at midnight on 30 June 2017 and came into force on 1 July 2017. It replaced a host of indirect taxes (excise, service tax, VAT, etc.) and is a destination-based tax on value addition.
 
 ### Q5. Who is called the father of modern economics?
 
 - **A.** John Maynard Keynes
-- **B.** Adam Smith
-- **C.** Alfred Marshall
+- **B.** Alfred Marshall
+- **C.** Adam Smith
 - **D.** David Ricardo
 
-**Answer: B — Adam Smith**
+**Answer: C — Adam Smith**
 **How to solve:** Adam Smith, a Scottish economist, is called the father of modern economics. His book 'An Enquiry into the Nature and Causes of the Wealth of Nations' (1776) argued that free markets guided by an 'invisible hand' allocate resources. Keynes is the father of macroeconomics.
 
 ### Q6. India's First Five-Year Plan (1951–56) focused mainly on:
@@ -1062,7 +1109,7 @@ Economy questions in NTPC are usually definition-based or "who does what": Who i
 
 > Units, motion, light, electricity and the channel's exact science facts.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 11 min · **Chapter 6 of 13**
+**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 11 min · **Chapter 6 of 20**
 
 RRB science is not a physics degree. It asks definitions, units, formulas and everyday 'why' questions. This lesson gives you the minimum you must know, explains each formula in plain words, and ends with the channel-flagged facts (mirage, Ohm's law, R = ρL/A, Apsara) that are most likely to appear.
 
@@ -1180,31 +1227,31 @@ RRB science is not a physics degree. It asks definitions, units, formulas and ev
 ### Q1. Why does a mirage form on a hot road?
 
 - **A.** Reflection by clouds
-- **B.** Total internal reflection due to atmospheric refraction
-- **C.** Diffraction of light
-- **D.** Polarisation of light
+- **B.** Diffraction of light
+- **C.** Polarisation of light
+- **D.** Total internal reflection due to atmospheric refraction
 
-**Answer: B — Total internal reflection due to atmospheric refraction**
+**Answer: D — Total internal reflection due to atmospheric refraction**
 **How to solve:** On hot days, air near the ground becomes hotter and less dense, so its refractive index is lower. Light from the sky or distant objects bends more and more as it passes through these layers and undergoes total internal reflection, producing a virtual, inverted image of the sky — a mirage.
 
 ### Q2. What is the SI unit of force?
 
 - **A.** Joule
 - **B.** Watt
-- **C.** Newton
-- **D.** Pascal
+- **C.** Pascal
+- **D.** Newton
 
-**Answer: C — Newton**
+**Answer: D — Newton**
 **How to solve:** The SI unit of force is the newton (N), defined as the force that gives a 1 kg mass an acceleration of 1 m/s² (F = ma). Joule = energy; watt = power; pascal = pressure.
 
 ### Q3. Ohm's law is expressed as:
 
-- **A.** V = IR
-- **B.** P = VI
+- **A.** P = VI
+- **B.** V = IR
 - **C.** V = I/R
 - **D.** R = VI
 
-**Answer: A — V = IR**
+**Answer: B — V = IR**
 **How to solve:** Ohm's law: potential difference V = current I × resistance R, so V = IR. P = VI is the electric power formula. Resistance R = V/I, not I/R or VI.
 
 ### Q4. A wire is stretched so that its length is doubled and its radius is halved. Its resistance becomes:
@@ -1219,12 +1266,12 @@ RRB science is not a physics degree. It asks definitions, units, formulas and ev
 
 ### Q5. The speed of light is fastest in:
 
-- **A.** Vacuum
-- **B.** Water
-- **C.** Glass
-- **D.** Diamond
+- **A.** Water
+- **B.** Glass
+- **C.** Diamond
+- **D.** Vacuum
 
-**Answer: A — Vacuum**
+**Answer: D — Vacuum**
 **How to solve:** Light travels fastest in vacuum — about 3 × 10⁸ m/s (299,792,458 m/s). It slows down in denser media: refractive index n = c/v. That is why a pencil appears bent in water (refraction).
 
 ---
@@ -1235,9 +1282,9 @@ RRB science is not a physics degree. It asks definitions, units, formulas and ev
 
 > Atomic structure, periodic table, acids–bases, metals and the channel's flagged laws.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 11 min · **Chapter 7 of 13**
+**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 11 min · **Chapter 7 of 20**
 
-Chemistry questions in NTPC usually test one clear fact: which bond is formed, what is the chemical name or formula of a common substance, what happens when an acid meets a base, or who gave a particular law. Learn the tables and formulas here; you do not need long reaction mechanisms for 5 January.
+Chemistry questions in NTPC usually test one clear fact: which bond is formed, what is the chemical name or formula of a common substance, what happens when an acid meets a base, or who gave a particular law. Learn the tables and formulas here; you do not need long reaction mechanisms for CBT-1.
 
 ## 1 · Matter, atom & the periodic table
 
@@ -1353,12 +1400,12 @@ Chemistry questions in NTPC usually test one clear fact: which bond is formed, w
 
 ### Q1. Which type of bond is formed by the transfer of electrons?
 
-- **A.** Covalent bond
-- **B.** Ionic bond
+- **A.** Ionic bond
+- **B.** Covalent bond
 - **C.** Metallic bond
 - **D.** Hydrogen bond
 
-**Answer: B — Ionic bond**
+**Answer: A — Ionic bond**
 **How to solve:** An ionic (electrovalent) bond forms when one atom transfers electrons to another, creating oppositely charged ions held by electrostatic attraction — e.g., NaCl (Na⁺Cl⁻), MgO, CaO. A covalent bond forms by sharing electrons — e.g., H₂, O₂, CH₄, H₂O.
 
 ### Q2. Which gas is produced when a metal such as zinc reacts with dilute hydrochloric acid?
@@ -1374,21 +1421,21 @@ Chemistry questions in NTPC usually test one clear fact: which bond is formed, w
 ### Q3. What is the pH of a neutral solution at 25 °C?
 
 - **A.** 0
-- **B.** 7
-- **C.** 10
+- **B.** 10
+- **C.** 7
 - **D.** 14
 
-**Answer: B — 7**
+**Answer: C — 7**
 **How to solve:** At 25 °C a neutral solution has pH 7 (pure water). pH below 7 = acidic; above 7 = basic/alkaline. The pH scale runs from 0 to 14; litmus turns red in acid and blue in base.
 
 ### Q4. What is the chemical formula of baking soda?
 
-- **A.** Na₂CO₃
-- **B.** NaHCO₃
+- **A.** NaHCO₃
+- **B.** Na₂CO₃
 - **C.** NaOH
 - **D.** CaCO₃
 
-**Answer: B — NaHCO₃**
+**Answer: A — NaHCO₃**
 **How to solve:** Baking soda is sodium bicarbonate (sodium hydrogen carbonate), NaHCO₃. Washing soda is Na₂CO₃·10H₂O; caustic soda is NaOH; limestone/marble is CaCO₃. Baking soda is a mild base used in antacids and baking powder.
 
 ### Q5. Which gas is most abundant in the Earth's atmosphere?
@@ -1409,7 +1456,7 @@ Chemistry questions in NTPC usually test one clear fact: which bond is formed, w
 
 > Cell, tissues, digestion, circulation, genetics, vitamins and the channel's reproduction facts.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 13 min · **Chapter 8 of 13**
+**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 13 min · **Chapter 8 of 20**
 
 NTPC biology is mostly 'which part does what' and 'which vitamin deficiency causes what'. Learn the labelled tables, understand the life processes as simple stories, and memorise the channel-flagged reproduction and plant-transport facts. Do not memorise Latin names beyond the common ones in the quiz.
 
@@ -1543,21 +1590,21 @@ NTPC biology is mostly 'which part does what' and 'which vitamin deficiency caus
 ### Q1. Which organism reproduces by fragmentation?
 
 - **A.** Amoeba
-- **B.** Spirogyra
-- **C.** Hydra
+- **B.** Hydra
+- **C.** Spirogyra
 - **D.** Yeast
 
-**Answer: B — Spirogyra**
+**Answer: C — Spirogyra**
 **How to solve:** Spirogyra, a filamentous green alga, multiplies by fragmentation: its filament breaks into pieces and each piece grows into a new organism. Amoeba and Paramecium reproduce by binary fission; Hydra and yeast reproduce by budding.
 
 ### Q2. Where does protein synthesis take place in a cell?
 
 - **A.** Mitochondria
-- **B.** Ribosome
-- **C.** Nucleus
-- **D.** Golgi apparatus
+- **B.** Nucleus
+- **C.** Golgi apparatus
+- **D.** Ribosome
 
-**Answer: B — Ribosome**
+**Answer: D — Ribosome**
 **How to solve:** Ribosomes are the sites of protein synthesis — they translate mRNA into protein. Mitochondria are the powerhouse (ATP production); the nucleus stores DNA; the Golgi apparatus packages and modifies proteins.
 
 ### Q3. Which gland secretes insulin?
@@ -1573,31 +1620,31 @@ NTPC biology is mostly 'which part does what' and 'which vitamin deficiency caus
 ### Q4. Which plant tissue transports water and minerals from roots to other parts?
 
 - **A.** Phloem
-- **B.** Xylem
-- **C.** Cambium
+- **B.** Cambium
+- **C.** Xylem
 - **D.** Cortex
 
-**Answer: B — Xylem**
+**Answer: C — Xylem**
 **How to solve:** Xylem carries water and dissolved minerals upward from roots to stems and leaves. Phloem carries food (sugars) made in leaves to other parts of the plant. Cambium is the meristematic tissue that helps in secondary growth.
 
 ### Q5. Which vitamin is synthesised in the skin in the presence of sunlight?
 
-- **A.** Vitamin A
-- **B.** Vitamin B12
-- **C.** Vitamin C
-- **D.** Vitamin D
+- **A.** Vitamin D
+- **B.** Vitamin A
+- **C.** Vitamin B12
+- **D.** Vitamin C
 
-**Answer: D — Vitamin D**
+**Answer: A — Vitamin D**
 **How to solve:** Vitamin D is made in the skin when ultraviolet-B light converts 7-dehydrocholesterol. Its deficiency causes rickets in children and osteomalacia in adults. Vitamin C (ascorbic acid) causes scurvy; vitamin A deficiency causes night blindness.
 
 ### Q6. Deficiency of iodine in the diet causes:
 
 - **A.** Anaemia
-- **B.** Goitre
-- **C.** Rickets
+- **B.** Rickets
+- **C.** Goitre
 - **D.** Scurvy
 
-**Answer: B — Goitre**
+**Answer: C — Goitre**
 **How to solve:** Iodine is needed by the thyroid gland to make thyroxine. Its deficiency causes goitre (enlarged thyroid) and, in children, cretinism. Anaemia = iron deficiency; rickets = vitamin D; scurvy = vitamin C.
 
 ### Q7. Who is known as the father of genetics?
@@ -1628,7 +1675,7 @@ NTPC biology is mostly 'which part does what' and 'which vitamin deficiency caus
 
 > Hardware, memory, shortcuts, internet, MS Office and the channel's exact list.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 10 min · **Chapter 9 of 13**
+**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 10 min · **Chapter 9 of 20**
 
 Computer questions are free marks if you memorise the vocabulary. NTPC asks about input/output devices, memory, generations, shortcuts, file extensions and basic internet terms. The channel's review flagged computers as a core area, so learn every table below and do the Computer quiz.
 
@@ -1775,21 +1822,21 @@ Computer questions are free marks if you memorise the vocabulary. NTPC asks abou
 ### Q2. What does OMR read?
 
 - **A.** Magnetic ink characters
-- **B.** Marks made by pencil or pen on answer sheets
-- **C.** Fingerprints
-- **D.** Printed text
+- **B.** Fingerprints
+- **C.** Printed text
+- **D.** Marks made by pencil or pen on answer sheets
 
-**Answer: B — Marks made by pencil or pen on answer sheets**
+**Answer: D — Marks made by pencil or pen on answer sheets**
 **How to solve:** OMR = Optical Mark Recognition/Reader. It detects marks (bubbles) on answer sheets by reflected light and is widely used in competitive exam evaluation. OMR does not read magnetic ink (that is MICR) or printed text (OCR).
 
 ### Q3. What is virtual memory?
 
-- **A.** RAM built into the CPU
-- **B.** Hard disk or SSD space used as an extension of RAM
+- **A.** Hard disk or SSD space used as an extension of RAM
+- **B.** RAM built into the CPU
 - **C.** A type of permanent ROM
 - **D.** Storage on a remote server only
 
-**Answer: B — Hard disk or SSD space used as an extension of RAM**
+**Answer: A — Hard disk or SSD space used as an extension of RAM**
 **How to solve:** Virtual memory is a technique in which a portion of secondary storage (hard disk/SSD) is used as an extension of RAM when RAM is full or short. The operating system manages it by paging/swapping data between RAM and disk.
 
 ### Q4. Which of the following is volatile memory?
@@ -1814,12 +1861,12 @@ Computer questions are free marks if you memorise the vocabulary. NTPC asks abou
 
 ### Q6. What is the full form of LAN?
 
-- **A.** Long Area Network
-- **B.** Local Area Network
+- **A.** Local Area Network
+- **B.** Long Area Network
 - **C.** Linked Access Node
 - **D.** Local Access Network
 
-**Answer: B — Local Area Network**
+**Answer: A — Local Area Network**
 **How to solve:** LAN = Local Area Network, a network covering a small area such as an office, school or home. WAN = Wide Area Network (e.g., the Internet); MAN = Metropolitan Area Network. LANs typically use Ethernet or Wi-Fi.
 
 ### Q7. In a web browser, which shortcut opens a new tab?
@@ -1834,12 +1881,12 @@ Computer questions are free marks if you memorise the vocabulary. NTPC asks abou
 
 ### Q8. Which device is used to print large maps, engineering drawings and blueprints?
 
-- **A.** Dot matrix printer
-- **B.** Plotter
+- **A.** Plotter
+- **B.** Dot matrix printer
 - **C.** Laser printer
 - **D.** Scanner
 
-**Answer: B — Plotter**
+**Answer: A — Plotter**
 **How to solve:** A plotter is a specialised output device that draws continuous lines with one or more pens, making it ideal for large maps, blueprints, charts and CAD drawings. A scanner is an input device; laser and dot-matrix printers print text/pages.
 
 ---
@@ -1850,7 +1897,7 @@ Computer questions are free marks if you memorise the vocabulary. NTPC asks abou
 
 > The mixed bag RRB loves — with a full railway section because this is a railway exam.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 13 min · **Chapter 10 of 13**
+**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 13 min · **Chapter 10 of 20**
 
 Static GK has no single syllabus, so NTPC repeats a familiar set: national symbols, awards, important days, sports tournaments, firsts, headquarters, schemes and — above all — Indian Railways facts. Learn the tables here, then skim the takeaways the night before.
 
@@ -1993,7 +2040,7 @@ Static GK has no single syllabus, so NTPC repeats a familiar set: national symbo
 - **Gauges:** broad gauge 1,676 mm (most of Indian Railways), metre gauge 1,000 mm, narrow gauge 762 mm and 610 mm. Project Unigauge converts to broad gauge. **Longest platform** — Hubballi (Shri Siddharoodha Swamiji Hubballi Junction, 1,507 m, world's longest); **longest tunnel** — Pir Panjal tunnel (T-80, 11.2 km, Jammu & Kashmir, on the Banihal–Qazigund section); **highest railway station** — Ghoom (Darjeeling Himalayan Railway, ~2,258 m); **highest rail bridge** — Chenab Bridge (world's highest arch railway bridge, 359 m above the river, USBRL Kashmir); **longest railway bridge** — Bhupen Hazarika Setu (Dhola–Sadiya, Assam, 4.94 km; also called Dhola-Sadiya bridge, road + rail? Actually it is a road bridge with rail? Careful: Bogibeel is road-rail; Dhola-Sadiya is road only. Longest rail bridge: Vembanad Rail Bridge (4.62 km, Kerala). Avoid uncertain superlatives; mention Chenab and Pir Panjal which are safe.)
 - **Railway UNESCO World Heritage Sites in India:** **Chhatrapati Shivaji Maharaj Terminus** (Mumbai, 2004), **Darjeeling Himalayan Railway** (1999, 'toy train'), **Nilgiri Mountain Railway** (2005), **Kalka–Shimla Railway** (2008) — the last three together are inscribed as **Mountain Railways of India**.
 - **Railway budget:** the separate Railway Budget was merged with the Union Budget in **2017** (railway budget presented separately from 1924 until then). **Railway Board** — apex body under the Ministry of Railways (Chairman + CEO and members); **Railway Convention Committee** etc. avoid.
-- **Railway recruitment:** RRB NTPC is for Non-Technical Popular Categories (station master, clerk, goods guard, junior accountant, commercial apprentice, etc.); CBT-1 is the first stage; **CBT-2**, **Typing Skill Test / CBAT / Computer-Based Aptitude Test** (for station master and traffic assistant) follow — the exact CBT-2 pattern and typing test requirements must be checked in the official CEN 07/2026 notice. **Negative marking:** 1/3 mark for each wrong answer in CBT-1; **normalisation** is applied across shifts.
+- **Railway recruitment (CEN 07/2026):** RRB NTPC is for Non-Technical Popular Categories (station master, clerk, goods guard, junior accountant, commercial apprentice, etc.). The selection process for CEN 07/2026 is **CBT-1 → CBT-2 → Document Verification and Medical Examination**; the Computer-Based Typing Skill Test (CBTST) has been **dispensed with** for this notification (Para 13.0(c)). CBT-2 has 120 questions in 90 minutes — General Awareness 50, Mathematics 35, Reasoning 35. **Negative marking:** 1/3 mark for each wrong answer; **normalisation** is applied across shifts.
 
 > 💡 **Railway fact traps:** First train = 1853 (Bori Bunder–Thane), NOT 1857. First electric train = 1925 (Bombay VT–Kurla). Vande Bharat first run = 15 February 2019 (Delhi–Varanasi). Kolkata Metro = India's first metro (1984). Railway Budget merged with Union Budget in 2017. HQ of Northern Railway = New Delhi; North Eastern = Gorakhpur; NFR = Maligaon; East Coast = Bhubaneswar; South Western = Hubballi; West Central = Jabalpur; North Central = Prayagraj; East Central = Hajipur; South East Central = Bilaspur. Darjeeling Himalayan Railway = UNESCO 1999; Nilgiri = 2005; Kalka–Shimla = 2008; CSMT = 2004.
 
@@ -2034,7 +2081,7 @@ Static GK has no single syllabus, so NTPC repeats a familiar set: national symbo
 - **Financial/development:** IMF and World Bank (Washington DC), WTO, WHO, ILO, UNESCO (Paris), FAO (Rome), IAEA (Vienna), UNEP (Nairobi), ADB (Manila), AIIB (Beijing), NDB (New Development Bank, Shanghai), SAARC/BIMSTEC etc.
 - **OPEC** — Vienna; **OPEC+** includes non-OPEC oil exporters like Russia. **Commonwealth** — 56 members, London; Secretary-General Shirley Botchwey (2025). **OIC** — Organisation of Islamic Cooperation, Jeddah. **Amnesty International** — London; **ICRC** — Geneva; **Interpol** — Lyon; **WEF** — Davos (Geneva HQ); **World Economic Forum Annual Meeting** at Davos.
 
-> 💡 **How to revise this lesson in 10 minutes:** cover the right column of each table and answer aloud. Any fact you miss, write it on a small card. On 5 January, the night before, read only the bold terms in this lesson and the 'Key takeaways' below.
+> 💡 **How to revise this lesson in 10 minutes:** cover the right column of each table and answer aloud. Any fact you miss, write it on a small card. On the night before the exam, read only the bold terms in this lesson and the 'Key takeaways' below.
 
 ## Remember this
 
@@ -2052,38 +2099,38 @@ Static GK has no single syllabus, so NTPC repeats a familiar set: national symbo
 
 ---
 
-## Chapter practice — 11 questions
+## Chapter practice — 15 questions
 
 > **How to do this:** attempt each question on paper (or in your head) first, then check **Answer** and **How to solve**. Every solution is written step by step, so you learn the method — not just the answer.
 
 ### Q1. When did India's first nuclear research reactor, Apsara, achieve criticality?
 
-- **A.** 4 August 1956
-- **B.** 15 August 1947
-- **C.** 26 January 1950
-- **D.** 11 May 1998
+- **A.** 15 August 1947
+- **B.** 26 January 1950
+- **C.** 11 May 1998
+- **D.** 4 August 1956
 
-**Answer: A — 4 August 1956**
+**Answer: D — 4 August 1956**
 **How to solve:** Apsara achieved criticality on 4 August 1956 at the Bhabha Atomic Research Centre (then AEET), Trombay, Mumbai. It was India's first research reactor and was designed with UK assistance. 11 May 1998 was the Pokhran-II nuclear tests.
 
 ### Q2. Who invented the computer mouse?
 
-- **A.** Douglas Engelbart
-- **B.** Bill Gates
-- **C.** Charles Babbage
-- **D.** Alan Turing
+- **A.** Bill Gates
+- **B.** Charles Babbage
+- **C.** Alan Turing
+- **D.** Douglas Engelbart
 
-**Answer: A — Douglas Engelbart**
+**Answer: D — Douglas Engelbart**
 **How to solve:** Douglas Engelbart invented the computer mouse in the 1960s (patented in 1970) while working at Stanford Research Institute. Bill Gates co-founded Microsoft; Charles Babbage designed the Analytical Engine; Alan Turing developed the theory of computing and cracked Enigma.
 
 ### Q3. Who composed the national song 'Vande Mataram'?
 
 - **A.** Rabindranath Tagore
-- **B.** Bankim Chandra Chattopadhyay
-- **C.** Sarojini Naidu
-- **D.** Subramania Bharati
+- **B.** Sarojini Naidu
+- **C.** Subramania Bharati
+- **D.** Bankim Chandra Chattopadhyay
 
-**Answer: B — Bankim Chandra Chattopadhyay**
+**Answer: D — Bankim Chandra Chattopadhyay**
 **How to solve:** 'Vande Mataram' was written by Bankim Chandra Chattopadhyay (in Sanskritised Bengali) and included in his novel Anandamath (1882). It was first sung at the 1896 Calcutta session of the Congress. The national anthem 'Jana Gana Mana' was written by Rabindranath Tagore.
 
 ### Q4. Which is the national aquatic animal of India?
@@ -2108,42 +2155,42 @@ Static GK has no single syllabus, so NTPC repeats a familiar set: national symbo
 
 ### Q6. Which planet is known as the Red Planet?
 
-- **A.** Venus
-- **B.** Mars
+- **A.** Mars
+- **B.** Venus
 - **C.** Jupiter
 - **D.** Mercury
 
-**Answer: B — Mars**
+**Answer: A — Mars**
 **How to solve:** Mars appears red because of iron oxide (rust) on its surface, hence the Red Planet. Venus is the hottest planet; Jupiter is the largest; Mercury is the smallest and closest to the Sun.
 
 ### Q7. India's first passenger train ran on 16 April 1853 between:
 
-- **A.** Bori Bunder (Bombay) and Thane
-- **B.** Howrah and Hooghly
-- **C.** Delhi and Agra
-- **D.** Madras and Arcot
+- **A.** Howrah and Hooghly
+- **B.** Delhi and Agra
+- **C.** Madras and Arcot
+- **D.** Bori Bunder (Bombay) and Thane
 
-**Answer: A — Bori Bunder (Bombay) and Thane**
+**Answer: D — Bori Bunder (Bombay) and Thane**
 **How to solve:** On 16 April 1853, India's first passenger train ran from Bori Bunder (Bombay) to Thane — about 34 km — with three steam locomotives (Sahib, Sindh and Sultan) and about 400 passengers. It was operated by the Great Indian Peninsula Railway (GIPR). 16 April is observed as Indian Railways Day.
 
 ### Q8. Kavach, the indigenous automatic train protection system, was developed by:
 
 - **A.** ISRO
-- **B.** RDSO
-- **C.** DRDO
-- **D.** HAL
+- **B.** DRDO
+- **C.** HAL
+- **D.** RDSO
 
-**Answer: B — RDSO**
+**Answer: D — RDSO**
 **How to solve:** Kavach was developed by the Research Designs and Standards Organisation (RDSO), Lucknow, the research arm of Indian Railways. It is an anti-collision/automatic train protection (ATP) system that prevents overspeeding and signal passing at danger. ISRO is the space agency; DRDO is defence R&D; HAL makes aircraft.
 
 ### Q9. Which zonal railway has its headquarters at Hajipur?
 
-- **A.** East Coast Railway
-- **B.** East Central Railway
+- **A.** East Central Railway
+- **B.** East Coast Railway
 - **C.** North Eastern Railway
 - **D.** South Eastern Railway
 
-**Answer: B — East Central Railway**
+**Answer: A — East Central Railway**
 **How to solve:** East Central Railway (ECR) is headquartered at Hajipur (Bihar). East Coast Railway → Bhubaneswar; North Eastern Railway → Gorakhpur; South Eastern Railway → Kolkata; South Central Railway → Secunderabad; South Western Railway → Hubballi.
 
 ### Q10. Which is the highest gallantry award of India?
@@ -2166,6 +2213,46 @@ Static GK has no single syllabus, so NTPC repeats a familiar set: national symbo
 **Answer: B — Indian Railways**
 **How to solve:** Indian Railways' motto is 'Lifeline of the Nation'. It is the world's fourth-largest national rail network (after the USA, China and Russia) and one of the largest employers in the world. Its mascot is Bholu, the elephant.
 
+### Q12. Under PM-KISAN, how much income support is provided per year to eligible farmer families?
+
+- **A.** ₹4,000
+- **B.** ₹8,000
+- **C.** ₹10,000
+- **D.** ₹6,000
+
+**Answer: D — ₹6,000**
+**How to solve:** PM-KISAN (Pradhan Mantri Kisan Samman Nidhi, launched in 2019) gives eligible landholding farmer families ₹6,000 per year in three equal instalments of ₹2,000, transferred directly to their bank accounts (DBT) through the Aadhaar-linked system. It is a central-sector scheme implemented with the states; certain categories such as institutional landholders and income-tax payers are excluded.
+
+### Q13. Ayushman Bharat – PM-JAY provides annual health cover of how much per eligible family?
+
+- **A.** ₹5 lakh
+- **B.** ₹2 lakh
+- **C.** ₹3 lakh
+- **D.** ₹10 lakh
+
+**Answer: A — ₹5 lakh**
+**How to solve:** Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (PM-JAY, launched in 2018) provides health cover of ₹5 lakh per family per year for secondary and tertiary hospitalisation to eligible poor and vulnerable families, with cashless and paperless treatment at empanelled hospitals. It has been expanded to senior citizens aged 70 and above regardless of income. Ayushman Arogya Mandirs (earlier Health and Wellness Centres) form the primary healthcare component of Ayushman Bharat.
+
+### Q14. Which scheme aims to provide functional household tap connections to every rural household?
+
+- **A.** Swachh Bharat Mission (Gramin)
+- **B.** PM Garib Kalyan Rojgar Abhiyaan
+- **C.** Jal Jeevan Mission (Har Ghar Jal)
+- **D.** PM Awas Yojana (Gramin)
+
+**Answer: C — Jal Jeevan Mission (Har Ghar Jal)**
+**How to solve:** Jal Jeevan Mission (Har Ghar Jal), launched in 2019 under the Ministry of Jal Shakti, aims to provide safe and adequate drinking water through functional household tap connections to every rural household. Swachh Bharat Mission (Gramin) focuses on sanitation, PM Awas Yojana (Gramin) on rural housing and PM Garib Kalyan Rojgar Abhiyaan on rural employment and infrastructure.
+
+### Q15. Loans under the PM MUDRA Yojana are given under which categories?
+
+- **A.** Shishu, Kishor and Tarun
+- **B.** Kisan, Vyapari and Udyami
+- **C.** Micro, Small and Medium
+- **D.** Bal, Yuva and Vridh
+
+**Answer: A — Shishu, Kishor and Tarun**
+**How to solve:** Pradhan Mantri MUDRA Yojana (PMMY, 2015) gives unsecured loans to non-corporate, non-farm micro and small enterprises through banks, NBFCs and MFIs in three categories: Shishu (up to ₹50,000), Kishor (₹50,000 to ₹5 lakh) and Tarun (above ₹5 lakh to ₹10 lakh), with Tarun Plus introduced later for larger amounts. MUDRA stands for Micro Units Development and Refinance Agency; MSME stands for Micro, Small and Medium Enterprises.
+
 ---
 
 **Up next → Chapter 11: Current Affairs 2026: the verified capsule**
@@ -2174,9 +2261,9 @@ Static GK has no single syllabus, so NTPC repeats a familiar set: national symbo
 
 > Nobel, awards, sports, summits, defence, films and the channel's high-probability list — all checked.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 14 min · **Chapter 11 of 13**
+**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 14 min · **Chapter 11 of 20**
 
-Current affairs is the most unpredictable part of GA, but the 2026 cycle has a clear set of big events: Nobel Prizes, major awards, sports championships, summits, military exercises and the channel's flagged 'probable topics'. Everything in the main tables below was cross-checked against Wikipedia or the channel's verified sheet on 1 January 2027. Read this lesson on Day 3 and again on the morning of Day 4.
+Current affairs is the most unpredictable part of GA, but the 2026 cycle has a clear set of big events: Nobel Prizes, major awards, sports championships, summits, military exercises and the channel's flagged 'probable topics'. Everything in the main tables below was cross-checked against Wikipedia or the channel's verified sheet on 1 January 2027. Read this lesson once, then revise the key tables the next morning.
 
 ## 1 · Nobel Prizes 2026 (memorise names + fields)
 
@@ -2249,7 +2336,7 @@ Current affairs is the most unpredictable part of GA, but the 2026 cycle has a c
 
 ## 5 · The 30-minute final revision list
 
-On the morning of 4 January and again on the morning of 5 January, read only this list aloud. Twelve lines, about 30 minutes total.
+Read this list aloud on the morning of the exam and again in your final revision. Twelve lines, about 30 minutes total.
 
 1. **Culture:** Sattriya–Assam–Sankardeva; Kuchipudi–Andhra–Siddhendra Yogi (Bhamakalapam, Tarangam); Odissi–Odisha–Tribhangi–Kelucharan Mohapatra; Garba–Gujarat–UNESCO ICH 2023; Kathputli–Rajasthan.
 2. **History:** Tripitaka–Pali; Prayag Prashasti–Harishena–Samudragupta; Fa-Hien–Chandragupta II; Tripartite struggle–Palas/Rashtrakutas/Gurjara-Pratiharas; Plassey–1757; Rowlatt–1919; Jallianwala–13 April 1919; Bhagat Singh & Batukeshwar Dutt–8 April 1929.
@@ -2264,7 +2351,7 @@ On the morning of 4 January and again on the morning of 5 January, read only thi
 11. **Sports:** India–Women's Cricket World Cup 2025 (maiden title, beat South Africa); India–Men's T20 World Cup 2026 (beat New Zealand by 96 runs); Spain–FIFA World Cup 2026 (beat Argentina 1–0, hosts USA-Canada-Mexico); Winter Olympics 2026–Milano Cortina (Norway top); Asian Games 2026–Aichi-Nagoya (China top); Vithya Ramraj–400 m hurdles bronze, 54.75 s national record, relay gold + silver; Olympics 2028–Los Angeles.
 12. **Summits & defence:** NATO 2026–Ankara; Yoga Day 2026–'Yoga for Healthy Ageing'–Red Road Kolkata; IMC 2026–Yashobhoomi, New Delhi; PRAGATI 2026–Umroi, Meghalaya, 13 nations; Mountain Guardian 2026–India & UAE, Uttarakhand; TARA–DRDO-IAF glide kit.
 
-> 💡 **How to use this lesson without fooling yourself:** current affairs answers are exact. If you do not remember the name, do not 'feel' an option is right — skip it unless you can eliminate two options. One certain current-affairs mark is worth three blind guesses. Revise the 30-minute list three times (today, 3 Jan, 4 Jan) instead of reading new PDFs.
+> 💡 **How to use this lesson without fooling yourself:** current affairs answers are exact. If you do not remember the name, do not 'feel' an option is right — skip it unless you can eliminate two options. One certain current-affairs mark is worth three blind guesses. Revise the 30-minute list three times on three different days instead of reading new PDFs.
 
 ## Remember this
 
@@ -2288,22 +2375,22 @@ On the morning of 4 January and again on the morning of 5 January, read only thi
 
 ### Q1. Who won the Nobel Peace Prize 2026?
 
-- **A.** Navi Pillay
-- **B.** Anne Carson
+- **A.** Anne Carson
+- **B.** Navi Pillay
 - **C.** Narges Mohammadi
 - **D.** Francis Halzen
 
-**Answer: A — Navi Pillay**
+**Answer: B — Navi Pillay**
 **How to solve:** Navi Pillay, a South African jurist, former ICC judge and UN High Commissioner for Human Rights, won the 2026 Nobel Peace Prize for her efforts to promote peace and international law. Anne Carson won Literature; Francis Halzen won Physics.
 
 ### Q2. Who won the Nobel Prize in Literature 2026?
 
-- **A.** M. John Harrison
-- **B.** Anne Carson
+- **A.** Anne Carson
+- **B.** M. John Harrison
 - **C.** Yáng Shuāng-zǐ
 - **D.** Henri Kagan
 
-**Answer: B — Anne Carson**
+**Answer: A — Anne Carson**
 **How to solve:** Anne Carson, a Canadian poet, essayist and classicist, won the 2026 Nobel Prize in Literature. M. John Harrison won the Booker Prize; Yáng Shuāng-zǐ wrote the International Booker-winning Taiwan Travelogue; Henri Kagan won Chemistry.
 
 ### Q3. The 2026 Nobel Prize in Physics was awarded to Francis Halzen for work connected with:
@@ -2319,31 +2406,31 @@ On the morning of 4 January and again on the morning of 5 January, read only thi
 ### Q4. Henri Kagan and Kenso Soai shared the 2026 Nobel Prize in Chemistry for:
 
 - **A.** Lithium-ion batteries
-- **B.** Chiral chemistry (mirror-image molecules)
-- **C.** Gene editing
+- **B.** Gene editing
+- **C.** Chiral chemistry (mirror-image molecules)
 - **D.** Click chemistry
 
-**Answer: B — Chiral chemistry (mirror-image molecules)**
+**Answer: C — Chiral chemistry (mirror-image molecules)**
 **How to solve:** Henri Kagan and Kenso Soai won the 2026 Chemistry Nobel for chiral chemistry — 'mirror-image' molecules and asymmetric catalysis/autocatalysis. Both winners are a pair; Kagan is French and Soai is Japanese.
 
 ### Q5. Who won the 2026 Nobel Prize in Economics?
 
-- **A.** Abhijit Banerjee and Esther Duflo
-- **B.** Robert E. Hall and Michael Woodford
+- **A.** Robert E. Hall and Michael Woodford
+- **B.** Abhijit Banerjee and Esther Duflo
 - **C.** Robert Engle and Clive Granger
 - **D.** Paul Krugman
 
-**Answer: B — Robert E. Hall and Michael Woodford**
+**Answer: A — Robert E. Hall and Michael Woodford**
 **How to solve:** Robert E. Hall and Michael Woodford shared the 2026 Nobel Prize in Economics for macroeconomics — work on consumption, expectations and economic fluctuations. Banerjee and Duflo won in 2019.
 
 ### Q6. Which book won the Booker Prize 2026?
 
 - **A.** Taiwan Travelogue
-- **B.** The End of Everything
-- **C.** Orbital
+- **B.** Orbital
+- **C.** The End of Everything
 - **D.** Kairos
 
-**Answer: B — The End of Everything**
+**Answer: C — The End of Everything**
 **How to solve:** 'The End of Everything' by British author M. John Harrison won the Booker Prize 2026. 'Taiwan Travelogue' won the International Booker Prize. 'Orbital' (Samantha Harvey) won in 2024; 'Kairos' (Jenny Erpenbeck) won the International Booker 2024.
 
 ### Q7. Which work won the International Booker Prize 2026, and who translated it?
@@ -2358,32 +2445,32 @@ On the morning of 4 January and again on the morning of 5 January, read only thi
 
 ### Q8. Who shared the Best Actor award at the 72nd National Film Awards?
 
-- **A.** Mammootty and Kartik Aaryan
-- **B.** Mammootty and Anant Nag
+- **A.** Mammootty and Anant Nag
+- **B.** Mammootty and Kartik Aaryan
 - **C.** Kartik Aaryan and Yami Gautam
 - **D.** Anant Nag and Mammootty
 
-**Answer: A — Mammootty and Kartik Aaryan**
+**Answer: B — Mammootty and Kartik Aaryan**
 **How to solve:** At the 72nd National Film Awards, Best Actor was shared by Mammootty (for Bramayugam) and Kartik Aaryan (for Chandu Champion). Yami Gautam won Best Actress for Article 370; Anant Nag received the Dadasaheb Phalke Award.
 
 ### Q9. Who won the Best Actress award at the 72nd National Film Awards?
 
-- **A.** Yami Gautam (Article 370)
-- **B.** Alia Bhatt (Gangubai)
-- **C.** Kriti Sanon (Mimi)
+- **A.** Alia Bhatt (Gangubai)
+- **B.** Kriti Sanon (Mimi)
+- **C.** Yami Gautam (Article 370)
 - **D.** Rani Mukerji (Mrs Chatterjee)
 
-**Answer: A — Yami Gautam (Article 370)**
+**Answer: C — Yami Gautam (Article 370)**
 **How to solve:** Yami Gautam won Best Actress for Article 370, which also won Best Feature Film. The 72nd National Film Awards were announced in 2026.
 
 ### Q10. Who received the Dadasaheb Phalke Award (announced with the 72nd National Film Awards)?
 
-- **A.** Mammootty
-- **B.** Anant Nag
+- **A.** Anant Nag
+- **B.** Mammootty
 - **C.** Rajnikanth
 - **D.** Mithun Chakraborty
 
-**Answer: B — Anant Nag**
+**Answer: A — Anant Nag**
 **How to solve:** Anant Nag, the Kannada actor, received the Dadasaheb Phalke Award — India's highest film honour for lifetime contribution. Mammootty won Best Actor (shared) at the same awards; Mithun Chakraborty received the Phalke Award in the previous cycle (70th).
 
 ### Q11. Which film won the Best Popular Film Providing Wholesome Entertainment award at the 72nd National Film Awards?
@@ -2408,42 +2495,42 @@ On the morning of 4 January and again on the morning of 5 January, read only thi
 
 ### Q13. How many Padma Vibhushan awards were announced in 2026, and who were the recipients?
 
-- **A.** 3 — Dharmendra, N. Rajam, Uday Kotak
-- **B.** 5 — Dharmendra, N. Rajam, K. T. Thomas, P. Narayanan, V. S. Achuthanandan
+- **A.** 5 — Dharmendra, N. Rajam, K. T. Thomas, P. Narayanan, V. S. Achuthanandan
+- **B.** 3 — Dharmendra, N. Rajam, Uday Kotak
 - **C.** 5 — Dharmendra, Uday Kotak, Vijay Amritraj, K. T. Thomas, N. Rajam
 - **D.** 7 — including Mammootty and Alka Yagnik
 
-**Answer: B — 5 — Dharmendra, N. Rajam, K. T. Thomas, P. Narayanan, V. S. Achuthanandan**
+**Answer: A — 5 — Dharmendra, N. Rajam, K. T. Thomas, P. Narayanan, V. S. Achuthanandan**
 **How to solve:** Five Padma Vibhushan awards were announced in 2026: Dharmendra (posthumous, Arts — cinema), N. Rajam (Art — violinist), K. T. Thomas (Public Affairs — former Supreme Court judge), P. Narayanan (Literature & Education) and V. S. Achuthanandan (posthumous, Public Affairs — former Kerala CM). Uday Kotak, Vijay Amritraj and Mammootty received the Padma Bhushan.
 
 ### Q14. Uday Kotak received the Padma Bhushan 2026 in which field?
 
 - **A.** Sports
-- **B.** Trade & Industry
-- **C.** Medicine
-- **D.** Literature & Education
+- **B.** Medicine
+- **C.** Literature & Education
+- **D.** Trade & Industry
 
-**Answer: B — Trade & Industry**
+**Answer: D — Trade & Industry**
 **How to solve:** Uday Kotak, banker and founder of Kotak Mahindra Bank, received the Padma Bhushan 2026 for Trade & Industry. Vijay Amritraj received it for Sports (tennis); Mammootty and Alka Yagnik for Arts.
 
 ### Q15. Vijay Amritraj received the Padma Bhushan 2026 for his contribution to:
 
-- **A.** Tennis
-- **B.** Cricket
-- **C.** Badminton
+- **A.** Cricket
+- **B.** Badminton
+- **C.** Tennis
 - **D.** Chess
 
-**Answer: A — Tennis**
+**Answer: C — Tennis**
 **How to solve:** Vijay Amritraj, the former tennis player and Davis Cup star, received the Padma Bhushan 2026 for Sports (tennis). He is also known as a sports administrator and commentator.
 
 ### Q16. India won the ICC Women's Cricket World Cup 2025 by defeating which team in the final?
 
 - **A.** Australia
 - **B.** England
-- **C.** South Africa
-- **D.** New Zealand
+- **C.** New Zealand
+- **D.** South Africa
 
-**Answer: C — South Africa**
+**Answer: D — South Africa**
 **How to solve:** India won their maiden Women's Cricket World Cup title in 2025, beating South Africa in the final. The tournament was hosted by India (30 September–2 November 2025); defending champions Australia were knocked out by India in the semi-final.
 
 ### Q17. India won the ICC Men's T20 World Cup 2026 by defeating which opponent in the final?
@@ -2479,41 +2566,41 @@ On the morning of 4 January and again on the morning of 5 January, read only thi
 ### Q20. Where were the 2026 Asian Games held?
 
 - **A.** Hangzhou, China
-- **B.** Aichi-Nagoya, Japan
-- **C.** Jakarta, Indonesia
+- **B.** Jakarta, Indonesia
+- **C.** Aichi-Nagoya, Japan
 - **D.** Doha, Qatar
 
-**Answer: B — Aichi-Nagoya, Japan**
+**Answer: C — Aichi-Nagoya, Japan**
 **How to solve:** The 20th Asian Games were held in Aichi-Nagoya, Japan (19 September–4 October 2026). China topped the medal table for the 12th consecutive time. The next Asian Games (2030) will be in Doha, Qatar.
 
 ### Q21. Which city will host the 2028 Summer Olympics?
 
 - **A.** Paris, France
-- **B.** Los Angeles, USA
-- **C.** Brisbane, Australia
-- **D.** Tokyo, Japan
+- **B.** Brisbane, Australia
+- **C.** Tokyo, Japan
+- **D.** Los Angeles, USA
 
-**Answer: B — Los Angeles, USA**
+**Answer: D — Los Angeles, USA**
 **How to solve:** Los Angeles, USA, will host the 2028 Summer Olympics — its third time after 1932 and 1984. Paris hosted in 2024; Brisbane, Australia will host in 2032.
 
 ### Q22. Vithya Ramraj won a bronze medal at the 2026 Asian Games in which event?
 
 - **A.** 100 m sprint
-- **B.** 400 m hurdles
-- **C.** Long jump
-- **D.** 800 m
+- **B.** Long jump
+- **C.** 800 m
+- **D.** 400 m hurdles
 
-**Answer: B — 400 m hurdles**
+**Answer: D — 400 m hurdles**
 **How to solve:** Vithya Ramraj won bronze in the 400 m hurdles at the 2026 Asian Games in Aichi-Nagoya, setting a national record of 54.75 s and breaking P. T. Usha's 42-year-old mark. She also won gold in the women's 4×400 m relay and silver in the mixed 4×400 m relay.
 
 ### Q23. Where was the 36th NATO Summit held in 2026?
 
-- **A.** Ankara, Turkey
-- **B.** Vilnius, Lithuania
-- **C.** Washington, USA
+- **A.** Vilnius, Lithuania
+- **B.** Washington, USA
+- **C.** Ankara, Turkey
 - **D.** Madrid, Spain
 
-**Answer: A — Ankara, Turkey**
+**Answer: C — Ankara, Turkey**
 **How to solve:** The 36th NATO Summit was held in Ankara, Turkey, on 7–8 July 2026. NATO has 32 members and its headquarters is in Brussels. Do not confuse NATO (North Atlantic Treaty Organization, 1949) with the UN or the EU.
 
 ### Q24. What was the theme of the 12th International Day of Yoga (21 June 2026)?
@@ -2529,21 +2616,21 @@ On the morning of 4 January and again on the morning of 5 January, read only thi
 ### Q25. The India Mobile Congress (IMC) 2026 was held at:
 
 - **A.** Bharat Mandapam, New Delhi
-- **B.** Yashobhoomi, Dwarka, New Delhi
-- **C.** Bombay Exhibition Centre, Mumbai
+- **B.** Bombay Exhibition Centre, Mumbai
+- **C.** Yashobhoomi, Dwarka, New Delhi
 - **D.** Bengaluru International Exhibition Centre
 
-**Answer: B — Yashobhoomi, Dwarka, New Delhi**
+**Answer: C — Yashobhoomi, Dwarka, New Delhi**
 **How to solve:** IMC 2026 was held at Yashobhoomi, Dwarka, New Delhi, with a focus on 6G, AI and cybersecurity. IMC is organised by COAI with the Department of Telecommunications and is Asia's largest telecom event.
 
 ### Q26. PRAGATI 2026, hosted by India, was held at which place?
 
-- **A.** Umroi, Meghalaya
-- **B.** Pokhran, Rajasthan
-- **C.** Nilgiris, Tamil Nadu
-- **D.** Leh, Ladakh
+- **A.** Pokhran, Rajasthan
+- **B.** Nilgiris, Tamil Nadu
+- **C.** Leh, Ladakh
+- **D.** Umroi, Meghalaya
 
-**Answer: A — Umroi, Meghalaya**
+**Answer: D — Umroi, Meghalaya**
 **How to solve:** PRAGATI 2026 was India's first multilateral army exercise, held at Umroi, Meghalaya, with 13 nations participating. PRAGATI = Partnership of Regional Armies for Growth and Transformation in the Indian Ocean Region.
 
 ### Q27. Mountain Guardian 2026 was a joint military exercise between India and:
@@ -2558,42 +2645,42 @@ On the morning of 4 January and again on the morning of 5 January, read only thi
 
 ### Q28. What is TARA, in news in 2026?
 
-- **A.** A DRDO–IAF glide kit that turns unguided bombs into precision-guided glide weapons
-- **B.** A new Indian naval submarine
-- **C.** A satellite navigation system
-- **D.** A yoga theme
+- **A.** A new Indian naval submarine
+- **B.** A satellite navigation system
+- **C.** A yoga theme
+- **D.** A DRDO–IAF glide kit that turns unguided bombs into precision-guided glide weapons
 
-**Answer: A — A DRDO–IAF glide kit that turns unguided bombs into precision-guided glide weapons**
+**Answer: D — A DRDO–IAF glide kit that turns unguided bombs into precision-guided glide weapons**
 **How to solve:** TARA = Tactical Advanced Range Augmentation — a DRDO–Indian Air Force glide kit that converts unguided 'dumb' bombs into precision-guided glide weapons, allowing aircraft to release them from a safer distance.
 
 ### Q29. Saibal Chattopadhyay was appointed Chairman of which body in 2026?
 
 - **A.** Election Commission of India
-- **B.** National Statistical Commission
-- **C.** SEBI
-- **D.** Finance Commission
+- **B.** SEBI
+- **C.** Finance Commission
+- **D.** National Statistical Commission
 
-**Answer: B — National Statistical Commission**
+**Answer: D — National Statistical Commission**
 **How to solve:** Saibal Chattopadhyay was appointed Chairperson of the National Statistical Commission (June 2026). The NSC was set up in 2005 on the Rangarajan Commission's recommendation and advises the government on statistical matters; MoSPI is the nodal ministry.
 
 ### Q30. Which country held the G20 presidency in 2026?
 
-- **A.** India
-- **B.** Brazil
-- **C.** United States
+- **A.** United States
+- **B.** India
+- **C.** Brazil
 - **D.** South Africa
 
-**Answer: C — United States**
+**Answer: A — United States**
 **How to solve:** The United States held the G20 presidency in 2026, with the leaders' summit in Miami. India held the presidency in 2023 (New Delhi summit, when the African Union joined the G20); Brazil in 2024; South Africa in 2025.
 
 ### Q31. National Space Day in India is observed on:
 
-- **A.** 23 August
-- **B.** 15 August
-- **C.** 14 July
-- **D.** 24 September
+- **A.** 15 August
+- **B.** 14 July
+- **C.** 24 September
+- **D.** 23 August
 
-**Answer: A — 23 August**
+**Answer: D — 23 August**
 **How to solve:** National Space Day is observed on 23 August, marking Chandrayaan-3's soft landing near the Moon's south pole on 23 August 2023. The landing site is named Shiv Shakti Point; the Vikram lander and Pragyan rover were part of the mission. 14 July = Chandrayaan-3 launch; 24 September = Mangalyaan entered Mars orbit (2014).
 
 ### Q32. Which NITI Aayog report deals with women's participation in India's credit market?
@@ -2614,9 +2701,9 @@ On the morning of 4 January and again on the morning of 5 January, read only thi
 
 > The next layer after the sprint lessons — for the aspirant who wants 30+ in GA.
 
-**Subject:** General Awareness · **Track:** Full Prep only (not needed for 5 Jan) · **Read time:** 16 min · **Chapter 12 of 13**
+**Subject:** General Awareness · **Track:** Full Prep · **Read time:** 16 min · **Chapter 12 of 20**
 
-The sprint GA lessons give you the 70% that repeats. This Full Prep lesson adds the next 20%: administration under the great empires, British constitutional Acts, post-independence consolidation, constitutional bodies, deeper economy and railway institutions. Read it in Phase 1–2 of Full Prep and make one-page notes; do not try to cram it before 5 January.
+The sprint GA lessons give you the 70% that repeats. This Full Prep lesson adds the next 20%: administration under the great empires, British constitutional Acts, post-independence consolidation, constitutional bodies, deeper economy and railway institutions. Read it in Phase 1–2 of Full Prep and make one-page notes; do not try to cram it.
 
 ## 1 · Administration & economy in ancient and medieval India
 
@@ -2715,7 +2802,7 @@ The sprint GA lessons give you the 70% that repeats. This Full Prep lesson adds 
 
 ---
 
-> **Chapter practice:** this full-prep extension has no dedicated bank questions yet. Finish the core chapters first, then use the [Question Bank](RRB-NTPC-Question-Bank-178.md) for mixed practice.
+> **Chapter practice:** this full-prep extension has no dedicated bank questions yet. Finish the core chapters first, then use the [Question Bank](RRB-NTPC-Question-Bank-312.md) for mixed practice.
 
 ---
 
@@ -2725,7 +2812,7 @@ The sprint GA lessons give you the 70% that repeats. This Full Prep lesson adds 
 
 > Climate conventions, space and defence, biotech, computers and a repeatable monthly CA method.
 
-**Subject:** General Awareness · **Track:** Full Prep only (not needed for 5 Jan) · **Read time:** 15 min · **Chapter 13 of 13**
+**Subject:** General Awareness · **Track:** Full Prep · **Read time:** 15 min · **Chapter 13 of 20**
 
 This is the Full Prep layer for the science-and-technology and environment questions that go beyond one-liners, plus a concrete system for collecting current affairs for the next attempt. You cannot 'finish' current affairs — you can only build a habit that keeps converting news into exam facts. Read this once in Phase 1, then use the workflow section every week.
 
@@ -2761,7 +2848,7 @@ This is the Full Prep layer for the science-and-technology and environment quest
 
 ## 3 · The current-affairs system for the next attempt
 
-Current affairs is where most aspirants waste the most time: ten PDFs, five Telegram channels, zero recall. The fix is a small system, run daily, with a fixed source list and a revision cycle. This is the system to start after 5 January.
+Current affairs is where most aspirants waste the most time: ten PDFs, five Telegram channels, zero recall. The fix is a small system, run daily, with a fixed source list and a revision cycle. You can start this system straight away.
 
 1. **Choose one daily source (20–30 minutes).** A newspaper's national/editorial page plus a monthly compilation is enough. Add one monthly magazine/capsule (any standard one) and one official PIB press-release scan for schemes and appointments. Do not add a second daily source unless the first is consistently finished.
 2. **Read with a question filter.** For every news item, ask: *Could this become a one-line question?* If yes, extract a fact in one of six buckets — **Awards & honours, Sports, Summits & visits, Defence & exercises, Schemes & appointments, Science & space / Reports & indices**. Ignore political commentary and speculation unless it changes a fact.
@@ -2806,10 +2893,2260 @@ Current affairs is where most aspirants waste the most time: ten PDFs, five Tele
 
 ---
 
-> **Chapter practice:** this full-prep extension has no dedicated bank questions yet. Finish the core chapters first, then use the [Question Bank](RRB-NTPC-Question-Bank-178.md) for mixed practice.
+## Chapter practice — 4 questions
+
+> **How to do this:** attempt each question on paper (or in your head) first, then check **Answer** and **How to solve**. Every solution is written step by step, so you learn the method — not just the answer.
+
+### Q1. Which gas is most abundant in the Earth's atmosphere?
+
+- **A.** Oxygen
+- **B.** Argon
+- **C.** Nitrogen
+- **D.** Carbon dioxide
+
+**Answer: C — Nitrogen**
+**How to solve:** Nitrogen makes up about 78% of dry air by volume, oxygen about 21%, argon about 0.93% and carbon dioxide about 0.04% (rising slowly due to emissions). Oxygen is the most abundant element in the Earth's crust, while nitrogen is the most abundant gas in the atmosphere. The ozone layer, which absorbs harmful ultraviolet radiation, lies in the stratosphere.
+
+### Q2. Which international agreement, adopted in 1987, phases out ozone-depleting substances such as chlorofluorocarbons (CFCs)?
+
+- **A.** Kyoto Protocol
+- **B.** Paris Agreement
+- **C.** Montreal Protocol
+- **D.** Basel Convention
+
+**Answer: C — Montreal Protocol**
+**How to solve:** The Montreal Protocol on Substances that Deplete the Ozone Layer was adopted in 1987 and is one of the most successful environmental treaties, with universal ratification. It phased out CFCs and halons; the Kigali Amendment (2016) added the phase-down of hydrofluorocarbons (HFCs). The Kyoto Protocol (1997) and Paris Agreement (2015) deal with greenhouse gases and climate change under the UNFCCC; the Basel Convention (1989) controls transboundary movement of hazardous waste.
+
+### Q3. Which ISRO launch vehicle carried the Chandrayaan-3 mission?
+
+- **A.** PSLV
+- **B.** LVM3
+- **C.** GSLV Mk II
+- **D.** SSLV
+
+**Answer: B — LVM3**
+**How to solve:** Chandrayaan-3 was launched by the LVM3 (Launch Vehicle Mark-3, formerly GSLV Mk III) in July 2023. Its Vikram lander touched down near the lunar south pole on 23 August 2023, making India the fourth country to soft-land on the Moon and the first to land near the south pole. The Pragyan rover explored the surface; the mission followed the Chandrayaan-2 orbiter (2019), which is still functioning.
+
+### Q4. Which organisation is India's premier nuclear research centre, located at Trombay, Mumbai?
+
+- **A.** Indian Space Research Organisation (ISRO)
+- **B.** Defence Research and Development Organisation (DRDO)
+- **C.** Bhabha Atomic Research Centre (BARC)
+- **D.** Council of Scientific and Industrial Research (CSIR)
+
+**Answer: C — Bhabha Atomic Research Centre (BARC)**
+**How to solve:** The Bhabha Atomic Research Centre (BARC) at Trombay, Mumbai, is India's premier nuclear research facility. It was founded in 1954 as the Atomic Energy Establishment, Trombay, and renamed after Homi J. Bhabha. It works under the Department of Atomic Energy (DAE); the Atomic Energy Regulatory Board (AERB, Mumbai) is the nuclear safety regulator. CSIR (1942) is a network of national laboratories, ISRO (1969) is in Bengaluru and DRDO (1958) in New Delhi.
 
 ---
 
-**You have finished the General Awareness book.** Next book: [Full Prep Roadmap](RRB-NTPC-Full-Prep-Roadmap.md). For extra mixed practice use the [Question Bank](RRB-NTPC-Question-Bank-178.md) and [Flashcards](RRB-NTPC-Flashcards-195.md).
+**Up next → Chapter 14: Indian literature from zero**
+
+# Chapter 14 · Indian literature from zero
+
+> Classical languages, ancient epics, Bhakti & Sufi poets, modern authors, regional writers and literary awards.
+
+**Subject:** General Awareness · **Track:** Full Prep · **Read time:** 12 min · **Chapter 14 of 20**
+
+Indian literature questions in RRB NTPC are mostly direct pairs: who wrote a famous book, which language is classical, which award is the highest literary honour, or which author won the Nobel or Jnanpith. This chapter builds the full picture from the beginning — ancient Sanskrit and Tamil works, medieval Bhakti and Sufi poetry, modern Indian writing in English and regional languages, and the awards and institutions — with tables and memory tricks so the pairs stay in your head.
+
+## 1 · Languages and classical languages of India
+
+India has **22 scheduled languages** in the Eighth Schedule of the Constitution (Hindi is one of them; English is not in the Eighth Schedule — it is an associate official language). Literature in India is written in these languages plus English and many others.
+
+The Government of India recognises certain languages as **Classical Languages** for their ancient literary heritage. Learn this table — it is a favourite exam question:
+
+| Classical language | Year recognised | Language family / note |
+| --- | --- | --- |
+| **Tamil** | 2004 (first) | Dravidian; oldest living classical language with Sangam literature |
+| **Sanskrit** | 2005 | Indo-Aryan; Vedas, epics, dramas |
+| **Telugu** | 2008 | Dravidian; called "Italian of the East" for its vowel-rich sound |
+| **Kannada** | 2008 | Dravidian; oldest surviving Kannada text is the Kavirajamarga (9th century) |
+| **Malayalam** | 2013 | Dravidian |
+| **Odia** | 2014 | Indo-Aryan |
+| **Assamese, Bengali, Marathi** | 2024 (October) | Indo-Aryan; living languages |
+| **Pali, Prakrit** | 2024 (October) | Middle Indo-Aryan; Pali is the language of Buddhist Tipitaka, Prakrit of Jain texts |
+
+Total: **11 classical languages** (as of 2026). Memory trick: **T**amil, **S**anskrit, **T**elugu, **K**annada, **M**alayalam, **O**dia were the first six (2004–2014); the five added together in 2024 are Assamese, Bengali, Marathi, Pali and Prakrit.
+
+> 📝 **Worked example**
+> **Example 1.** Which was the first language to be declared a classical language of India?
+> **Tamil**, in 2004.
+> **Example 2.** Pali is the classical language of which religion's early texts?
+> **Buddhism** — the Pali Canon (Tipitaka) is in Pali. Prakrit is closely associated with Jain literature.
+
+> ⚠️ **Trap:** Hindi is *not* in the list of classical languages. English is not an Indian classical language either. Also do not confuse "scheduled language" (22 in the Eighth Schedule) with "classical language" (11 recognised by the Ministry of Culture).
+
+## 2 · Ancient Indian literature: Sanskrit and Tamil
+
+**Sanskrit literature** begins with the **Vedas** (Rigveda, Samaveda, Yajurveda, Atharvaveda). The Rigveda is the oldest; the **Upanishads** are philosophical texts; the **Puranas** are mythological compilations.
+
+| Work | Author | What to remember |
+| --- | --- | --- |
+| **Ramayana** | Valmiki | Sanskrit epic; "Adi Kavya" (first poem) |
+| **Mahabharata** | Vyasa | Longest epic; contains the **Bhagavad Gita** |
+| **Abhijnanashakuntalam**, **Meghaduta**, **Raghuvamsha**, **Kumarasambhava** | **Kalidasa** | Greatest Sanskrit poet-dramatist; Shakuntalam is his famous play |
+| **Arthashastra** | Kautilya (Chanakya) | Treatise on statecraft, economy and administration |
+| **Panchatantra** | Vishnu Sharma | Collection of animal fables |
+| **Ashtadhyayi** | Panini | Grammar of Sanskrit |
+| **Mudrarakshasa** | Vishakhadatta | Play about Chandragupta Maurya and Chanakya |
+| **Mricchakatika** (The Little Clay Cart) | Shudraka | Sanskrit drama |
+| **Buddhacharita** | Ashvaghosha | Life of Buddha |
+| **Natyashastra** | Bharata Muni | Treatise on drama, dance and aesthetics |
+| **Kamasutra** | Vatsyayana | Treatise on love and social conduct |
+
+**Tamil (Sangam) literature:** the **Sangam** age produced poetry in Tamil (roughly 300 BCE–300 CE). The most famous work is the **Thirukkural**, a collection of couplets on ethics, love and conduct, written by **Thiruvalluvar**. Other epics: **Silappathikaram** by Ilango Adigal and **Manimekalai** by Sattanar. **Kambaramayanam** was written by Kamban.
+
+> 📝 **Worked example**
+> **Example 3.** Who wrote the Arthashastra? → **Kautilya (Chanakya)**.
+> **Example 4.** The Thirukkural was written by whom, and in which language? → **Thiruvalluvar, Tamil**.
+> **Example 5.** Which Sanskrit play is about the love of King Dushyanta and Shakuntala? → **Abhijnanashakuntalam** by Kalidasa.
+
+## 3 · Medieval Bhakti, Sufi and Persian literature
+
+Between the 8th and 17th centuries, **Bhakti** saints wrote devotional poetry in regional languages, and **Sufi** poets wrote in Persian and Urdu. All-India exams love the saint–language–work pairs.
+
+| Saint / poet | Language / region | Famous work / fact |
+| --- | --- | --- |
+| **Adi Shankaracharya** | Sanskrit | Advaita philosophy; Vivekachudamani, Bhaja Govindam |
+| **Nayanars & Alvars** | Tamil | Devotional saints of Shiva (Nayanars) and Vishnu (Alvars) |
+| **Basavanna** | Kannada | Vachana literature; Lingayat movement |
+| **Kabir** | Hindi (Awadhi/Bhojpuri mix) | Dohas (couplets); criticised ritualism; "Kabir Granthavali" |
+| **Guru Nanak** | Punjabi | Founder of Sikhism; hymns in Guru Granth Sahib |
+| **Surdas** | Braj Bhasha | **Sursagar** — poems on Krishna |
+| **Tulsidas** | Awadhi | **Ramcharitmanas** — Ramayana in Awadhi; also Hanuman Chalisa |
+| **Mirabai** | Rajasthani (Mewar) | Devotional songs (bhajans) for Krishna |
+| **Andal** | Tamil | Only woman among the 12 Alvars; Tiruppavai |
+| **Chand Bardai** | Rajasthani | **Prithviraj Raso** — epic on Prithviraj Chauhan |
+| **Amir Khusrau** | Persian / Hindavi | Court poet of Delhi Sultanate; called "father of Qawwali"; introduced ragas |
+| **Abul Fazl** | Persian | **Akbarnama** and **Ain-i-Akbari** — Akbar's reign |
+| **Abdul Qadir Badauni** | Persian | Historian of Akbar's court (Muntakhab-ut-Tawarikh) |
+| **Mirza Ghalib** | Urdu / Persian | Legendary Urdu ghazal poet of the Mughal era |
+| **Allama Iqbal** | Urdu / Persian | Poet-philosopher; wrote "Sare Jahan Se Achha" |
+
+> 📝 **Worked example**
+> **Example 6.** The Ramcharitmanas was written by Tulsidas in which dialect? → **Awadhi**.
+> **Example 7.** Who is called the father of Qawwali? → **Amir Khusrau**.
+> **Example 8.** Ain-i-Akbari is part of which work and who wrote it? → Part of **Akbarnama**, by **Abul Fazl**.
+
+## 4 · Modern Indian literature and famous books
+
+Modern Indian writing covers the 19th and 20th centuries: the national awakening, novels in regional languages, and Indian English literature. Learn the book–author pairs below; they are asked directly.
+
+| Book | Author | Language / note |
+| --- | --- | --- |
+| **Gitanjali** (Song Offerings) | **Rabindranath Tagore** | Bengali; won the **Nobel Prize in Literature 1913** — first Asian Nobel laureate in Literature |
+| **Gora**, **Ghare-Baire** (The Home and the World), **Kabuliwala** | Rabindranath Tagore | Bengali novels / short story |
+| **Anandamath** (containing "Vande Mataram") | **Bankim Chandra Chatterjee** | Bengali; "Vande Mataram" became the national song |
+| **Devdas**, **Parineeta** | Sarat Chandra Chattopadhyay | Bengali |
+| **Godan**, **Gaban**, **Sevasadan** | **Munshi Premchand** | Hindi–Urdu; Godan is his last and most famous novel |
+| **Madhushala** | Harivansh Rai Bachchan | Hindi; famous poem in Rubai metre |
+| **Kamayani** | Jaishankar Prasad | Hindi epic poem |
+| **Rashmirathi** | Ramdhari Singh Dinkar | Hindi; on Karna |
+| **Untouchable**, **Coolie** | Mulk Raj Anand | Indian English |
+| **Malgudi Days**, **The Guide** | R. K. Narayan | Indian English; The Guide was made into a film |
+| **Kanthapura** | Raja Rao | Indian English |
+| **Midnight's Children** | Salman Rushdie | Won **Booker Prize 1981**; "Booker of Bookers" |
+| **The God of Small Things** | Arundhati Roy | Won **Booker Prize 1997** |
+| **A Suitable Boy** | Vikram Seth | Indian English novel |
+| **The Inheritance of Loss** | Kiran Desai | Won **Booker Prize 2006** |
+| **The White Tiger** | Aravind Adiga | Won **Booker Prize 2008** |
+| **The Discovery of India**, **Glimpses of World History** | Jawaharlal Nehru | English |
+| **My Experiments with Truth** | Mahatma Gandhi | Autobiography |
+| **Wings of Fire** | A. P. J. Abdul Kalam | Autobiography (with Arun Tiwari) |
+| **Ponniyin Selvan** | Kalki Krishnamurthy | Tamil historical novel |
+| **Chha Mana Atha Guntha** (Six Acres and a Third) | Fakir Mohan Senapati | Odia novel |
+| **Saraswatichandra** | Govardhanram Tripathi | Gujarati novel |
+| **Yayati** | V. S. Khandekar | Marathi; Jnanpith awardee |
+| **Sri Ramayana Darshanam** | Kuvempu | Kannada; Jnanpith awardee |
+| **Pinjar** | Amrita Pritam | Punjabi; Jnanpith awardee |
+
+> 📝 **Worked example**
+> **Example 9.** Who wrote the national song "Vande Mataram" and in which novel does it appear? → **Bankim Chandra Chatterjee**; in **Anandamath**.
+> **Example 10.** Which Indian author won the International Booker Prize 2022 for "Tomb of Sand"? → **Geetanjali Shree** (Hindi; translated by Daisy Rockwell) — the first Hindi-language book to win the International Booker.
+
+## 5 · Literary awards and institutions
+
+**Jnanpith Award:** the highest Indian literary award, given by the **Bharatiya Jnanpith** trust. Instituted in **1961**; first awarded in **1965** to **G. Sankara Kurup** (Malayalam) for **Odakkuzhal**. Given for Indian languages in the Eighth Schedule and English. Cash prize ₹11 lakh. (The 2025 Jnanpith was awarded to Tamil writer **Vairamuthu**.)
+
+**Sahitya Akademi Award:** the second-highest literary honour, given by the **Sahitya Akademi** (National Academy of Letters, set up in **1954**) for books in the languages of the Eighth Schedule plus English and Rajasthani. The Sahitya Akademi also gives translation prizes and promotes Indian literature.
+
+| Award / institution | Key facts |
+| --- | --- |
+| Nobel Prize in Literature | Tagore 1913 (Gitanjali) — first Asian to win it |
+| Jnanpith Award | Highest literary award; Bharatiya Jnanpith; first 1965 G. Sankara Kurup |
+| Sahitya Akademi Award | Second-highest; Sahitya Akademi, 1954 |
+| Saraswati Samman | Given by K. K. Birla Foundation (from 1991) |
+| Vyas Samman | For Hindi literature (K. K. Birla Foundation) |
+| Moortidevi Award | For philosophical/spiritual literature (Bharatiya Jnanpith) |
+| International Booker Prize | Geetanjali Shree (2022) for Tomb of Sand — first Hindi book to win |
+| Booker Prize | Indian/Indian-origin winners: Rushdie (1981), Arundhati Roy (1997), Kiran Desai (2006), Aravind Adiga (2008) |
+
+**Akademis (Sangeet Natak, Lalit Kala, Sahitya):** three national academies for music/dance/drama, visual arts and letters, established in the 1950s (Sahitya Akademi 1954; Sangeet Natak Akademi 1952; Lalit Kala Akademi 1954).
+
+> 📝 **Worked example**
+> **Example 11.** Who was the first recipient of the Jnanpith Award? → **G. Sankara Kurup** (Malayalam, 1965).
+> **Example 12.** Which award is given by the Sahitya Akademi? → The **Sahitya Akademi Award**, India's second-highest literary honour.
+> **Example 13.** Who was the first Asian to win the Nobel Prize in Literature? → **Rabindranath Tagore** (1913).
+
+> ⚠️ **Trap:** the Jnanpith was *instituted* in 1961 but *first awarded* in 1965 — read the question carefully. Sahitya Akademi (institution, 1954) is different from Sahitya Akademi Award (annual award).
+
+## 6 · Exam method, traps and quick revision
+
+- **Direct pair questions:** author ↔ book, saint ↔ language, award ↔ first recipient. Make a two-column table on rough paper and recall.
+- **Language trap:** Tulsidas wrote in Awadhi, not Sanskrit; Kabir's dohas are in a mix of Hindi dialects; Tagore wrote in Bengali, not Hindi or English.
+- **Firsts:** first classical language Tamil (2004); first Jnanpith G. Sankara Kurup (1965); first Asian Nobel in Literature Tagore (1913); first woman Alvar Andal; first Hindi International Booker Geetanjali Shree.
+- **Numbers:** 11 classical languages; 22 scheduled languages; Sahitya Akademi 1954; Jnanpith instituted 1961, first awarded 1965; Tagore Nobel 1913; Booker winners 1981, 1997, 2006, 2008.
+- **Do not confuse:** "Vande Mataram" (Bankim Chandra, national song) with "Jana Gana Mana" (Tagore, national anthem); "Arthashastra" (Kautilya) with "Indica" (Megasthenes); "Abhijnanashakuntalam" (Kalidasa) with "Mudrarakshasa" (Vishakhadatta).
+- **Current link:** the five languages added as classical in October 2024 were Assamese, Bengali, Marathi, Pali and Prakrit — a very likely current-affairs-plus-static question.
+
+> 💡 **Remember this:** build the chapter as five hooks — **languages** (11 classical), **ancient** (Valmiki, Vyasa, Kalidasa, Kautilya, Thiruvalluvar), **medieval** (Tulsidas, Surdas, Kabir, Mirabai, Amir Khusrau, Abul Fazl), **modern** (Tagore, Bankim, Premchand, Rushdie, Arundhati Roy, Adiga), **awards** (Jnanpith, Sahitya Akademi, Nobel, Booker).
+
+## Remember this
+
+- India has 22 scheduled languages and 11 classical languages (Tamil 2004 first; five added in October 2024: Assamese, Bengali, Marathi, Pali, Prakrit).
+- Ancient pairings: Ramayana–Valmiki, Mahabharata–Vyasa, Abhijnanashakuntalam–Kalidasa, Arthashastra–Kautilya, Panchatantra–Vishnu Sharma, Thirukkural–Thiruvalluvar (Tamil).
+- Medieval: Ramcharitmanas–Tulsidas (Awadhi), Sursagar–Surdas, Kabir's dohas, Mirabai's bhajans, Prithviraj Raso–Chand Bardai, Akbarnama–Abul Fazl, father of Qawwali–Amir Khusrau.
+- Tagore won the Nobel Prize in Literature 1913 for Gitanjali — first Asian to do so; he wrote Jana Gana Mana (national anthem).
+- Bankim Chandra Chatterjee wrote Anandamath (containing Vande Mataram, the national song); Premchand wrote Godan and Gaban; Mulk Raj Anand wrote Untouchable; R. K. Narayan wrote Malgudi Days.
+- Booker Prize winners: Salman Rushdie (1981), Arundhati Roy (1997), Kiran Desai (2006), Aravind Adiga (2008); Geetanjali Shree won International Booker 2022 for Tomb of Sand.
+- Jnanpith: highest literary award, Bharatiya Jnanpith, instituted 1961, first awarded 1965 to G. Sankara Kurup (Malayalam, Odakkuzhal); cash prize ₹11 lakh.
+- Sahitya Akademi (1954) gives the Sahitya Akademi Award, the second-highest literary honour; Saraswati Samman is given by K. K. Birla Foundation.
+- Do not mix Vande Mataram (Bankim Chandra) with Jana Gana Mana (Tagore); Jnanpith instituted 1961 vs first awarded 1965.
+
+---
+
+## Chapter practice — 6 questions
+
+> **How to do this:** attempt each question on paper (or in your head) first, then check **Answer** and **How to solve**. Every solution is written step by step, so you learn the method — not just the answer.
+
+### Q1. Who was the first recipient of the Jnanpith Award?
+
+- **A.** R. K. Narayan
+- **B.** G. Sankara Kurup
+- **C.** Tarashankar Bandyopadhyay
+- **D.** Sumitranandan Pant
+
+**Answer: B — G. Sankara Kurup**
+**How to solve:** The Jnanpith Award was instituted in 1961 and first conferred in 1965 on the Malayalam poet G. Sankara Kurup for his work Odakkuzhal (The Bamboo Flute). It is India's highest literary honour, given for a writer's lifetime contribution in one of the languages recognised by the Bharatiya Jnanpith; Tamil poet and lyricist Vairamuthu was the 2025 laureate (the 65th award).
+
+### Q2. The 2025 Jnanpith Award was conferred on which Tamil poet and lyricist?
+
+- **A.** Vaali
+- **B.** Sivashankari
+- **C.** K. Satchidanandan
+- **D.** Vairamuthu
+
+**Answer: D — Vairamuthu**
+**How to solve:** Vairamuthu, the Tamil poet and film lyricist, was named the 2025 Jnanpith laureate, the 65th recipient of the award. He is known for his poetry collections as well as thousands of film lyrics in Tamil cinema. K. Satchidanandan is a Malayalam poet and critic.
+
+### Q3. Rabindranath Tagore's Gitanjali, which earned him the Nobel Prize in Literature in 1913, was originally written in which language?
+
+- **A.** Bengali
+- **B.** Hindi
+- **C.** Sanskrit
+- **D.** English
+
+**Answer: A — Bengali**
+**How to solve:** Gitanjali is a collection of poems written originally in Bengali. Tagore translated a selection into English himself (published in 1912 as Song Offerings), and it was that English translation which won him the Nobel Prize in Literature in 1913 — the first Nobel for an Asian writer. The title means 'Offering of Songs'.
+
+### Q4. Who composed the national song 'Vande Mataram'?
+
+- **A.** Bankim Chandra Chatterjee
+- **B.** Rabindranath Tagore
+- **C.** Sarat Chandra Chattopadhyay
+- **D.** Munshi Premchand
+
+**Answer: A — Bankim Chandra Chatterjee**
+**How to solve:** 'Vande Mataram' was written by Bankim Chandra Chatterjee and appears in his Bengali novel Anandamath (1882). Rabindranath Tagore sang it at the 1896 session of the Indian National Congress in Calcutta. It was adopted as the national song alongside the national anthem, Jana Gana Mana, which Tagore composed.
+
+### Q5. Which of the following is the oldest surviving Kannada literary work?
+
+- **A.** Shabdamanidarpana
+- **B.** Vaddaradhane
+- **C.** Vikramarjuna Vijaya
+- **D.** Kavirajamarga
+
+**Answer: D — Kavirajamarga**
+**How to solve:** Kavirajamarga, a 9th-century work on poetics and grammar, is generally regarded as the earliest surviving Kannada text. Kannada is a Dravidian language and was granted classical language status in 2008. Shabdamanidarpana (Keshiraja) and Vikramarjuna Vijaya (Pampa) came later.
+
+### Q6. The Sahitya Akademi, India's national academy of letters, was established in which year?
+
+- **A.** 1952
+- **B.** 1956
+- **C.** 1954
+- **D.** 1961
+
+**Answer: C — 1954**
+**How to solve:** The Sahitya Akademi was established in 1954 (headquarters New Delhi) to promote and recognise literature in Indian languages. It gives annual Sahitya Akademi Awards and translation prizes, and recognises 24 languages — the 22 languages of the Eighth Schedule plus English and Rajasthani. The Sangeet Natak Akademi (1952) and Lalit Kala Akademi (1954) are its sister academies.
+
+---
+
+**Up next → Chapter 15: Monuments & places from zero**
+
+# Chapter 15 · Monuments & places from zero
+
+> UNESCO World Heritage Sites, famous monuments and their builders, natural landmarks, dams and city nicknames.
+
+**Subject:** General Awareness · **Track:** Full Prep · **Read time:** 12 min · **Chapter 15 of 20**
+
+Monuments and places questions ask two things: which dynasty or ruler built a famous monument, and which state or city it is in. A separate group asks about UNESCO World Heritage Sites and natural landmarks like national parks and dams. This chapter organises all of it into clean tables with the builder, place and one memory hook for each. Learn the tables column-wise and quiz yourself.
+
+## 1 · UNESCO World Heritage Sites: the concept and India's list
+
+**UNESCO** (United Nations Educational, Scientific and Cultural Organization) runs the World Heritage Programme. The **World Heritage Convention** was adopted in **1972**; India joined it in **1977**. Sites are listed as **Cultural** (man-made), **Natural** (nature) or **Mixed** (both). As of 2026, India has **45 World Heritage Sites** — 37 cultural, 7 natural and 1 mixed — the sixth-most in the world.
+
+| Site | State / UT | Remember | Year |
+| --- | --- | --- | --- |
+| **Ajanta Caves** | Maharashtra | Buddhist rock-cut caves, famous paintings | 1983 |
+| **Ellora Caves** | Maharashtra | Buddhist, Hindu and Jain caves together; Kailasa temple (Rashtrakuta) | 1983 |
+| **Taj Mahal** | Agra, Uttar Pradesh | Shah Jahan; white marble; Mughal | 1983 |
+| **Agra Fort** | Agra, Uttar Pradesh | Akbar's fort; Mughal | 1983 |
+| **Fatehpur Sikri** | Uttar Pradesh | Akbar's capital; Buland Darwaza; Panch Mahal | 1986 |
+| **Sun Temple, Konark** | Odisha | Narasimhadeva I (Eastern Ganga); chariot-shaped | 1984 |
+| **Khajuraho temples** | Madhya Pradesh | Chandela dynasty; Nagara style; sculptures | 1986 |
+| **Hampi** | Karnataka | Vijayanagara capital; Vittala temple; stone chariot | 1986 |
+| **Mahabalipuram (Mamallapuram)** | Tamil Nadu | Pallava; Shore Temple; Pancha Rathas | 1984 |
+| **Great Living Chola Temples** | Tamil Nadu | Brihadeeswara temple (Thanjavur, Raja Raja I) and others | 1987 (extended 2004) |
+| **Qutub Minar** | Delhi | Started by Qutb-ud-din Aibak, completed by Iltutmish | 1993 |
+| **Humayun's Tomb** | Delhi | First garden-tomb of the subcontinent; precursor to Taj Mahal | 1993 |
+| **Red Fort** | Delhi | Shah Jahan; Mughal | 2007 |
+| **Mountain Railways of India** | Darjeeling (WB), Nilgiri (TN), Kalka–Shimla (HP) | Three mountain railways inscribed in 1999, 2005 and 2008 | 1999–2008 |
+| **Mahabodhi Temple** | Bodh Gaya, Bihar | Buddha's enlightenment; Ashoka's first temple | 2002 |
+| **Nilgiri Mountain Railway** | Tamil Nadu | Part of Mountain Railways of India; rack railway | 2005 |
+| **Western Ghats** | Kerala, Tamil Nadu, Karnataka, Goa, Maharashtra, Gujarat | Natural site; biodiversity hotspot | 2012 |
+| **Great Himalayan National Park** | Himachal Pradesh | Natural site; Western Himalaya biodiversity | 2014 |
+| **Rani-ki-Vav** | Patan, Gujarat | Stepwell; Solanki era | 2014 |
+| **Nalanda Mahavihara** | Bihar | Ancient Buddhist monastic university | 2016 |
+| **Khangchendzonga National Park** | Sikkim | India's first **Mixed** World Heritage Site | 2016 |
+| **Chhatrapati Shivaji Terminus** | Mumbai, Maharashtra | Victorian Gothic railway station; formerly Victoria Terminus | 2004 |
+| **Elephanta Caves** | Maharashtra | Rock-cut caves on an island; Shiva sculptures | 1987 |
+| **Jaipur City** | Rajasthan | Planned "Pink City" | 2019 |
+| **Dholavira** | Gujarat | Harappan city; water management | 2021 |
+| **Ramappa Temple** | Palampet, Telangana | Kakatiya dynasty; Rudreshwara temple | 2021 |
+| **Santiniketan** | West Bengal | Founded by Tagore; university town | 2023 |
+| **Hoysala Temples (Sacred Ensembles)** | Karnataka | Belur, Halebid and Somanathapura; Hoysala architecture | 2023 |
+| **Moidams** | Assam | Mound-burial system of the Ahom dynasty; first cultural WHS from the Northeast | 2024 |
+| **Maratha Military Landscapes** | Maharashtra and Tamil Nadu | 12 forts — 11 in Maharashtra and Gingee Fort in Tamil Nadu | 2025 |
+| **Ancient Buddhist Site, Sarnath** | Uttar Pradesh | Most recent Indian site; Dhamek Stupa and Ashokan remains at Buddha's first-sermon site | 2026 |
+
+> 📝 **Worked example**
+> **Example 1.** Which is India's first Mixed World Heritage Site? → **Khangchendzonga National Park** (Sikkim, 2016).
+> **Example 2.** Which site added in 2024 is a mound-burial system of the Ahom dynasty? → **Moidams** (Assam).
+> **Example 3.** The Sun Temple of Konark is in which state, and who built it? → **Odisha**; **Narasimhadeva I** of the Eastern Ganga dynasty.
+> **Example 4.** Which Indian site was inscribed in 2026, and where is it? → **Ancient Buddhist Site, Sarnath** (Uttar Pradesh).
+> **Example 5.** How many World Heritage Sites does India have (2026), and how many are natural? → **45 in total; 7 natural, 37 cultural and 1 mixed**.
+
+> ⚠️ **Trap:** natural sites like Kaziranga, Manas, Keoladeo, Sundarbans, Nanda Devi–Valley of Flowers, Western Ghats and Great Himalayan National Park are also World Heritage Sites — do not confuse the whole list with only monuments. "Mountain Railways" is one entry covering three railways. The newest entries (2025 Maratha Military Landscapes, 2026 Sarnath) are likely current-affairs questions.
+
+## 2 · Monuments, rulers and builders
+
+| Monument | Place / state | Built by | Key fact |
+| --- | --- | --- | --- |
+| **Taj Mahal** | Agra, UP | Shah Jahan | In memory of Mumtaz Mahal; white marble; architect Ustad Ahmad Lahori |
+| **Red Fort** | Delhi | Shah Jahan | Shahjahanabad; Prime Minister hoists the flag on Independence Day |
+| **Qutub Minar** | Delhi | Qutb-ud-din Aibak (started), Iltutmish (completed) | Tallest brick minaret; Alai Darwaza added by Alauddin Khalji |
+| **Iron Pillar** | Delhi (Qutub complex) | Gupta period (Chandragupta II) | Rust-resistant iron |
+| **Humayun's Tomb** | Delhi | Haji Begum (Humayun's widow) | First garden-tomb; precursor to Taj Mahal |
+| **Fatehpur Sikri** | UP | Akbar | Buland Darwaza (victory over Gujarat), Panch Mahal, Jodha Bai's palace |
+| **Agra Fort** | UP | Akbar | Red sandstone; Mughal residence |
+| **Purana Qila** | Delhi | Sher Shah Suri / Humayun | Old fort of Delhi |
+| **Charminar** | Hyderabad, Telangana | Muhammad Quli Qutb Shah | Four minarets; centre of the old city |
+| **Golconda Fort** | Hyderabad, Telangana | Qutb Shahi rulers (earlier Kakatiya) | Diamond trade; acoustic design |
+| **Gol Gumbaz** | Bijapur, Karnataka | Muhammad Adil Shah | Whispering gallery; huge dome |
+| **Hampi** | Karnataka | Vijayanagara rulers (Krishnadevaraya) | Vittala temple, stone chariot |
+| **Mahabalipuram** | Tamil Nadu | Pallava kings (Narasimhavarman I) | Shore Temple, Pancha Rathas, Arjuna's Penance |
+| **Brihadeeswara Temple** | Thanjavur, TN | Raja Raja Chola I | Great Living Chola Temple; 1010 CE |
+| **Meenakshi Temple** | Madurai, TN | Pandya rulers (later Nayaka) | Dravidian temple architecture |
+| **Sun Temple, Konark** | Odisha | Narasimhadeva I | Chariot of the Sun God; 24 wheels |
+| **Jagannath Temple** | Puri, Odisha | Anantavarman Chodaganga | Char Dham; Rath Yatra |
+| **Lingaraj Temple** | Bhubaneswar, Odisha | Somavamsi dynasty | Kalinga architecture |
+| **Kailasa Temple** | Ellora, Maharashtra | Rashtrakuta king Krishna I | Monolithic rock-cut temple |
+| **Khajuraho Temples** | MP | Chandela dynasty | Nagara style; famous sculptures |
+| **Sanchi Stupa** | MP | Ashoka (later expanded) | Oldest Buddhist stupa; Great Stupa |
+| **Dhamek Stupa** | Sarnath, UP | Ashoka period | Where Buddha gave his first sermon |
+| **Mahabodhi Temple** | Bodh Gaya, Bihar | Ashoka-era site; present temple largely Gupta period | Buddha attained enlightenment here |
+| **Victoria Memorial** | Kolkata, WB | British (Lord Curzon era) | White marble; museum |
+| **Gateway of India** | Mumbai, Maharashtra | British (commemorates 1911 visit of George V) | Indo-Saracenic; opposite Taj Hotel |
+| **India Gate** | New Delhi | British (designed by Edwin Lutyens) | War memorial for Indian soldiers of WWI; its Amar Jawan Jyoti flame was merged with the National War Memorial flame in 2022 |
+| **Hawa Mahal** | Jaipur, Rajasthan | Sawai Pratap Singh | "Palace of Winds"; pink sandstone |
+| **Amer Fort** | Jaipur, Rajasthan | Raja Man Singh I (earlier Meenas) | Hill fort of Rajasthan |
+| **Mehrangarh Fort** | Jodhpur, Rajasthan | Rao Jodha | Overlooks the Blue City |
+| **Golden Temple (Harmandir Sahib)** | Amritsar, Punjab | Guru Arjan Dev (Adi Granth installed); later rebuilt by Ranjit Singh | Holiest Sikh shrine; surrounded by Amrit Sarovar |
+| **Cellular Jail** | Port Blair, Andaman & Nicobar | British | "Kala Pani"; freedom-struggle prison |
+| **Jallianwala Bagh** | Amritsar, Punjab | Memorial | 1919 massacre site |
+| **Mysore Palace** | Mysuru, Karnataka | Wodeyar dynasty | Indo-Saracenic palace; Dasara celebrations |
+| **Statue of Unity** | Kevadia, Gujarat | Modern (2018) | Statue of Sardar Patel; tallest statue in the world (182 m) |
+| **Rani-ki-Vav** | Patan, Gujarat | Queen Udayamati (Solanki) | Stepwell on the Saraswati river |
+
+> 📝 **Worked example**
+> **Example 4.** Who built the Brihadeeswara Temple at Thanjavur? → **Raja Raja Chola I**.
+> **Example 5.** Charminar was built by which ruler? → **Muhammad Quli Qutb Shah**.
+> **Example 6.** Which Mughal emperor built Fatehpur Sikri? → **Akbar**.
+> **Example 7.** The Kailasa temple at Ellora was built by which dynasty? → **Rashtrakuta** (Krishna I).
+> **Example 8.** Who built the Red Fort in Delhi? → **Shah Jahan**.
+
+## 3 · Natural landmarks: national parks, dams and waterfalls
+
+**National parks and wildlife:**
+
+| Place | State / UT | Famous for |
+| --- | --- | --- |
+| **Kaziranga National Park** | Assam | One-horned rhinoceros; WHS |
+| **Manas National Park** | Assam | WHS; tiger, pygmy hog |
+| **Sundarbans National Park** | West Bengal | Mangrove delta; Royal Bengal tiger; WHS |
+| **Gir National Park** | Gujarat | Asiatic lions |
+| **Keoladeo National Park** | Rajasthan (Bharatpur) | Bird sanctuary; WHS |
+| **Ranthambore National Park** | Rajasthan | Tigers |
+| **Nanda Devi National Park** | Uttarakhand | WHS; Himalayan peaks |
+| **Valley of Flowers** | Uttarakhand | Alpine flowers; WHS |
+| **Jim Corbett National Park** | Uttarakhand | India's first national park (1936); tigers |
+| **Periyar National Park** | Kerala | Elephants; Periyar lake |
+| **Silent Valley National Park** | Kerala | Rainforest; Nilgiri langur, lion-tailed macaque |
+| **Bandipur / Nagarhole** | Karnataka | Tigers and elephants; Nilgiri Biosphere |
+| **Dachigam National Park** | Jammu & Kashmir | Hangul (Kashmir stag) |
+| **Hemis National Park** | Ladakh | Snow leopard |
+| **Desert National Park** | Rajasthan | Great Indian Bustard |
+| **Bhitarkanika** | Odisha | Mangroves; saltwater crocodiles |
+| **Simlipal** | Odisha | Tiger reserve; biosphere reserve |
+| **Namdapha** | Arunachal Pradesh | Four big cats (tiger, leopard, clouded leopard, snow leopard) |
+| **Khijadia / Velavadar** | Gujarat | Wetland birds; blackbuck |
+
+**Dams and river projects:**
+
+| Dam | River | State | Fact |
+| --- | --- | --- | --- |
+| **Tehri Dam** | Bhagirathi | Uttarakhand | Tallest dam in India |
+| **Bhakra Nangal Dam** | Sutlej | Himachal Pradesh / Punjab | Nehru called it a "temple of modern India" |
+| **Hirakud Dam** | Mahanadi | Odisha | Longest dam in India |
+| **Nagarjuna Sagar** | Krishna | Telangana / Andhra Pradesh | Large masonry dam |
+| **Sardar Sarovar Dam** | Narmada | Gujarat | Part of Narmada Valley Project |
+| **Mettur Dam** | Kaveri | Tamil Nadu | Stanley Reservoir |
+| **Idukki Dam** | Periyar | Kerala | Arch dam |
+| **Farakka Barrage** | Ganga | West Bengal | Water diversion towards Hooghly |
+| **Damodar Valley Corporation** | Damodar | Jharkhand / West Bengal | India's first multipurpose river valley project (1948) |
+| **Indira Sagar Dam** | Narmada | Madhya Pradesh | Large reservoir |
+| **Koyna Dam** | Koyna | Maharashtra | Earthquake-prone region |
+| **Nathpa Jhakri** | Sutlej | Himachal Pradesh | 1,500 MW underground hydroelectric project |
+
+**Waterfalls:**
+
+| Waterfall | River | State | Fact |
+| --- | --- | --- | --- |
+| **Kunchikal Falls** | Varahi | Karnataka | Highest waterfall in India |
+| **Jog Falls** | Sharavati | Karnataka | Highest plunge waterfall in India |
+| **Dudhsagar Falls** | Mandovi | Goa | Four-tiered waterfall |
+| **Dhuandhar Falls** | Narmada | Madhya Pradesh (Jabalpur) | Near Marble Rocks |
+| **Chitrakoot Falls** | Indravati | Chhattisgarh | "Niagara of India" |
+| **Nohkalikai Falls** | — | Meghalaya | One of India's tallest plunge waterfalls |
+| **Athirappilly Falls** | Chalakudy | Kerala | Largest waterfall in Kerala |
+
+> 📝 **Worked example**
+> **Example 9.** Which dam is built on the Sutlej and was called a "temple of modern India" by Nehru? → **Bhakra Nangal Dam**.
+> **Example 10.** Which is the longest dam in India? → **Hirakud Dam** (Mahanadi, Odisha).
+> **Example 11.** Jog Falls is on which river? → **Sharavati** (Karnataka).
+> **Example 12.** India's first national park is? → **Jim Corbett National Park** (Uttarakhand).
+
+## 4 · City nicknames and famous places
+
+| City / place | State / UT | Nickname / known for |
+| --- | --- | --- |
+| **Jaipur** | Rajasthan | Pink City |
+| **Jodhpur** | Rajasthan | Blue City |
+| **Udaipur** | Rajasthan | City of Lakes |
+| **Jaisalmer** | Rajasthan | Golden City |
+| **Agra** | Uttar Pradesh | City of the Taj |
+| **Varanasi (Banaras)** | Uttar Pradesh | City of Temples; on the Ganga |
+| **Lucknow** | Uttar Pradesh | City of Nawabs |
+| **Kanpur** | Uttar Pradesh | Leather City |
+| **Ahmedabad** | Gujarat | Manchester of India |
+| **Surat** | Gujarat | Diamond City / Textile City |
+| **Mumbai** | Maharashtra | City of Dreams; financial capital |
+| **Pune** | Maharashtra | Oxford of the East |
+| **Bengaluru** | Karnataka | Silicon Valley of India; Garden City |
+| **Chennai** | Tamil Nadu | Detroit of India; Automobile capital |
+| **Kolkata** | West Bengal | City of Joy |
+| **Shimla** | Himachal Pradesh | Queen of Hills |
+| **Dharamshala** | Himachal Pradesh | Home of the Dalai Lama (McLeod Ganj) |
+| **Amritsar** | Punjab | Golden Temple; Jallianwala Bagh |
+| **Bodh Gaya** | Bihar | Buddha's enlightenment |
+| **Sarnath** | Uttar Pradesh | Buddha's first sermon |
+| **Kushinagar** | Uttar Pradesh | Mahaparinirvana (death) of Buddha |
+| **Lumbini** | Nepal | Birthplace of Buddha |
+| **Porbandar** | Gujarat | Birthplace of Mahatma Gandhi |
+| **Prayagraj** | Uttar Pradesh | Triveni Sangam; Kumbh Mela |
+| **Ujjain** | Madhya Pradesh | Mahakaleshwar Jyotirlinga; Simhastha Kumbh |
+| **Ajmer** | Rajasthan | Dargah of Khwaja Moinuddin Chishti |
+
+> 📝 **Worked example**
+> **Example 13.** Which city is known as the "Manchester of India"? → **Ahmedabad**.
+> **Example 14.** Where did Buddha give his first sermon? → **Sarnath** (near Varanasi).
+> **Example 15.** Which city is called the "Silicon Valley of India"? → **Bengaluru**.
+
+## 5 · Exam strategy and memory hooks
+
+- **Group by dynasty:** Mughals → Taj Mahal, Red Fort, Agra Fort, Fatehpur Sikri, Humayun's Tomb; Cholas → Brihadeeswara; Pallavas → Mahabalipuram; Chandela → Khajuraho; Hoysala → Belur–Halebid–Somanathapura; Rashtrakuta → Kailasa temple; Kakatiya → Ramappa temple; Ahom → Moidams; Eastern Ganga → Konark; Solanki → Rani-ki-Vav.
+- **Firsts/recent:** first Mixed WHS = Khangchendzonga (2016); first cultural WHS from the Northeast = Moidams (2024); newest entries = Maratha Military Landscapes (2025) and Ancient Buddhist Site, Sarnath (2026); first national park = Jim Corbett; first multipurpose river valley project = Damodar Valley Corporation; tallest dam = Tehri; longest dam = Hirakud; highest waterfall = Kunchikal; tallest statue = Statue of Unity.
+- **Do not mix:** Qutub Minar (Delhi, Aibak/Iltutmish) vs Charminar (Hyderabad, Qutb Shahi); Gol Gumbaz (Bijapur, Adil Shahi) vs Golconda Fort (Hyderabad, Qutb Shahi); Hawa Mahal (Jaipur) vs Mehrangarh Fort (Jodhpur).
+- **State check:** Konark and Puri → Odisha; Khajuraho and Sanchi → Madhya Pradesh; Hampi and Gol Gumbaz → Karnataka; Mahabalipuram and Thanjavur → Tamil Nadu; Ellora, Ajanta, Elephanta → Maharashtra; Fatehpur Sikri → Uttar Pradesh; Charminar and Golconda → Telangana; Moidams and Kaziranga → Assam.
+- **UNESCO natural sites:** Kaziranga, Manas, Sundarbans, Keoladeo, Nanda Devi and Valley of Flowers, Western Ghats and Great Himalayan National Park; Khangchendzonga is the only mixed site.
+
+> 💡 **Remember this:** for every monument, remember three things in order — **ruler/dynasty → monument → state**. For extra marks, add one unique feature (white marble, chariot shape, rock-cut, stepwell, mound burial).
+
+## Remember this
+
+- UNESCO World Heritage Convention 1972; India joined 1977; sites are Cultural, Natural or Mixed; India has 45 sites as of 2026 — 37 cultural, 7 natural, 1 mixed — sixth-most in the world.
+- First Mixed WHS = Khangchendzonga National Park (Sikkim, 2016); first cultural WHS from the Northeast = Moidams (Assam, 2024); 2025 = Maratha Military Landscapes (12 forts); 2026 = Ancient Buddhist Site, Sarnath (UP).
+- Mughal monuments: Taj Mahal, Red Fort (Shah Jahan); Agra Fort, Fatehpur Sikri (Akbar); Humayun's Tomb (Haji Begum).
+- Chola → Brihadeeswara Temple (Raja Raja I); Pallava → Mahabalipuram; Chandela → Khajuraho; Rashtrakuta → Kailasa temple; Hoysala → Belur–Halebid–Somanathapura; Kakatiya → Ramappa temple.
+- Qutub Minar (Aibak/Iltutmish), Charminar (Muhammad Quli Qutb Shah), Gol Gumbaz (Muhammad Adil Shah), Rani-ki-Vav (Udayamati, Solanki).
+- Natural landmarks: Jim Corbett first national park; Kaziranga one-horned rhino; Gir Asiatic lions; Keoladeo birds; Hemis snow leopard; Dachigam hangul.
+- Dams: Tehri tallest, Hirakud longest, Bhakra Nangal on Sutlej, Sardar Sarovar on Narmada, Mettur on Kaveri, Idukki arch dam, DVC first multipurpose project.
+- Waterfalls: Kunchikal highest in India, Jog on Sharavati, Dhuandhar on Narmada, Chitrakoot 'Niagara of India'.
+- City nicknames: Ahmedabad Manchester of India, Bengaluru Silicon Valley, Chennai Detroit of India, Jaipur Pink City, Jodhpur Blue City, Udaipur City of Lakes, Kolkata City of Joy.
+- Always recall monument answers as ruler/dynasty → monument → state; watch easily confused pairs (Qutub Minar vs Charminar, Gol Gumbaz vs Golconda).
+
+---
+
+## Chapter practice — 6 questions
+
+> **How to do this:** attempt each question on paper (or in your head) first, then check **Answer** and **How to solve**. Every solution is written step by step, so you learn the method — not just the answer.
+
+### Q1. As of 2026, how many UNESCO World Heritage Sites does India have?
+
+- **A.** 42
+- **B.** 45
+- **C.** 43
+- **D.** 44
+
+**Answer: B — 45**
+**How to solve:** India has 45 World Heritage Sites as of 2026 — 37 cultural, 7 natural and 1 mixed — the sixth-highest total in the world. The list grew with the Maratha Military Landscapes of India (2025) and the Ancient Buddhist Site of Sarnath (2026). The 7 natural sites are Kaziranga, Manas, Sundarbans, Keoladeo, Nanda Devi and Valley of Flowers, Western Ghats and Great Himalayan National Park.
+
+### Q2. The Maratha Military Landscapes of India, inscribed as a World Heritage Site in 2025, consists of how many forts?
+
+- **A.** 12
+- **B.** 10
+- **C.** 11
+- **D.** 14
+
+**Answer: A — 12**
+**How to solve:** The Maratha Military Landscapes comprise 12 forts — 11 in Maharashtra and Gingee Fort in Tamil Nadu. The serial site recognises the military architecture and hill-fort system developed by the Marathas, blending hill forts, sea forts and inland forts.
+
+### Q3. Which Indian site was inscribed on the UNESCO World Heritage List in 2026?
+
+- **A.** Moidams of the Ahom dynasty
+- **B.** Ancient Buddhist Site, Sarnath
+- **C.** Maratha Military Landscapes
+- **D.** Santiniketan
+
+**Answer: B — Ancient Buddhist Site, Sarnath**
+**How to solve:** The Ancient Buddhist Site of Sarnath (Uttar Pradesh), near Varanasi, was inscribed in 2026. Sarnath is where Gautama Buddha delivered his first sermon (the Dhammacakkappavattana Sutta, setting the wheel of dharma in motion). The site includes the Dhamek Stupa, the ruins of the monastery and Ashokan remains. Moidams (Assam) was the 2024 entry, and Maratha Military Landscapes the 2025 entry.
+
+### Q4. Which of the following is the only Mixed UNESCO World Heritage Site in India?
+
+- **A.** Khangchendzonga National Park
+- **B.** Sundarbans National Park
+- **C.** Nanda Devi National Park
+- **D.** Great Himalayan National Park
+
+**Answer: A — Khangchendzonga National Park**
+**How to solve:** Khangchendzonga National Park in Sikkim, inscribed in 2016, is India's only Mixed World Heritage Site — it qualifies on both cultural and natural criteria. Sundarbans, Nanda Devi (with Valley of Flowers) and Great Himalayan National Park are listed as natural sites. India's seven natural sites plus 37 cultural and this one mixed site make 45.
+
+### Q5. The Sun Temple of Konark is located in which state?
+
+- **A.** Odisha
+- **B.** West Bengal
+- **C.** Andhra Pradesh
+- **D.** Bihar
+
+**Answer: A — Odisha**
+**How to solve:** The Konark Sun Temple is in Odisha's Puri district, on the coast. Built in the 13th century by King Narasimhadeva I of the Eastern Ganga dynasty, it is designed as the stone chariot of Surya with 24 elaborately carved wheels drawn by seven horses. It is a UNESCO World Heritage Site (1984) and is also called the Black Pagoda.
+
+### Q6. The India Gate in New Delhi was designed by which architect?
+
+- **A.** Herbert Baker
+- **B.** Le Corbusier
+- **C.** Edwin Lutyens
+- **D.** Charles Correa
+
+**Answer: C — Edwin Lutyens**
+**How to solve:** India Gate was designed by Sir Edwin Lutyens as part of the imperial capital of New Delhi and is a war memorial to Indian soldiers who died in the First World War and related conflicts. The Amar Jawan Jyoti flame, placed under the arch in 1972, was merged with the flame at the National War Memorial in 2022. Herbert Baker was Lutyens's collaborator on the New Delhi plan.
+
+---
+
+**Up next → Chapter 16: World & social–economic geography from zero**
+
+# Chapter 16 · World & social–economic geography from zero
+
+> Earth basics, continents and oceans, world rivers and mountains, capitals and currencies, and human/economic geography.
+
+**Subject:** General Awareness · **Track:** Full Prep · **Read time:** 12 min · **Chapter 16 of 20**
+
+World geography looks vast, but RRB NTPC asks a fixed set of high-frequency facts: largest/longest/highest, capitals and currencies, straits and canals, deserts and rivers, and a few world landmarks. Social and economic geography adds terms like population density, census, urbanisation and trade groupings. This chapter builds the basics first and then drills the tables.
+
+## 1 · Earth basics: latitude, longitude and time
+
+The Earth is slightly flattened at the poles and bulging at the equator. Its **equatorial diameter** is about 12,756 km and its circumference about 40,075 km. It rotates on its axis from **west to east** once in about 24 hours, causing day and night; it revolves around the Sun in about 365¼ days, causing seasons.
+
+| Line / point | Meaning |
+| --- | --- |
+| **Equator (0°)** | Divides Earth into Northern and Southern Hemispheres; longest latitude line |
+| **Tropic of Cancer (23.5° N)** | Sun is directly overhead at the June solstice; passes through India |
+| **Tropic of Capricorn (23.5° S)** | Sun overhead at the December solstice |
+| **Arctic Circle (66.5° N)** / **Antarctic Circle (66.5° S)** | Polar regions; midnight sun and polar nights |
+| **Prime Meridian (0°)** | Passes through Greenwich (London); reference for time zones |
+| **International Date Line** | Approximately 180° longitude; crossing it changes the date |
+| **Standard time** | India's IST is based on **82°30′ E**, which passes through **Mirzapur** (Uttar Pradesh); IST = UTC + 5:30 |
+
+> 📝 **Worked example**
+> **Example 1.** Which latitude line divides the Earth into Northern and Southern Hemispheres? → The **Equator**.
+> **Example 2.** Indian Standard Time is based on which longitude? → **82°30′ E**, passing through Mirzapur.
+> **Example 3.** Why does a place at 90° E have a time about 6 hours ahead of GMT?
+> Earth turns 360° in 24 hours = 15° per hour. 90° ÷ 15° = 6 hours ahead.
+
+> ⚠️ **Trap:** latitudes are horizontal parallel lines (run east–west, measured north–south); longitudes are vertical semi-circles (run north–south, measured east–west). The Equator is a latitude (0°); the Prime Meridian is a longitude (0°).
+
+## 2 · Continents, oceans, seas and straits
+
+**Seven continents:** Asia (largest), Africa (second-largest; most countries), North America, South America, Antarctica, Europe, Australia/Oceania (smallest). Asia and Europe together form Eurasia. The **Himalayas** separate Asia from the Indian subcontinent; the **Ural Mountains** are often taken as the Asia–Europe boundary; the **Suez Canal** separates Africa from Asia.
+
+**Five oceans:**
+
+| Ocean | Key facts |
+| --- | --- |
+| **Pacific Ocean** | Largest and deepest; contains the Mariana Trench (deepest point on Earth); Ring of Fire |
+| **Atlantic Ocean** | Second-largest; Sargasso Sea; separates Americas from Europe/Africa |
+| **Indian Ocean** | Third-largest; only ocean named after a country; monsoon winds |
+| **Southern Ocean** | Surrounds Antarctica; recognized as the fifth ocean |
+| **Arctic Ocean** | Smallest and shallowest; surrounds the North Pole |
+
+**Important straits and canals:**
+
+| Name | Connects | Note |
+| --- | --- | --- |
+| **Suez Canal** | Mediterranean Sea ↔ Red Sea | Egypt; separates Africa from Asia; man-made |
+| **Panama Canal** | Atlantic Ocean ↔ Pacific Ocean | Panama; man-made; shortens sea route between the two oceans |
+| **Strait of Malacca** | Indian Ocean ↔ Pacific Ocean | Between Malaysia/Indonesia; one of the busiest sea routes |
+| **Strait of Hormuz** | Persian Gulf ↔ Gulf of Oman | Key oil route between Iran and Oman |
+| **Bab-el-Mandeb** | Red Sea ↔ Gulf of Aden | Between Yemen and Djibouti/Eritrea |
+| **Palk Strait** | India ↔ Sri Lanka | Between Tamil Nadu and Sri Lanka |
+| **Bering Strait** | Asia ↔ North America | Between Russia and Alaska; separates two continents |
+| **Strait of Gibraltar** | Atlantic Ocean ↔ Mediterranean Sea | Between Spain and Morocco |
+
+**Lakes and seas:** **Caspian Sea** is the largest lake in the world (landlocked); **Lake Baikal** (Russia) is the deepest; **Lake Superior** is the largest freshwater lake by area; **Dead Sea** is the lowest point on Earth's land surface (about 430 m below sea level) and is extremely salty; **Lake Victoria** is the largest lake in Africa; **Lake Titicaca** (South America) is the highest navigable lake.
+
+> 📝 **Worked example**
+> **Example 4.** Which is the largest ocean and which is the smallest? → **Pacific** (largest), **Arctic** (smallest).
+> **Example 5.** Which canal separates Africa from Asia? → The **Suez Canal**.
+> **Example 6.** Which strait separates India from Sri Lanka? → **Palk Strait**.
+> **Example 7.** Which is the deepest lake in the world? → **Lake Baikal**.
+
+## 3 · World rivers, mountains, deserts and volcanoes
+
+| Feature | World fact | Extra fact |
+| --- | --- | --- |
+| **Longest river** | **Nile** (Africa) | Flows north into the Mediterranean; Egypt/Sudan |
+| **Largest river by volume** | **Amazon** (South America) | Largest rainforest basin; flows into the Atlantic |
+| **Longest river in Asia** | **Yangtze** (China) | Huang He (Yellow River) is second |
+| **Longest river in Europe** | **Volga** (Russia) | Flows into the Caspian Sea |
+| **River flowing through most countries** | **Danube** | Europe; flows into the Black Sea |
+| **Longest river in the USA** | Mississippi–Missouri | Flows into the Gulf of Mexico |
+| **Highest peak** | **Mount Everest** / Sagarmatha / Chomolungma | 8,848.86 m; in the Himalayas (Nepal–China); first climbed by Hillary and Tenzing Norgay (1953) |
+| **Longest continental mountain range** | **Andes** (South America) | Aconcagua is its highest peak |
+| **Highest peak in Africa** | **Kilimanjaro** (Tanzania) | Volcanic mountain |
+| **Highest peak in Europe** | **Mount Elbrus** (Russia) | Caucasus |
+| **Highest peak in North America** | **Denali** (USA, Alaska) | Earlier Mount McKinley |
+| **Highest peak in Australia/Oceania** | **Puncak Jaya** (Indonesia) / Kosciuszko (mainland Australia) | Continent definitions vary — read the option carefully |
+| **Largest hot desert** | **Sahara** (Africa) | Largest desert overall is Antarctica (cold desert) |
+| **Largest cold desert** | Antarctica; Gobi in Asia | Gobi spans Mongolia and China |
+| **Driest place** | **Atacama Desert** (Chile) | South America |
+| **Highest waterfall** | **Angel Falls** (Venezuela) | On the Churún river |
+| **Largest island** | **Greenland** | Australia is a continent, not an island for this question |
+| **Largest active volcano** | **Mauna Loa** (Hawaii, USA) | Most of the Pacific "Ring of Fire" volcanoes lie around the Pacific Ocean |
+| **Largest rainforest** | **Amazon** (South America) | "Lungs of the Earth" |
+
+> 📝 **Worked example**
+> **Example 8.** Which is the longest river in the world? → **Nile**.
+> **Example 9.** Which is the highest waterfall in the world? → **Angel Falls** (Venezuela).
+> **Example 10.** Which desert is the largest hot desert? → **Sahara**. (Largest desert overall is Antarctica.)
+> **Example 11.** Who were the first climbers to reach the summit of Mount Everest? → **Edmund Hillary and Tenzing Norgay** (1953).
+
+> ⚠️ **Trap:** "largest desert" overall = Antarctica (cold desert); "largest hot desert" = Sahara. "Longest river" = Nile; "largest river by volume" = Amazon. Read the exact wording.
+
+## 4 · Countries, capitals and currencies (high-frequency table)
+
+| Country | Capital | Currency | Country | Capital | Currency |
+| --- | --- | --- | --- | --- | --- |
+| USA | Washington, D.C. | US Dollar | United Kingdom | London | Pound Sterling |
+| France | Paris | Euro | Germany | Berlin | Euro |
+| Italy | Rome | Euro | Spain | Madrid | Euro |
+| Switzerland | Bern | Swiss Franc | Sweden | Stockholm | Krona |
+| Norway | Oslo | Krone | Denmark | Copenhagen | Krone |
+| Russia | Moscow | Rouble | China | Beijing | Yuan (Renminbi) |
+| Japan | Tokyo | Yen | South Korea | Seoul | Won |
+| North Korea | Pyongyang | Won | Australia | Canberra | Australian Dollar |
+| Canada | Ottawa | Canadian Dollar | Brazil | Brasília | Real |
+| Argentina | Buenos Aires | Peso | Mexico | Mexico City | Peso |
+| South Africa | Pretoria (administrative), Cape Town (legislative), Bloemfontein (judicial) | Rand | Egypt | Cairo | Egyptian Pound |
+| Saudi Arabia | Riyadh | Riyal | UAE | Abu Dhabi | Dirham |
+| Qatar | Doha | Qatari Riyal | Israel | Jerusalem | Shekel |
+| Turkey (Türkiye) | Ankara | Lira | Iran | Tehran | Iranian Rial |
+| Pakistan | Islamabad | Pakistani Rupee | Bangladesh | Dhaka | Taka |
+| Nepal | Kathmandu | Nepalese Rupee | Bhutan | Thimphu | Ngultrum |
+| Sri Lanka | Colombo (commercial) / Sri Jayawardenepura Kotte (official) | Sri Lankan Rupee | Myanmar | Naypyidaw | Kyat |
+| Thailand | Bangkok | Baht | Malaysia | Kuala Lumpur | Ringgit |
+| Singapore | Singapore | Singapore Dollar | Indonesia | Jakarta | Rupiah |
+| Maldives | Malé | Rufiyaa | Mauritius | Port Louis | Mauritian Rupee |
+| Afghanistan | Kabul | Afghani | Kenya | Nairobi | Shilling |
+| Nigeria | Abuja | Naira | Ethiopia | Addis Ababa | Birr |
+| New Zealand | Wellington | New Zealand Dollar | Peru | Lima | Sol |
+| Chile | Santiago | Peso | Colombia | Bogotá | Peso |
+
+**World landmarks quick list:** Great Wall of China (China), Petra (Jordan), Colosseum (Rome, Italy), Chichen Itza (Mexico), Machu Picchu (Peru), Christ the Redeemer (Rio de Janeiro, Brazil), Pyramids of Giza (Egypt), Statue of Liberty (New York, USA), Eiffel Tower (Paris, France), Big Ben (London, UK), Sydney Opera House (Australia), Burj Khalifa (Dubai, UAE — world's tallest building), Leaning Tower of Pisa (Italy), Great Barrier Reef (Australia), Victoria Falls (Zambia–Zimbabwe), Niagara Falls (USA–Canada).
+
+> 📝 **Worked example**
+> **Example 12.** What is the capital of Australia? → **Canberra** (not Sydney).
+> **Example 13.** What is the currency of Switzerland? → **Swiss Franc** (not Euro).
+> **Example 14.** Which country uses the Rand? → **South Africa**.
+> **Example 15.** The capital of Turkey is? → **Ankara** (not Istanbul).
+
+> ⚠️ **Trap cities:** Canberra (not Sydney), Ottawa (not Toronto), Brasília (not Rio de Janeiro), Washington D.C. (not New York), Ankara (not Istanbul), Bern (not Zurich), Beijing (not Shanghai), Naypyidaw (not Yangon), Astana (Kazakhstan; renamed back from Nur-Sultan in 2022), Sri Jayawardenepura Kotte (official capital of Sri Lanka, Colombo is commercial).
+
+## 5 · Social and economic geography basics
+
+**Social geography** studies people, population and settlements; **economic geography** studies how people earn a living from resources, agriculture, industry and trade.
+
+| Term | Meaning / India fact |
+| --- | --- |
+| **Population density** | Number of persons per square kilometre = total population ÷ area (sq km). India's density has risen in every census. |
+| **Census** | Official count of population. India's first census was 1872 (non-synchronous); the first synchronous census was 1881; the 2011 census was the 15th census since 1872 and the 7th after independence. |
+| **Demographic dividend** | The economic advantage of having a large share of population in the working age group (15–59 years). |
+| **Sex ratio** | Number of females per 1,000 males (Census 2011: 943). |
+| **Literacy rate** | Percentage of people aged 7 years and above who can read and write with understanding (Census 2011: 74.04%). |
+| **Urbanisation** | Increasing share of population living in towns and cities; driven by jobs, education and services. |
+| **Migration** | Movement of people from one place to another for work, education or marriage; rural-to-urban migration is common in India. |
+| **Primary / secondary / tertiary sector** | Agriculture & mining / manufacturing & construction / services (transport, trade, banking, IT, education, health). |
+| **Resource** | Renewable (solar, wind, water, forests) and non-renewable (coal, petroleum, natural gas, minerals). |
+| **Subsistence vs commercial farming** | Subsistence: produce mainly for the farmer's family; commercial: produce for sale in the market. |
+| **OPEC** | Organization of the Petroleum Exporting Countries — coordinates petroleum policies; HQ Vienna. |
+| **Trade blocs** | EU (European Union), ASEAN, SAARC, BIMSTEC, USMCA (USA–Mexico–Canada), BRICS, G20. |
+| **Globalisation** | Growing integration of economies through trade, investment, technology and migration. |
+| **Human Development Index (HDI)** | Published by UNDP; combines life expectancy, education and per-capita income. |
+
+**World economic geography one-liners:** the **Suez** and **Panama** canals are among the busiest shipping routes; **Rotterdam** (Netherlands) and **Shanghai** (China) are among the world's busiest ports; **Singapore** is a major transshipment hub; **Strait of Malacca** handles a large share of world trade; **Persian Gulf** countries are major oil exporters; **China** is a leading manufacturer and exporter of goods; the **USA** is among the largest oil producers (shale oil) and the largest economy by nominal GDP; the **EU** is a major trading bloc.
+
+> 📝 **Worked example**
+> **Example 16.** Which organisation publishes the Human Development Index? → **UNDP** (United Nations Development Programme).
+> **Example 17.** India's first synchronous census was held in which year? → **1881**.
+> **Example 18.** The Census 2011 recorded India's sex ratio as? → **943 females per 1,000 males**.
+> **Example 19.** Which sector includes banking, transport and IT? → The **tertiary (service) sector**.
+
+> 💡 **Connection:** the same "Human Development Index" and "census" facts can appear in the Economics and Static GK chapters — link them together rather than memorising separately.
+
+## 6 · Exam strategy and common traps
+
+- **Read the exact superlative:** longest vs largest; highest vs deepest; largest hot desert vs largest desert; longest river vs largest river by volume.
+- **Capitals:** never choose the largest city; choose the official capital (Canberra, Ottawa, Brasília, Washington D.C., Ankara, Bern).
+- **Currencies:** Switzerland uses Swiss Franc, Sweden Krona, Norway/Denmark Krone, Poland Zloty, Turkey Lira — none of these is Euro.
+- **Continent boundaries:** Suez separates Africa–Asia; Ural mountains divide Europe–Asia; Bering Strait separates Asia–North America; Palk Strait separates India–Sri Lanka.
+- **Oceans:** Pacific is largest and deepest; Arctic is smallest and shallowest; Indian Ocean is the only ocean named after a country.
+- **Straits vs canals:** a strait is a narrow natural waterway between two landmasses; a canal is a man-made waterway (Suez, Panama).
+- **Time:** 15° longitude = 1 hour; IST = UTC + 5:30 based on 82°30′ E through Mirzapur; Earth rotates west to east.
+- **Human geography:** density = population ÷ area in sq km; sex ratio = females per 1,000 males; census 2011 sex ratio 943, literacy 74.04%.
+
+> 💡 **Remember this:** revise World Geography as five lists — **superlatives** (largest/longest/highest), **canals/straits**, **capitals and currencies**, **world landmarks**, and **human/economic terms**. Read the wording carefully to avoid the classic superlative traps.
+
+## Remember this
+
+- Equator 0° latitude divides Northern/Southern Hemispheres; Prime Meridian 0° passes through Greenwich; International Date Line ~180°; IST uses 82°30′ E (Mirzapur), UTC + 5:30.
+- Seven continents: Asia largest, Australia smallest; five oceans: Pacific largest and deepest (Mariana Trench), Arctic smallest and shallowest, Indian Ocean named after a country.
+- Canals: Suez (Mediterranean–Red Sea, Africa–Asia) and Panama (Atlantic–Pacific); Straits: Malacca, Hormuz, Palk, Bering, Gibraltar, Bab-el-Mandeb.
+- Rivers: Nile longest; Amazon largest by volume; Yangtze longest in Asia; Volga longest in Europe; Danube passes through most countries.
+- Peaks/deserts: Everest highest (8,848.86 m); Andes longest continental range; Kilimanjaro highest in Africa; Sahara largest hot desert; Antarctica largest desert overall; Atacama driest; Angel Falls highest waterfall.
+- Lakes: Caspian largest lake; Baikal deepest; Superior largest freshwater by area; Dead Sea lowest land point; Titicaca highest navigable lake.
+- Capitals to remember: Canberra, Ottawa, Brasília, Washington D.C., Ankara, Bern, Naypyidaw, Sri Jayawardenepura Kotte (official Sri Lanka), Astana (Kazakhstan).
+- Currencies: Swiss Franc (not Euro), Krona (Sweden), Krone (Norway/Denmark), Rouble (Russia), Yuan (China), Yen (Japan), Rand (South Africa), Real (Brazil), Riyal (Saudi), Dirham (UAE).
+- World landmarks: Great Wall (China), Petra (Jordan), Colosseum (Italy), Machu Picchu (Peru), Christ the Redeemer (Brazil), Pyramids (Egypt), Burj Khalifa (tallest building, Dubai).
+- Social/economic geography: density = population ÷ area; census 2011 sex ratio 943, literacy 74.04%; HDI by UNDP; sectors primary/secondary/tertiary; OPEC HQ Vienna.
+
+---
+
+## Chapter practice — 6 questions
+
+> **How to do this:** attempt each question on paper (or in your head) first, then check **Answer** and **How to solve**. Every solution is written step by step, so you learn the method — not just the answer.
+
+### Q1. Which river is generally regarded as the longest in the world?
+
+- **A.** Nile
+- **B.** Amazon
+- **C.** Yangtze
+- **D.** Mississippi–Missouri
+
+**Answer: A — Nile**
+**How to solve:** The Nile (about 6,650 km) is traditionally regarded as the longest river in the world, flowing north through north-east Africa into the Mediterranean Sea. The Amazon (about 6,400 km) is a close second and is the largest river by volume of water. The Yangtze is the longest river in Asia, and the Mississippi–Missouri system the longest in North America.
+
+### Q2. The Prime Meridian (0° longitude) passes through which place?
+
+- **A.** Paris, France
+- **B.** Greenwich, London
+- **C.** Rome, Italy
+- **D.** Berlin, Germany
+
+**Answer: B — Greenwich, London**
+**How to solve:** The Prime Meridian is the reference line of 0° longitude and passes through the Royal Observatory at Greenwich in London. Places east of it are in east longitude and places west in west longitude. The 180° meridian roughly corresponds to the International Date Line, which zigzags to avoid land.
+
+### Q3. Which is the largest desert in the world by area?
+
+- **A.** Sahara Desert
+- **B.** Arabian Desert
+- **C.** Antarctic Desert
+- **D.** Gobi Desert
+
+**Answer: C — Antarctic Desert**
+**How to solve:** A desert is defined by very low rainfall, not by heat. Antarctica is a polar ice desert and is the largest desert in the world (about 14 million sq km). The Sahara is the largest hot desert (about 9.2 million sq km), followed by the Arabian and Gobi deserts. Read the options carefully: if 'Antarctic' is present, it beats Sahara.
+
+### Q4. Which is the deepest oceanic trench on Earth?
+
+- **A.** Mariana Trench
+- **B.** Puerto Rico Trench
+- **C.** Java Trench
+- **D.** Tonga Trench
+
+**Answer: A — Mariana Trench**
+**How to solve:** The Mariana Trench in the western Pacific Ocean is the deepest known oceanic trench; its deepest point, the Challenger Deep, lies nearly 11 km (about 10,935 m) below sea level. The Puerto Rico Trench is in the Atlantic, the Java (Sunda) Trench in the Indian Ocean and the Tonga Trench in the South Pacific.
+
+### Q5. Indonesia is building a new capital on the island of Borneo to replace Jakarta. What is the new capital called?
+
+- **A.** Nusantara
+- **B.** Naypyidaw
+- **C.** Putrajaya
+- **D.** Bandar Seri Begawan
+
+**Answer: A — Nusantara**
+**How to solve:** Nusantara, in East Kalimantan on Borneo, is the planned new capital of Indonesia; the transfer from Jakarta is being carried out in stages, and Jakarta remains the official capital until the move is completed. Naypyidaw is the capital of Myanmar, Putrajaya is Malaysia's administrative centre (Kuala Lumpur is the capital) and Bandar Seri Begawan is the capital of Brunei.
+
+### Q6. The Tropic of Cancer passes through how many Indian states?
+
+- **A.** 6
+- **B.** 7
+- **C.** 8
+- **D.** 9
+
+**Answer: C — 8**
+**How to solve:** The Tropic of Cancer (23.5° N) passes through 8 Indian states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram. It runs through the middle of India and marks the northern limit of the sun's vertical rays. The Tropic of Capricorn is at 23.5° S.
+
+---
+
+**Up next → Chapter 17: Abbreviations & full forms from zero**
+
+# Chapter 17 · Abbreviations & full forms from zero
+
+> Government, banking, railway, defence, international organisations, science, computer and everyday abbreviations in organised tables.
+
+**Subject:** General Awareness · **Track:** Full Prep · **Read time:** 12 min · **Chapter 17 of 20**
+
+Abbreviation questions are guaranteed easy marks: if you know the full form, you get the mark in five seconds. The syllabus asks for 'Abbreviations' in General Awareness, and NTPC also uses them in Computer and Railway questions. The trick is not to memorise a random list but to group them by field — finance, railways, defence, international organisations, science and computers — and revise each group as a table. This chapter does exactly that.
+
+## 1 · How to prepare abbreviations
+
+An **abbreviation** is a shortened form of a word or phrase (RBI = Reserve Bank of India). An **acronym** is an abbreviation that is read as a word (NATO, ISRO, UNESCO). Exams ask the full form, the organisation's field, or its headquarters.
+
+**Three-step method:**
+
+1. **Group by field** — learn one field at a time (finance, railway, defence, international, science, computer, everyday).
+2. **Say the full form aloud twice**, linking it to its work (SEBI — Securities and Exchange Board of India — regulates the stock market).
+3. **Test yourself by covering the expansion column** and writing the full forms; then check the common traps (similar abbreviations like NITI vs NIT, ICAR vs ICMR, NABARD vs NABH).
+
+> 💡 **High-yield fields for NTPC:** railway organisations (IRCTC, RDSO, RVNL, DFCCIL), finance (RBI, SEBI, IRDAI, NPCI, NABARD), international organisations (UNESCO, WHO, IMF, WTO), science (ISRO, DRDO, BARC), computers (RAM, ROM, HTTP, URL) and government schemes (MGNREGA, PM-KISAN, UJJWALA).
+
+## 2 · Indian government, banking and finance
+
+| Abbreviation | Full form | What it does / note |
+| --- | --- | --- |
+| **RBI** | Reserve Bank of India | Central bank; established 1935, nationalised 1949; regulates banks and monetary policy |
+| **SBI** | State Bank of India | Largest public sector bank; originates from Bank of Calcutta (1806) |
+| **SEBI** | Securities and Exchange Board of India | Statutory regulator of the securities/stock market (1992) |
+| **IRDAI** | Insurance Regulatory and Development Authority of India | Insurance regulator (established 1999) |
+| **PFRDA** | Pension Fund Regulatory and Development Authority | Regulates pension funds and NPS |
+| **NABARD** | National Bank for Agriculture and Rural Development | Apex bank for rural credit (1981) |
+| **SIDBI** | Small Industries Development Bank of India | Apex bank for MSME finance (1990) |
+| **EXIM Bank** | Export–Import Bank of India | Trade finance (1982) |
+| **NHB** | National Housing Bank | Housing finance regulator (1988) |
+| **NPCI** | National Payments Corporation of India | Runs UPI, RuPay, IMPS, NACH, FASTag etc. |
+| **UIDAI** | Unique Identification Authority of India | Issues Aadhaar (under Aadhaar Act 2016) |
+| **GST** | Goods and Services Tax | Indirect tax from 1 July 2017; GST Council under Article 279A |
+| **GSTN** | Goods and Services Tax Network | IT backbone of GST |
+| **CBDT** | Central Board of Direct Taxes | Direct taxes (income tax) |
+| **CBIC** | Central Board of Indirect Taxes and Customs | Indirect taxes and customs |
+| **PAN** | Permanent Account Number | 10-character tax identity |
+| **TDS** | Tax Deducted at Source | Tax collected at payment |
+| **CAG** | Comptroller and Auditor General of India | Audits government accounts; Article 148 |
+| **NITI Aayog** | National Institution for Transforming India | Policy think tank (2015); replaced Planning Commission |
+| **UPI** | Unified Payments Interface | Instant mobile payment system run by NPCI |
+| **NEFT** | National Electronic Funds Transfer | Bank-to-bank fund transfer |
+| **RTGS** | Real Time Gross Settlement | High-value instant transfer |
+| **IMPS** | Immediate Payment Service | 24×7 instant interbank transfer |
+| **AEPS** | Aadhaar Enabled Payment System | Banking using Aadhaar authentication |
+| **NACH** | National Automated Clearing House | Bulk payments (salaries, subsidies) |
+| **BBPS** | Bharat Bill Payment System | Unified bill payments |
+| **IFSC** | Indian Financial System Code | 11-character bank branch code |
+| **MICR** | Magnetic Ink Character Recognition | Cheque processing code |
+| **ATM** | Automated Teller Machine | Cash dispensing machine |
+| **PIN** | Personal Identification Number | ATM/debit card password |
+| **CVV** | Card Verification Value | 3-digit security code on cards |
+| **EMI** | Equated Monthly Instalment | Fixed monthly loan repayment |
+| **NPS** | National Pension System | Voluntary pension scheme (PFRDA) |
+| **EPF** | Employees' Provident Fund | Retirement savings (EPFO) |
+| **ESI** | Employees' State Insurance | Health and social security (ESIC) |
+| **PPF** | Public Provident Fund | 15-year small savings scheme |
+| **NSC** | National Savings Certificate | Post office savings certificate |
+| **KVP** | Kisan Vikas Patra | Post office savings scheme that doubles money |
+| **SIP** | Systematic Investment Plan | Regular investment in mutual funds |
+| **NAV** | Net Asset Value | Per-unit value of a mutual fund |
+| **AMC** | Asset Management Company | Manages mutual funds |
+| **ETF** | Exchange Traded Fund | Fund traded on stock exchange |
+| **IPO** | Initial Public Offering | First public sale of shares |
+| **FDI** | Foreign Direct Investment | Investment by foreign companies for control |
+| **FII** / **FPI** | Foreign Institutional Investor / Foreign Portfolio Investment | Investment in financial assets |
+| **GDP** | Gross Domestic Product | Value of final goods and services produced within the country |
+| **GNP** | Gross National Product | GDP + net income from abroad |
+| **NNP** | Net National Product | GNP − depreciation; NNP at factor cost = national income |
+| **CPI** | Consumer Price Index | Retail inflation measure |
+| **WPI** | Wholesale Price Index | Wholesale-level price index |
+| **HDI** | Human Development Index | UNDP index (life expectancy, education, income) |
+| **PPP** | Purchasing Power Parity (also Public–Private Partnership) | Two meanings — read the context |
+| **MSME** | Micro, Small and Medium Enterprises | Small business sector |
+| **MUDRA** | Micro Units Development and Refinance Agency | Loans under Shishu, Kishor, Tarun |
+| **SHG** | Self Help Group | Group savings and micro-credit |
+| **DBT** | Direct Benefit Transfer | Subsidy transferred directly to bank accounts |
+| **JAM** | Jan Dhan–Aadhaar–Mobile | Trinity for direct benefit delivery |
+| **CSR** | Corporate Social Responsibility | Companies' social spending (Companies Act 2013) |
+| **GeM** | Government e-Marketplace | Online procurement portal for government |
+| **ONDC** | Open Network for Digital Commerce | Open e-commerce network (DPIIT) |
+
+> 📝 **Worked example**
+> **Example 1.** What is the full form of NPCI? → **National Payments Corporation of India** (it runs UPI and RuPay).
+> **Example 2.** IFSC stands for? → **Indian Financial System Code**.
+> **Example 3.** NITI Aayog stands for? → **National Institution for Transforming India**.
+
+## 3 · Indian Railways and defence/police abbreviations
+
+**Railways (very high-yield for NTPC):**
+
+| Abbreviation | Full form | Note |
+| --- | --- | --- |
+| **IR** | Indian Railways | Departmental undertaking under the Ministry of Railways |
+| **RRB** | Railway Recruitment Board | Conducts recruitment for railway posts |
+| **RRC** | Railway Recruitment Cell | Recruits group C/D staff at zonal level |
+| **IRCTC** | Indian Railway Catering and Tourism Corporation | Ticket booking, catering, tourism (PSU, 1999) |
+| **IRFC** | Indian Railway Finance Corporation | Raises funds for railway infrastructure |
+| **RVNL** | Rail Vikas Nigam Limited | Railway infrastructure PSU |
+| **IRCON** | Ircon International Limited | Railway construction PSU (originally Indian Railway Construction Company) |
+| **RITES** | Rail India Technical and Economic Service | Engineering consultancy PSU |
+| **CONCOR** | Container Corporation of India | Container logistics PSU |
+| **DFCCIL** | Dedicated Freight Corridor Corporation of India Limited | Builds and runs freight corridors |
+| **NHSRCL** | National High Speed Rail Corporation Limited | Implements the Mumbai–Ahmedabad high-speed rail |
+| **RDSO** | Research Designs and Standards Organisation | Railway research and standards body, Lucknow |
+| **CRIS** | Centre for Railway Information Systems | Railway IT systems (PRS, NTES) |
+| **MRVC** | Mumbai Railway Vikas Corporation | Mumbai suburban rail projects |
+| **KRCL** | Konkan Railway Corporation Limited | Konkan route (Roha–Mangaluru) |
+| **PRS** | Passenger Reservation System | Reserved ticket booking system |
+| **UTS** | Unreserved Ticketing System | Suburban/general ticket system |
+| **PNR** | Passenger Name Record | 10-digit reservation number |
+| **NTES** | National Train Enquiry System | Train running status |
+| **Kavach** | (Train collision avoidance system) | Indigenously developed ATP system |
+| **LHB** | Linke Hofmann Busch | Modern passenger coach design |
+| **WAP / WAG** | Wide gauge AC Electric Passenger / Goods | Locomotive class codes |
+| **ICF** | Integral Coach Factory | Chennai; manufactures coaches |
+| **CLW** | Chittaranjan Locomotive Works | West Bengal; electric locomotives |
+| **BLW** | Banaras Locomotive Works | Varanasi; diesel locomotives (formerly DLW) |
+| **RCF** | Rail Coach Factory | Kapurthala, Punjab |
+| **MCF** | Modern Coach Factory | Raebareli, Uttar Pradesh |
+| **Gati Shakti** | PM Gati Shakti National Master Plan | Multimodal infrastructure planning |
+
+**Defence, police and security:**
+
+| Abbreviation | Full form | Note |
+| --- | --- | --- |
+| **DRDO** | Defence Research and Development Organisation | Established 1958; under Ministry of Defence |
+| **ISRO** | Indian Space Research Organisation | Formed 1969; under Department of Space |
+| **BARC** | Bhabha Atomic Research Centre | Mumbai; nuclear research |
+| **DAE** | Department of Atomic Energy | Under the Prime Minister |
+| **AEC** | Atomic Energy Commission | Policy body (1948) |
+| **HAL** | Hindustan Aeronautics Limited | Aircraft manufacturing PSU (Bengaluru) |
+| **BEL** | Bharat Electronics Limited | Defence electronics PSU (Bengaluru) |
+| **BEML** | Bharat Earth Movers Limited | Heavy equipment and defence vehicles |
+| **BDL** | Bharat Dynamics Limited | Missiles and defence systems (Hyderabad) |
+| **MDL** | Mazagon Dock Shipbuilders Limited | Submarines and warships (Mumbai) |
+| **GRSE** | Garden Reach Shipbuilders and Engineers | Kolkata; warships |
+| **CSL** | Cochin Shipyard Limited | Kochi; India's largest shipyard |
+| **Goa Shipyard** | Goa Shipyard Limited | Defence shipyard |
+| **MIDHANI** | Mishra Dhatu Nigam Limited | Special steels and alloys (Hyderabad) |
+| **OFB** | Ordnance Factory Board | Replaced by 7 DPSUs in 2021 |
+| **DPSU** | Defence Public Sector Undertaking | Defence manufacturing PSUs |
+| **NCC** | National Cadet Corps | Youth organisation under Ministry of Defence (1948) |
+| **NSS** | National Service Scheme | Youth service programme (1969) |
+| **NSG** | National Security Guard | Counter-terror force (1984); "Black Cats" |
+| **NDRF** | National Disaster Response Force | Disaster response force (2006) |
+| **NDMA** | National Disaster Management Authority | Under Disaster Management Act 2005 |
+| **CBI** | Central Bureau of Investigation | Under Delhi Special Police Establishment Act 1946 |
+| **NIA** | National Investigation Agency | Counter-terror investigation (2008 Act) |
+| **ED** | Enforcement Directorate | Enforces FEMA and PMLA |
+| **IB** | Intelligence Bureau | Domestic intelligence |
+| **RAW** | Research and Analysis Wing | External intelligence |
+| **CRPF** | Central Reserve Police Force | Largest CAPF |
+| **CISF** | Central Industrial Security Force | Secures airports, ports, industrial units |
+| **BSF** | Border Security Force | Guards India–Pakistan and India–Bangladesh borders |
+| **ITBP** | Indo-Tibetan Border Police | Guards India–China border |
+| **SSB** | Sashastra Seema Bal | Guards Nepal and Bhutan borders |
+| **CAPF** | Central Armed Police Forces | Umbrella term for central police forces |
+
+> 📝 **Worked example**
+> **Example 4.** RDSO stands for? → **Research Designs and Standards Organisation** (Lucknow).
+> **Example 5.** Which organisation runs the Passenger Reservation System, and what does CRIS stand for? → **Centre for Railway Information Systems**.
+> **Example 6.** NIA stands for? → **National Investigation Agency**.
+> **Example 7.** What is the full form of CAG? → **Comptroller and Auditor General of India**.
+
+## 4 · International organisations and agreements
+
+| Abbreviation | Full form | Headquarters / note |
+| --- | --- | --- |
+| **UN / UNO** | United Nations Organization | New York; founded 1945; 193 members |
+| **UNSC** | United Nations Security Council | 15 members: 5 permanent (USA, UK, France, Russia, China) + 10 elected |
+| **UNGA** | United Nations General Assembly | All member states meet in New York |
+| **WHO** | World Health Organization | Geneva, Switzerland (1948) |
+| **UNESCO** | United Nations Educational, Scientific and Cultural Organization | Paris, France (1945) |
+| **UNICEF** | United Nations Children's Fund (originally United Nations International Children's Emergency Fund) | New York |
+| **UNDP** | United Nations Development Programme | New York; publishes HDI |
+| **UNEP** | United Nations Environment Programme | Nairobi, Kenya |
+| **UNHCR** | United Nations High Commissioner for Refugees | Geneva; refugee agency |
+| **FAO** | Food and Agriculture Organization | Rome, Italy |
+| **ILO** | International Labour Organization | Geneva; founded 1919 (oldest UN agency) |
+| **IMF** | International Monetary Fund | Washington, D.C.; 1944 Bretton Woods |
+| **IBRD / World Bank** | International Bank for Reconstruction and Development | Washington, D.C.; World Bank Group |
+| **WTO** | World Trade Organization | Geneva; established 1995 (replaced GATT) |
+| **WIPO** | World Intellectual Property Organization | Geneva; IP patents and trademarks |
+| **WMO** | World Meteorological Organization | Geneva; weather and climate |
+| **ITU** | International Telecommunication Union | Geneva; oldest UN specialised agency (1865) |
+| **IMO** | International Maritime Organization | London; shipping safety |
+| **ICAO** | International Civil Aviation Organization | Montreal, Canada |
+| **IATA** | International Air Transport Association | Montreal; airline trade body (not a UN agency) |
+| **IAEA** | International Atomic Energy Agency | Vienna, Austria; "Atoms for Peace" |
+| **OPEC** | Organization of the Petroleum Exporting Countries | Vienna; oil producers' cartel |
+| **NATO** | North Atlantic Treaty Organization | Brussels; founded 1949 |
+| **EU** | European Union | Brussels; common market and euro |
+| **SAARC** | South Asian Association for Regional Cooperation | Kathmandu; founded 1985; 8 members |
+| **ASEAN** | Association of Southeast Asian Nations | Jakarta; founded 1967 |
+| **BIMSTEC** | Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation | Dhaka; connects South and Southeast Asia |
+| **BRICS** | Brazil, Russia, India, China, South Africa | Founded 2009 (BRIC); South Africa joined 2010; expanded later |
+| **SCO** | Shanghai Cooperation Organisation | Beijing; founded 2001 |
+| **OIC** | Organisation of Islamic Cooperation | Jeddah, Saudi Arabia |
+| **NAM** | Non-Aligned Movement | Founded 1961 (Belgrade); India a founding member |
+| **G20** | Group of Twenty | 19 countries + EU + African Union |
+| **G7** | Group of Seven | Major advanced economies |
+| **ADB** | Asian Development Bank | Manila, Philippines (1966) |
+| **AIIB** | Asian Infrastructure Investment Bank | Beijing, China (2016) |
+| **NDB** | New Development Bank | Shanghai, China; set up by BRICS (2015) |
+| **ICJ** | International Court of Justice | The Hague, Netherlands; principal UN judicial organ |
+| **ICC** | International Criminal Court (also International Cricket Council) | The Hague; tries crimes against humanity, war crimes, genocide |
+| **Interpol** | International Criminal Police Organization | Lyon, France |
+| **IOC** | International Olympic Committee | Lausanne, Switzerland |
+| **FIFA** | Fédération Internationale de Football Association | Zurich, Switzerland |
+| **WADA** | World Anti-Doping Agency | Montreal, Canada |
+| **WWF** | World Wide Fund for Nature (originally World Wildlife Fund) | Gland, Switzerland |
+| **IUCN** | International Union for Conservation of Nature | Gland, Switzerland; publishes Red List |
+| **CITES** | Convention on International Trade in Endangered Species of Wild Fauna and Flora | Signed 1973; regulates trade in endangered species |
+| **UNFCCC** | United Nations Framework Convention on Climate Change | 1992 Rio Earth Summit; secretariat Bonn |
+| **COP** | Conference of the Parties | Annual climate conference under UNFCCC |
+| **IPCC** | Intergovernmental Panel on Climate Change | Set up by WMO and UNEP; assesses climate science |
+| **CBD** | Convention on Biological Diversity | 1992; biodiversity conservation |
+
+> 📝 **Worked example**
+> **Example 8.** What is the full form of UNESCO and where is it headquartered? → **United Nations Educational, Scientific and Cultural Organization**, Paris.
+> **Example 9.** IMF stands for? → **International Monetary Fund** (Washington, D.C.).
+> **Example 10.** Which organisation publishes the Red List of threatened species? → **IUCN** (International Union for Conservation of Nature).
+> **Example 11.** CITES stands for? → **Convention on International Trade in Endangered Species of Wild Fauna and Flora**.
+
+> ⚠️ **Do not confuse:** WHO (health, Geneva) with WTO (trade, Geneva); UNESCO (Paris) with UNICEF (New York); ICAO (aviation, Montreal) with IATA (airlines, Montreal); IAEA and OPEC are both in Vienna; ICJ and ICC are both in The Hague but are different courts.
+
+## 5 · Science, technology, computer and internet
+
+| Abbreviation | Full form | Note |
+| --- | --- | --- |
+| **LASER** | Light Amplification by Stimulated Emission of Radiation | Focused light beam |
+| **RADAR** | Radio Detection and Ranging | Detects objects using radio waves |
+| **SONAR** | Sound Navigation and Ranging | Underwater detection using sound |
+| **GPS** | Global Positioning System | Satellite navigation (USA) |
+| **NAVIC** | Navigation with Indian Constellation | India's regional navigation system (earlier IRNSS) |
+| **GAGAN** | GPS-Aided GEO Augmented Navigation | Indian satellite-based augmentation for aviation |
+| **IRNSS** | Indian Regional Navigation Satellite System | Renamed NavIC |
+| **ISRO** | Indian Space Research Organisation | Bengaluru; formed 1969 |
+| **NASA** | National Aeronautics and Space Administration | USA (1958) |
+| **ESA** | European Space Agency | Europe |
+| **JAXA** | Japan Aerospace Exploration Agency | Japan |
+| **ROSCOMOS** (Roscosmos) | State Space Corporation Roscosmos | Russia's space agency |
+| **PSLV** | Polar Satellite Launch Vehicle | ISRO's reliable launch vehicle ("workhorse") |
+| **GSLV** | Geosynchronous Satellite Launch Vehicle | Launches heavier communication satellites |
+| **LVM3** | Launch Vehicle Mark 3 | Heavy-lift launcher (earlier GSLV Mk III) |
+| **SSLV** | Small Satellite Launch Vehicle | Small satellites |
+| **RLV-TD** | Reusable Launch Vehicle – Technology Demonstrator | ISRO's reusable shuttle test |
+| **CERN** | European Organization for Nuclear Research | Geneva; particle physics (Large Hadron Collider) |
+| **BARC** | Bhabha Atomic Research Centre | Nuclear research, Mumbai |
+| **DRDO** | Defence Research and Development Organisation | Defence technology |
+| **CSIR** | Council of Scientific and Industrial Research | India's largest R&D network |
+| **ICMR** | Indian Council of Medical Research | Biomedical research (New Delhi) |
+| **ICAR** | Indian Council of Agricultural Research | Agricultural research |
+| **IISc** | Indian Institute of Science | Bengaluru |
+| **IIT** | Indian Institute of Technology | Premier engineering institutes |
+| **NIT** | National Institute of Technology | Engineering institutes |
+| **AIIMS** | All India Institute of Medical Sciences | Premier medical institute, New Delhi |
+| **PGIMER** | Postgraduate Institute of Medical Education and Research | Chandigarh |
+| **UGC** | University Grants Commission | Regulates higher education |
+| **AICTE** | All India Council for Technical Education | Technical education regulator |
+| **NCERT** | National Council of Educational Research and Training | School education curriculum |
+| **CBSE** | Central Board of Secondary Education | School board |
+| **NTA** | National Testing Agency | Conducts entrance exams like NEET, JEE |
+| **UGC-NET** | University Grants Commission National Eligibility Test | Eligibility for teaching/research |
+| **CPU** | Central Processing Unit | "Brain" of the computer |
+| **ALU** | Arithmetic Logic Unit | Part of CPU; performs arithmetic/logic |
+| **CU** | Control Unit | Part of CPU; directs operations |
+| **RAM** | Random Access Memory | Volatile primary memory |
+| **ROM** | Read Only Memory | Permanent instructions (BIOS) |
+| **BIOS** | Basic Input Output System | Startup firmware in ROM |
+| **USB** | Universal Serial Bus | Device connection port |
+| **SMPS** | Switched Mode Power Supply | Computer power supply unit |
+| **UPS** | Uninterruptible Power Supply | Battery backup |
+| **LCD** | Liquid Crystal Display | Display screen |
+| **LED** | Light Emitting Diode | Low-power light/display |
+| **OLED** | Organic Light Emitting Diode | Self-emitting display technology |
+| **GUI** | Graphical User Interface | Windows, icons, menus |
+| **CLI** | Command Line Interface | Text commands |
+| **LAN** | Local Area Network | Small area network |
+| **MAN** | Metropolitan Area Network | City-wide network |
+| **WAN** | Wide Area Network | Large geographical network (the Internet is one) |
+| **VPN** | Virtual Private Network | Secure private connection over public network |
+| **ISP** | Internet Service Provider | Provides internet connection |
+| **HTTP** | HyperText Transfer Protocol | Web data transfer protocol |
+| **HTTPS** | HyperText Transfer Protocol Secure | Encrypted HTTP |
+| **HTML** | HyperText Markup Language | Web page markup language |
+| **URL** | Uniform Resource Locator | Web address |
+| **DNS** | Domain Name System | Converts domain names to IP addresses |
+| **IP** | Internet Protocol | Addressing and routing on networks |
+| **WiFi** | Wireless Fidelity | Wireless local network (IEEE 802.11) |
+| **AI** | Artificial Intelligence | Machine intelligence |
+| **IoT** | Internet of Things | Connected smart devices |
+| **OCR** | Optical Character Recognition | Converts scanned text/images into editable text |
+| **OTP** | One Time Password | Single-use verification code |
+| **QR** | Quick Response | 2D barcode (Quick Response code) |
+| **SIM** | Subscriber Identity Module | SIM card identifies the mobile subscriber |
+| **PDF** | Portable Document Format | Document format (Adobe) |
+| **TRAI** | Telecom Regulatory Authority of India | Telecom regulator (1997) |
+| **BSNL** | Bharat Sanchar Nigam Limited | State telecom company (2000) |
+| **MTNL** | Mahanagar Telephone Nigam Limited | Delhi and Mumbai telecom PSU |
+| **DoT** | Department of Telecommunications | Ministry of Communications |
+
+> 📝 **Worked example**
+> **Example 12.** What is the full form of RADAR? → **Radio Detection and Ranging**.
+> **Example 13.** HTML stands for? → **HyperText Markup Language**.
+> **Example 14.** NavIC is the expanded name of which Indian system? → **Navigation with Indian Constellation** (India's regional satellite navigation system).
+> **Example 15.** BIOS stands for? → **Basic Input Output System**.
+
+## 6 · Everyday, education, media, sports and environment
+
+| Abbreviation | Full form |
+| --- | --- |
+| **MBBS** | Bachelor of Medicine and Bachelor of Surgery |
+| **BDS** | Bachelor of Dental Surgery |
+| **B.Pharm** | Bachelor of Pharmacy |
+| **B.Ed.** | Bachelor of Education |
+| **B.Tech / B.E.** | Bachelor of Technology / Bachelor of Engineering |
+| **BCA / MCA** | Bachelor / Master of Computer Applications |
+| **MBA / BBA** | Master / Bachelor of Business Administration |
+| **LL.B / LL.M** | Bachelor / Master of Laws (Legum Baccalaureus / Legum Magister) |
+| **Ph.D.** | Doctor of Philosophy |
+| **CA** | Chartered Accountant |
+| **CS** | Company Secretary |
+| **CMA** | Cost and Management Accountant |
+| **ITI** | Industrial Training Institute |
+| **PIB** | Press Information Bureau |
+| **ASI** | Archaeological Survey of India |
+| **NSD** | National School of Drama |
+| **FTII** | Film and Television Institute of India |
+| **CBFC** | Central Board of Film Certification |
+| **AIR** | All India Radio (Akashvani) |
+| **DD** | Doordarshan |
+| **OTT** | Over The Top (streaming platforms) |
+| **DTH** | Direct to Home (satellite TV) |
+| **Prasar Bharati** | Broadcasting Corporation of India (AIR and DD) |
+| **ICC** | International Cricket Council |
+| **BCCI** | Board of Control for Cricket in India |
+| **IOA** | Indian Olympic Association |
+| **SAI** | Sports Authority of India |
+| **NADA** | National Anti-Doping Agency |
+| **FIFA / AIFF** | International football federation / All India Football Federation |
+| **IPL / WPL** | Indian Premier League / Women's Premier League (cricket) |
+| **ISL** | Indian Super League (football) |
+| **PKL** | Pro Kabaddi League |
+| **ODI / T20** | One Day International / Twenty20 cricket |
+| **DRS** | Decision Review System (cricket) |
+| **LBW** | Leg Before Wicket (cricket dismissal) |
+| **MRP** | Maximum Retail Price |
+| **COD** | Cash on Delivery |
+| **FAQ** | Frequently Asked Questions |
+| **NGT** | National Green Tribunal |
+| **CPCB** | Central Pollution Control Board |
+| **EIA** | Environmental Impact Assessment |
+| **CRZ** | Coastal Regulation Zone |
+| **NTCA** | National Tiger Conservation Authority |
+| **WCCB** | Wildlife Crime Control Bureau |
+| **ZSI / BSI** | Zoological Survey of India / Botanical Survey of India |
+| **FSI** | Forest Survey of India |
+| **NDC** | Nationally Determined Contribution (climate targets under Paris Agreement) |
+| **ESG** | Environmental, Social and Governance |
+| **PMAY** | Pradhan Mantri Awas Yojana |
+| **PMGSY** | Pradhan Mantri Gram Sadak Yojana |
+| **MGNREGA** | Mahatma Gandhi National Rural Employment Guarantee Act |
+| **PM-KISAN** | Pradhan Mantri Kisan Samman Nidhi |
+| **PDS** | Public Distribution System |
+
+> 📝 **Worked example**
+> **Example 16.** MGNREGA stands for? → **Mahatma Gandhi National Rural Employment Guarantee Act**.
+> **Example 17.** PMGSY is? → **Pradhan Mantri Gram Sadak Yojana** (rural roads).
+> **Example 18.** NADA stands for? → **National Anti-Doping Agency**.
+> **Example 19.** OTT stands for? → **Over The Top** (streaming services over the internet).
+
+> ⚠️ **Common traps:** **PPE** is Personal Protective Equipment; **PPP** has two meanings (Purchasing Power Parity / Public–Private Partnership). **IGST** = Integrated Goods and Services Tax; **CGST** = Central GST; **SGST** = State GST. **ICAR** (agricultural research) vs **ICMR** (medical research). **NITI** (policy think tank) vs **NIT** (engineering institute). **CRPF** vs **CISF**: CRPF is general central armed police; CISF guards airports and industrial installations. **PSU** = Public Sector Undertaking; **CPSE** = Central Public Sector Enterprise. Do not confuse **IMF** (International Monetary Fund) with **IMF** in any other context; and **IOC** is International Olympic Committee (not Indian Oil Corporation, which is IOCL).
+
+> 💡 **Remember this:** learn abbreviations in groups, say the full form aloud, and link each to its field/headquarters. Focus most on railways, finance, international organisations, science and computers — those repeat every year.
+
+## Remember this
+
+- RBI = Reserve Bank of India; SEBI = Securities and Exchange Board of India; IRDAI = Insurance Regulatory and Development Authority of India; NABARD = National Bank for Agriculture and Rural Development.
+- NPCI = National Payments Corporation of India (runs UPI, RuPay, IMPS); UPI = Unified Payments Interface; NEFT/RTGS/IMPS are fund-transfer systems.
+- Railways: IRCTC = Indian Railway Catering and Tourism Corporation; RDSO = Research Designs and Standards Organisation (Lucknow); RVNL = Rail Vikas Nigam Limited; DFCCIL = Dedicated Freight Corridor Corporation of India Limited; NHSRCL = National High Speed Rail Corporation Limited; CRIS = Centre for Railway Information Systems.
+- Defence/security: DRDO, BARC, HAL, BEL, BDL, NIA (National Investigation Agency), NSG (National Security Guard), NDRF (National Disaster Response Force), NDRF under NDMA.
+- UN organisations: WHO (Geneva), UNESCO (Paris), UNICEF (New York), FAO (Rome), ILO (Geneva), IMF and World Bank (Washington, D.C.), WTO (Geneva), IAEA and OPEC (Vienna), ICAO (Montreal), ADB (Manila), AIIB (Beijing), NDB (Shanghai).
+- Environment: UNFCCC, COP, IPCC, CBD, CITES, IUCN (Red List), WWF, NGT (National Green Tribunal), CPCB, NTCA.
+- Science/computers: LASER, RADAR, SONAR, GPS, NavIC, PSLV, GSLV, LVM3, SSLV; CPU, ALU, RAM, ROM, BIOS, HTML, HTTP/HTTPS, URL, DNS, LAN/WAN, VPN.
+- Education: UGC, AICTE, NCERT, CBSE, NTA, AIIMS, IIT, NIT, IISc; degrees: MBBS, BDS, B.Ed., LL.B, Ph.D.
+- Traps: NITI vs NIT; ICAR vs ICMR; PPF vs PFRDA; IOC (International Olympic Committee) vs IOCL (Indian Oil Corporation Limited); PPP has two expansions.
+
+---
+
+## Chapter practice — 6 questions
+
+> **How to do this:** attempt each question on paper (or in your head) first, then check **Answer** and **How to solve**. Every solution is written step by step, so you learn the method — not just the answer.
+
+### Q1. ONDC stands for:
+
+- **A.** Online National Digital Commerce
+- **B.** Open National Digital Corridor
+- **C.** Organisation for National Digital Commerce
+- **D.** Open Network for Digital Commerce
+
+**Answer: D — Open Network for Digital Commerce**
+**How to solve:** ONDC is the Open Network for Digital Commerce, an initiative backed by the Department for Promotion of Industry and Internal Trade (DPIIT) to create an open, interoperable network for e-commerce — so buyers and sellers can connect across platforms rather than through a single app. It uses the Beckn protocol.
+
+### Q2. SSLV, a launch vehicle developed by ISRO, stands for:
+
+- **A.** Semi-Satellite Launch Vehicle
+- **B.** Small Space Launch Vehicle
+- **C.** Stationary Satellite Launch Vehicle
+- **D.** Small Satellite Launch Vehicle
+
+**Answer: D — Small Satellite Launch Vehicle**
+**How to solve:** SSLV is the Small Satellite Launch Vehicle, a three-stage, mostly solid-fuel rocket designed by ISRO to place small satellites of up to about 500 kg in low Earth orbit on demand. It complements the PSLV (Polar Satellite Launch Vehicle), GSLV (Geosynchronous Satellite Launch Vehicle) and LVM3. The first fully successful SSLV flight was in 2023.
+
+### Q3. In Indian Railways, LHB coaches stand for:
+
+- **A.** Long Haul Bogie
+- **B.** Linke Hofmann Busch
+- **C.** Light High Brake
+- **D.** Locomotive Heavy Body
+
+**Answer: B — Linke Hofmann Busch**
+**How to solve:** LHB stands for Linke Hofmann Busch, a German coach design made in India (at ICF Chennai and RCF Kapurthala, among others). LHB coaches are lighter, have better suspension and anti-telescopic features, and are safer in a collision than the older ICF (Integral Coach Factory) coaches. They are used in Rajdhani, Shatabdi, Vande Bharat and many other trains.
+
+### Q4. In 'NITI Aayog', what does NITI stand for?
+
+- **A.** National Initiative for Trade and Industry
+- **B.** National Institute for Technology and Innovation
+- **C.** National Institution for Technology and Investment
+- **D.** National Institution for Transforming India
+
+**Answer: D — National Institution for Transforming India**
+**How to solve:** NITI Aayog stands for National Institution for Transforming India. Set up in 2015 by a Cabinet resolution, it replaced the Planning Commission as the government's policy think tank. The Prime Minister is its Chairperson, and the Chief Ministers of all states and Union Territories form its Governing Council. It publishes indices such as the SDG India Index.
+
+### Q5. UPI, India's instant digital payment system, stands for:
+
+- **A.** United Payment Instrument
+- **B.** Unified Payments Interface
+- **C.** Universal Payment Interface
+- **D.** Unified Public Interface
+
+**Answer: B — Unified Payments Interface**
+**How to solve:** UPI is the Unified Payments Interface, run by the National Payments Corporation of India (NPCI, set up in 2008, headquarters Mumbai). It enables instant bank-to-bank transfers between mobile apps using a virtual payment address. NPCI also runs RuPay, IMPS, NACH, FASTag and the BHIM app.
+
+### Q6. UDAN, the government's regional air connectivity scheme, is an acronym for:
+
+- **A.** Unified Domestic Air Network
+- **B.** Udaan Regional Connectivity Mission
+- **C.** Urban Development Air Navigation
+- **D.** Ude Desh Ka Aam Naagrik
+
+**Answer: D — Ude Desh Ka Aam Naagrik**
+**How to solve:** UDAN stands for Ude Desh Ka Aam Naagrik ('let the common citizen fly'), the Regional Connectivity Scheme launched in 2016 to make flying affordable for smaller towns by connecting unserved and underserved airports. Airlines bid for routes and get concessions such as viability-gap funding and reduced airport charges. The first UDAN flight was on the Shimla–Delhi route in 2017.
+
+---
+
+**Up next → Chapter 18: Transport systems from zero**
+
+# Chapter 18 · Transport systems from zero
+
+> Indian Railways, roads, aviation, waterways, ports, pipelines, freight corridors and multimodal logistics — facts NTPC loves.
+
+**Subject:** General Awareness · **Track:** Full Prep · **Read time:** 12 min · **Chapter 18 of 20**
+
+Transport is a core General Awareness area for a railway exam. Questions come from all five modes — rail, road, air, water and pipelines — and from the organisations that run them. Because this is a railway recruitment exam, Indian Railways gets extra attention: zones, production units, train types, PSUs and passenger systems. This chapter gives each mode a clear structure, tables of must-know facts and the traps that separate a correct mark from a guess.
+
+## 1 · Indian Railways: structure and key facts
+
+**Indian Railways (IR)** is a departmental undertaking of the **Ministry of Railways**. It is one of the largest rail networks in the world (fourth-largest national network by size) and a major employer. Its motto is **"Lifeline of the Nation"** and its mascot is the elephant **Bholu**.
+
+| Body / unit | What to remember |
+| --- | --- |
+| **Railway Board** | Apex policy body under the Ministry of Railways; headed by the Chairman & CEO |
+| **Railway zones** | 18 zones in the official list as of 2026 (including Metro Railway Kolkata and South Coast Railway, operational from 1 June 2026); Konkan Railway (KRCL) is often listed alongside, giving 19 in recent counts. Each zone is headed by a **General Manager (GM)**; each zone is divided into divisions headed by a **Divisional Railway Manager (DRM)** |
+| **Production units** | CLW Chittaranjan (electric locomotives), BLW Varanasi (diesel locomotives), ICF Chennai (coaches), RCF Kapurthala (coaches), MCF Raebareli (coaches), RWF Bengaluru (wheels/axles); RWP Bela, Bihar (wheel plant — do not confuse RWF Bengaluru with RWP Bela) |
+| **RDSO** | Research Designs and Standards Organisation, Lucknow — research and standards |
+| **Training institutes** | IRICEN Pune (civil engineering), IRIMEE Jamalpur (mechanical), IRISET Secunderabad (signal & telecom), NAIR Vadodara (personnel), IRITM Lucknow (transport management) |
+| **Railway PSUs** | IRCTC (catering & tourism), IRFC (finance), RVNL (projects), IRCON (construction), RITES (consultancy), CONCOR (containers), DFCCIL (freight corridors), NHSRCL (high-speed rail), KRCL (Konkan Railway), MRVC (Mumbai suburban), CRIS (IT), RailTel (telecom) |
+| **Gauge** | Broad gauge **1,676 mm**; metre gauge 1,000 mm; narrow gauge 762 mm / 610 mm. Project Unigauge converted most lines to broad gauge. |
+| **Tracks** | Rails, sleepers, ballast; rail joints welded for long rails; automatic signalling; anti-collision system **Kavach** (indigenous ATP); **KAVACH** developed by RDSO |
+| **Kolkata Metro** | India's first metro railway (1984); a zone of Indian Railways |
+
+**Railway zones and headquarters (2026):**
+
+| Zone | Code | Headquarters |
+| --- | --- | --- |
+| Northern Railway | NR | New Delhi |
+| North Eastern Railway | NER | Gorakhpur |
+| Northeast Frontier Railway | NFR | Guwahati (Maligaon) |
+| Eastern Railway | ER | Kolkata |
+| South Eastern Railway | SER | Kolkata |
+| Central Railway | CR | Mumbai CSMT |
+| Western Railway | WR | Mumbai (Churchgate) |
+| South Central Railway | SCR | Secunderabad |
+| Southern Railway | SR | Chennai |
+| East Central Railway | ECR | Hajipur |
+| East Coast Railway | ECoR | Bhubaneswar |
+| South East Central Railway | SECR | Bilaspur |
+| North Western Railway | NWR | Jaipur |
+| West Central Railway | WCR | Jabalpur |
+| North Central Railway | NCR | Prayagraj |
+| South Western Railway | SWR | Hubballi |
+| Metro Railway, Kolkata | — | Kolkata (India's first metro, 1984) |
+| South Coast Railway | SCoR | Visakhapatnam (operational 1 June 2026) |
+
+**Also remember:** **Konkan Railway Corporation Limited (KRCL, HQ Navi Mumbai)** operates the Konkan route (Roha–Mangaluru) and is a separate PSU; **Metro Railway Kolkata** became a railway zone in 2010.
+
+> 📝 **Worked example**
+> **Example 1.** Who heads a railway division? → The **Divisional Railway Manager (DRM)**.
+> **Example 2.** Where are electric locomotives manufactured? → **Chittaranjan Locomotive Works (CLW)**, West Bengal.
+> **Example 3.** What is the broad gauge width of Indian Railways? → **1,676 mm**.
+> **Example 4.** Which organisation develops railway standards and research? → **RDSO, Lucknow**.
+
+> ⚠️ **Trap:** Railway Board (policy) vs RDSO (research) vs CRIS (IT) vs IRCTC (catering/tourism) — all are different. Do not say Railways is a PSU: Indian Railways is a departmental undertaking; IRCTC, RVNL etc. are PSUs.
+
+## 2 · Trains, services and metro systems
+
+| Train / service | Key facts |
+| --- | --- |
+| **Vande Bharat Express** | Indigenously designed semi-high-speed (chair car) train; first service **New Delhi–Varanasi**, flagged off 15 February 2019 |
+| **Rajdhani Express** | Fully air-conditioned, meals included; first Rajdhani in 1969 between Delhi and Howrah (now Kolkata) |
+| **Shatabdi Express** | Day train; first between New Delhi and Bhopal (1988) |
+| **Duronto Express** | Non-stop point-to-point trains (2009) |
+| **Garib Rath** | Low-cost air-conditioned train |
+| **Tejas** | Modern AC chair-car train with improved facilities |
+| **Humsafar / Antyodaya** | Humsafar: AC-3 tier train; Antyodaya: unreserved passenger train for common people |
+| **Jan Shatabdi** | Affordable day train with reserved and unreserved classes |
+| **Mahamana Express** | Named after Madan Mohan Malaviya ('Mahamana'); modern LHB coach train |
+| **Palace on Wheels** | Luxury tourist train, Rajasthan |
+| **Maharajas' Express** | Luxury train operated by IRCTC |
+| **Golden Chariot** | Luxury train of Karnataka |
+| **Deccan Odyssey** | Luxury train of Maharashtra |
+| **UNESCO toy trains** | Darjeeling Himalayan Railway (WB), Nilgiri Mountain Railway (TN), Kalka–Shimla Railway (HP); part of "Mountain Railways of India" |
+| **Delhi Metro** | India's largest and busiest metro system (2002); runs by DMRC |
+| **Namo Bharat / RRTS** | Regional Rapid Transit System by NCRTC; first corridor Delhi–Ghaziabad–Meerut, opened 2023 |
+
+**Passenger systems and services:** **PRS** (reserved ticketing), **UTS** (unreserved ticketing), **PNR** (10-digit passenger record), **IRCTC** (online booking), **NTES** (train enquiry), **Rail Madad** (grievance portal), **139** (railway enquiry helpline), **VIKALP** (flexible travel scheme), **Tatkal** (urgent reservation), **Premium Tatkal**, **advance reservation period** (ARP) and **First AC / 2AC / 3AC / Sleeper / Second Sitting** classes.
+
+> 📝 **Worked example**
+> **Example 5.** Which train was the first Vande Bharat Express service? → **New Delhi–Varanasi** (2019).
+> **Example 6.** Which is India's first metro railway? → **Kolkata Metro** (1984).
+> **Example 7.** Namo Bharat trains are part of which system? → **RRTS (Regional Rapid Transit System)** of NCRTC.
+> **Example 8.** Which luxury train belongs to Karnataka? → **Golden Chariot**.
+
+> ⚠️ **Trap:** Rajdhani (1969) is older than Shatabdi (1988); Vande Bharat is semi-high-speed, not a bullet train. India's first true high-speed rail (Mumbai–Ahmedabad) is being built by NHSRCL (under construction).
+
+## 3 · Road transport
+
+**National Highways (NH)** are the primary road network, built and maintained by the **National Highways Authority of India (NHAI)** under the **Ministry of Road Transport and Highways (MoRTH)**. NHAI was set up in **1988** by the NHAI Act.
+
+| Road programme / term | Key facts |
+| --- | --- |
+| **NH numbering** | Odd numbers generally run **north–south**; even numbers run **east–west** |
+| **Longest national highway** | **NH-44** (Srinagar to Kanyakumari) — formed by merging old NH-1A, 1, etc. |
+| **Golden Quadrilateral** | Connects Delhi–Mumbai–Chennai–Kolkata; launched 2001; about 5,846 km |
+| **North–South Corridor** | Srinagar to Kanyakumari |
+| **East–West Corridor** | Silchar (Assam) to Porbandar (Gujarat) |
+| **Bharatmala Pariyojana** | Highway development programme (2017) for economic corridors, inter-corridors and border roads |
+| **Expressways** | Access-controlled high-speed roads: Yamuna Expressway (Greater Noida–Agra), Purvanchal Expressway (UP), Samruddhi Mahamarg (Nagpur–Shirdi, Maharashtra), Delhi–Mumbai Expressway (under development) |
+| **Atal Setu (Mumbai Trans Harbour Link)** | India's longest sea bridge, connecting Mumbai with Navi Mumbai; opened January 2024 |
+| **Atal Tunnel** | World's longest highway tunnel above 10,000 feet; connects Manali with Lahaul Valley (Himachal Pradesh) |
+| **Umling La** | Highest motorable road pass in the world (Ladakh, 19,024 ft) |
+| **Chenab Rail Bridge** | World's highest railway arch bridge (Jammu & Kashmir); on the Udhampur–Srinagar–Baramulla link |
+| **FASTag** | Electronic toll collection via RFID on national highways (NHAI) |
+| **VAHAN & SARATHI** | VAHAN: vehicle registration database; SARATHI: driving licence database |
+| **Motor Vehicles Act** | 1988; amended 2019 with higher penalties for traffic violations |
+| **Road signs** | Mandatory (red circle), cautionary (triangle), informatory (blue/green rectangle) |
+
+> 📝 **Worked example**
+> **Example 9.** Odd-numbered national highways generally run in which direction? → **North–South**.
+> **Example 10.** Which is the longest national highway of India? → **NH-44**.
+> **Example 11.** NHAI was established in which year? → **1988**.
+> **Example 12.** Atal Setu connects which two places? → **Mumbai and Navi Mumbai**.
+
+> ⚠️ **Trap:** Umling La (Ladakh) is the highest *motorable road*; the Chenab bridge is the highest *railway arch bridge*. Do not mix road and rail records.
+
+## 4 · Air transport
+
+| Organisation / term | Key facts |
+| --- | --- |
+| **Airports Authority of India (AAI)** | Set up in 1995; manages airports, air navigation and air traffic control |
+| **DGCA** | Directorate General of Civil Aviation — safety regulator |
+| **BCAS** | Bureau of Civil Aviation Security — airport security |
+| **ICAO** | International Civil Aviation Organization — UN agency, HQ Montreal |
+| **IATA** | International Air Transport Association — airlines' trade association, HQ Montreal |
+| **UDAN** | Ude Desh ka Aam Naagrik — Regional Connectivity Scheme (2016) to make air travel affordable to small towns |
+| **Air India** | Founded 15 October 1932 by J. R. D. Tata as Tata Airlines; nationalised 1953; returned to Tata Group in 2022 |
+| **IndiGo** | India's largest domestic airline by market share |
+| **Major airports** | Indira Gandhi International (Delhi), Chhatrapati Shivaji Maharaj International (Mumbai), Kempegowda International (Bengaluru), Chennai International, Rajiv Gandhi International (Hyderabad), Netaji Subhas Chandra Bose International (Kolkata), Cochin International |
+| **Cochin International Airport** | World's first fully solar-powered airport |
+| **Kushinagar International Airport** | Inaugurated 2021 in Uttar Pradesh, near the Buddha's Mahaparinirvana site |
+
+> 📝 **Worked example**
+> **Example 13.** UDAN stands for? → **Ude Desh ka Aam Naagrik** (Regional Connectivity Scheme).
+> **Example 14.** Which airport is the world's first fully solar-powered airport? → **Cochin International Airport** (Kerala).
+> **Example 15.** Which body regulates civil aviation safety in India? → **DGCA**.
+
+## 5 · Water transport: inland waterways and ports
+
+**Inland Waterways Authority of India (IWAI)** was set up in **1986** (HQ Noida) to develop and regulate inland waterways. The **National Waterways Act, 2016** created 106 new national waterways, taking the total to **111 notified national waterways**; NW-1, NW-2 and NW-3 are the main operational ones.
+
+| National Waterway | Stretch | Note |
+| --- | --- | --- |
+| **NW-1** | Ganga–Bhagirathi–Hooghly: Prayagraj to Haldia | Longest national waterway (~1,620 km); passes UP, Bihar, Jharkhand, West Bengal |
+| **NW-2** | Brahmaputra: Dhubri to Sadiya | Assam |
+| **NW-3** | West Coast Canal: Kottapuram to Kollam | Kerala |
+| **NW-4** | Godavari–Krishna rivers and canals | Andhra Pradesh / Telangana |
+| **NW-5** | Brahmani–Mahanadi delta and canals | Odisha |
+
+**Ports and shipping:**
+
+- **Major ports** are under the central government (Ministry of Ports, Shipping and Waterways). Examples: **Deendayal Port (Kandla, Gujarat)**, **Jawaharlal Nehru Port (Nhava Sheva, Navi Mumbai)**, Mumbai Port, Mormugao (Goa), New Mangalore, Cochin, Chennai, **Kamarajar Port (Ennore)**, **V. O. Chidambaranar Port (Tuticorin)**, Visakhapatnam, Paradip (Odisha), **Syama Prasad Mookerjee Port (Kolkata)**, Port Blair.
+- **Jawaharlal Nehru Port (JNPA)** is India's largest container-handling port.
+- **Mundra Port (Gujarat)** is India's largest private commercial port.
+- **Sagarmala Programme** (2015) — port-led development, port modernization, connectivity and coastal community development.
+- **Shipping Corporation of India (SCI)** — government-owned shipping PSU (HQ Mumbai); **Cochin Shipyard** — India's largest shipyard; **DG Shipping** — shipping regulator.
+- **Palk Strait**, **Gulf of Mannar** and the **Andaman & Nicobar Islands** are key maritime geography terms.
+
+> 📝 **Worked example**
+> **Example 16.** Which is the longest national waterway of India? → **NW-1** (Ganga–Bhagirathi–Hooghly, Prayagraj–Haldia, ~1,620 km).
+> **Example 17.** Which is India's largest container-handling port? → **Jawaharlal Nehru Port (JNPA)**, Nhava Sheva.
+> **Example 18.** The Sagarmala Programme is related to which sector? → **Ports and shipping** (port-led development).
+> **Example 19.** National Waterways Act was passed in which year? → **2016** (created 106 new waterways; 111 in total).
+
+## 6 · Pipelines, freight corridors and multimodal logistics
+
+**Pipelines** are the cheapest and most continuous way to transport crude oil, petroleum products, natural gas and even slurry over long distances. **GAIL (India) Limited** (Gas Authority of India, 1984) operates most of India's gas pipeline network; **Indian Oil (IOCL)**, **ONGC**, **HPCL**, **BPCL** and **Petronet LNG** also run pipelines. The **HVJ pipeline** (Hazira–Vijaipur–Jagdishpur) is a famous gas pipeline connecting Gujarat to northern India. **PNGRB** (Petroleum and Natural Gas Regulatory Board) regulates pipelines.
+
+**Dedicated Freight Corridors (DFCCIL):** two corridors — **Eastern DFC** (Ludhiana/Sahnewal to Sonnagar, later extended to Dadri; from Punjab to West Bengal) and **Western DFC** (Jawaharlal Nehru Port/Mumbai to Dadri, Uttar Pradesh). They are electrified broad-gauge lines exclusively for freight trains, increasing speed and reducing congestion on passenger routes.
+
+**Multimodal logistics:** carrying goods using more than one mode (rail + road + port) in a single seamless chain.
+
+- **PM Gati Shakti National Master Plan** (2021): GIS-based platform for integrated planning of infrastructure across ministries.
+- **National Logistics Policy** (2022): aims to reduce logistics cost and improve competitiveness; **LEADS** (Logistics Ease Across Different States) index.
+- **Multimodal Logistic Parks** and **Dedicated Freight Terminals**; **CONCOR** runs container terminals and trains.
+- **Ropeways and cable cars** are used in hilly areas (e.g., Gulmarg, Darjeeling, Auli); **National Ropeway Development Programme** is under MoRTH.
+- **Pipelines for city gas distribution**; **Urja Ganga** gas pipeline project (Jagdishpur–Haldia) for eastern India.
+
+> 📝 **Worked example**
+> **Example 20.** Which organisation is implementing the Eastern and Western Dedicated Freight Corridors? → **DFCCIL**.
+> **Example 21.** PM Gati Shakti National Master Plan was launched in which year? → **2021**.
+> **Example 22.** The HVJ gas pipeline connects which places? → **Hazira (Gujarat) – Vijaipur (MP) – Jagdishpur (UP)**.
+> **Example 23.** Which index measures logistics ease across states? → **LEADS** (Logistics Ease Across Different States).
+
+## 7 · Exam strategy and revision table
+
+**Mode-wise quick revision:**
+
+| Mode | Regulator / authority | Flagship programme | Must-know fact |
+| --- | --- | --- | --- |
+| Railways | Railway Board (Ministry of Railways) | Vande Bharat, Kavach, DFC, NHSRCL | Fourth-largest national rail network; broad gauge 1,676 mm; first metro Kolkata (1984) |
+| Roads | NHAI (1988) under MoRTH | Bharatmala Pariyojana, Golden Quadrilateral | NH-44 longest; odd NH = north–south, even = east–west; Atal Setu longest sea bridge |
+| Air | DGCA, AAI, BCAS | UDAN (Regional Connectivity Scheme) | First UDAN flight 2017; Cochin first solar-powered airport; Air India founded 1932 |
+| Water | IWAI (1986), DG Shipping, major port authorities | Sagarmala, NW-1 | NW-1 longest (Prayagraj–Haldia); JNPA largest container port; 111 national waterways (106 created in 2016) |
+| Pipelines | PNGRB; GAIL, IOCL, ONGC etc. | Urja Ganga, HVJ | GAIL operates most gas pipelines; HVJ = Hazira–Vijaipur–Jagdishpur |
+| Logistics | DPIIT / Ministry of Commerce; DFCCIL | PM Gati Shakti (2021), National Logistics Policy (2022) | DFC = Eastern & Western; LEADS index |
+
+> ⚠️ **Traps to avoid:** **Railway Board vs Railway Recruitment Board:** Railway Board makes policy; RRBs recruit staff. **NHAI vs MoRTH:** NHAI builds/manages national highways; MoRTH is the ministry. **AAI vs DGCA:** AAI manages airports and air navigation; DGCA regulates safety and licensing. **Ports:** JNPA is the largest container port; Mundra is the largest private port; Deendayal (Kandla) is a major port in Gujarat. **DFC vs DFCCIL:** DFC is the corridor; the implementing organisation is DFCCIL. Eastern DFC goes from Punjab to West Bengal; Western DFC from JNPT to Dadri. **Waterway number:** NW-1 = Ganga; NW-2 = Brahmaputra; NW-3 = Kerala West Coast Canal. **Golden Quadrilateral** = Delhi–Mumbai–Chennai–Kolkata (not a quadrilateral of four ports).
+
+> 💡 **Remember this:** study transport mode by mode with four columns — **authority, flagship programme, longest/largest record, one unique fact**. For NTPC, the railway section deserves a second revision.
+
+## Remember this
+
+- Indian Railways is a departmental undertaking under the Ministry of Railways; 18 zones in 2026 (incl. Metro Railway Kolkata and South Coast Railway, HQ Visakhapatnam, operational 1 June 2026; Konkan Railway counted separately gives 19); zones headed by General Managers, divisions by DRMs; broad gauge 1,676 mm; mascot Bholu.
+- Production units: CLW Chittaranjan (electric locos), BLW Varanasi (diesel), ICF Chennai, RCF Kapurthala, MCF Raebareli; RDSO Lucknow (research); CRIS (IT); IRCTC (catering/tourism).
+- Vande Bharat first service New Delhi–Varanasi (15 Feb 2019); Rajdhani (1969) and Shatabdi (1988) are older; first metro Kolkata (1984); Namo Bharat = RRTS by NCRTC.
+- Roads: NHAI (1988) under MoRTH; NH-44 longest (Srinagar–Kanyakumari); odd NH north–south, even east–west; Golden Quadrilateral Delhi–Mumbai–Chennai–Kolkata; Bharatmala (2017).
+- Infrastructure records: Atal Setu longest sea bridge (Mumbai–Navi Mumbai, 2024); Atal Tunnel above 10,000 ft (Manali–Lahaul); Umling La highest motorable road; Chenab bridge highest railway arch bridge.
+- Aviation: AAI (1995) manages airports, DGCA safety regulator, BCAS security; UDAN = regional connectivity (2016); Cochin International first fully solar-powered airport; Air India founded 1932 by J.R.D. Tata.
+- Waterways: IWAI (1986); NW-1 Ganga–Bhagirathi–Hooghly (Prayagraj–Haldia, longest ~1,620 km); NW-2 Brahmaputra; NW-3 West Coast Canal; National Waterways Act 2016 created 106 new waterways, 111 in total.
+- Ports: JNPA (Nhava Sheva) largest container port; Mundra largest private port; Sagarmala (2015) port-led development; SCI shipping; Cochin Shipyard.
+- Pipelines & logistics: GAIL operates most gas pipelines; HVJ = Hazira–Vijaipur–Jagdishpur; DFCCIL has Eastern and Western DFC; PM Gati Shakti (2021) and National Logistics Policy (2022); LEADS index.
+
+---
+
+## Chapter practice — 6 questions
+
+> **How to do this:** attempt each question on paper (or in your head) first, then check **Answer** and **How to solve**. Every solution is written step by step, so you learn the method — not just the answer.
+
+### Q1. Which railway zone became operational on 1 June 2026 with its headquarters at Visakhapatnam?
+
+- **A.** East Coast Railway
+- **B.** South Coast Railway
+- **C.** South Central Railway
+- **D.** West Coast Railway
+
+**Answer: B — South Coast Railway**
+**How to solve:** The South Coast Railway (SCoR), headquartered at Visakhapatnam in Andhra Pradesh, became operational on 1 June 2026. It was carved out of the East Coast Railway and South Central Railway. With it, the official list of Indian Railways zones has 18 zones (including Metro Railway Kolkata), while Konkan Railway is often counted alongside, giving 19 in recent listings.
+
+### Q2. The Rail Wheel Plant (RWP) of Indian Railways is located at:
+
+- **A.** Yelahanka, Bengaluru
+- **B.** Bela, Bihar
+- **C.** Kapurthala, Punjab
+- **D.** Chittaranjan, West Bengal
+
+**Answer: B — Bela, Bihar**
+**How to solve:** The Rail Wheel Plant (RWP) is at Bela in Saran district, Bihar, and makes wheels for railway wagons and coaches. Do not confuse it with the Rail Wheel Factory (RWF) at Yelahanka, Bengaluru, which makes wheels and axles. Chittaranjan is the locomotive works (CLW) and Kapurthala is the Rail Coach Factory (RCF).
+
+### Q3. The National Waterways Act, 2016 created how many new national waterways, taking the total to 111?
+
+- **A.** 56
+- **B.** 66
+- **C.** 111
+- **D.** 106
+
+**Answer: D — 106**
+**How to solve:** The National Waterways Act, 2016 declared 106 additional waterways as national waterways, taking the total number to 111. NW-1 (Ganga–Bhagirathi–Hooghly, Prayagraj to Haldia, about 1,620 km) is the longest and is being developed under the Jal Marg Vikas Project. NW-2 is the Brahmaputra (Dhubri–Sadiya) and NW-3 the West Coast Canal in Kerala.
+
+### Q4. Which organisation is implementing the Eastern and Western Dedicated Freight Corridors?
+
+- **A.** NHAI
+- **B.** RVNL
+- **C.** KRCL
+- **D.** DFCCIL
+
+**Answer: D — DFCCIL**
+**How to solve:** The Dedicated Freight Corridor Corporation of India Limited (DFCCIL), a PSU under the Ministry of Railways headquartered in New Delhi, builds and operates the Eastern DFC (Punjab to West Bengal, with extension to Dadri) and the Western DFC (Jawaharlal Nehru Port, Mumbai to Dadri, Uttar Pradesh). These are electrified broad-gauge corridors exclusively for freight trains. NHAI looks after national highways and KRCL runs the Konkan route.
+
+### Q5. India's first metro railway, which is also a zone of Indian Railways, is located in which city?
+
+- **A.** Kolkata
+- **B.** Delhi
+- **C.** Mumbai
+- **D.** Chennai
+
+**Answer: A — Kolkata**
+**How to solve:** Kolkata Metro is India's first metro railway, with the first stretch opened in 1984. It became a zone of Indian Railways in 2010 — the only metro to have that status. Delhi Metro (2002) is India's largest metro network in terms of route length; Mumbai, Chennai, Bengaluru, Hyderabad, Jaipur, Kochi and others followed later.
+
+### Q6. The headquarters of the Northeast Frontier Railway (NFR) is located at:
+
+- **A.** Gorakhpur
+- **B.** Kolkata
+- **C.** Bhubaneswar
+- **D.** Guwahati (Maligaon)
+
+**Answer: D — Guwahati (Maligaon)**
+**How to solve:** The Northeast Frontier Railway is headquartered at Maligaon, Guwahati (Assam), and serves the northeastern states and parts of West Bengal and Bihar. Gorakhpur is the headquarters of North Eastern Railway (NER), Kolkata has Eastern Railway and South Eastern Railway, and Bhubaneswar is the headquarters of East Coast Railway (ECoR).
+
+---
+
+**Up next → Chapter 19: Great personalities & awards from zero**
+
+# Chapter 19 · Great personalities & awards from zero
+
+> National awards, Bharat Ratna, freedom fighters, scientists, artists, sportspersons and the famous titles attached to them.
+
+**Subject:** General Awareness · **Track:** Full Prep · **Read time:** 12 min · **Chapter 19 of 20**
+
+Personalities questions come in two shapes: a title or award is given and you name the person (or the reverse), or a list of firsts is asked. The syllabus covers 'awards and honours' and 'important personalities' across the social–economic and general awareness areas. The reliable way to learn this is to group people by field — national leaders, scientists, artists, sportspersons — and for each person remember a three-part card: what they are known for, their famous title, and one award or first linked to them. This chapter builds those cards and drills the traps.
+
+## 1 · The three-part card method and the national awards hierarchy
+
+For every personality, write a small card in three lines:
+
+1. **Field + contribution** — e.g., C. V. Raman → physics → Raman Effect.
+2. **Title / nickname** — e.g., 'Missile Man' → A. P. J. Abdul Kalam.
+3. **Award or first** — e.g., first Indian Nobel in science → C. V. Raman (1930).
+
+Then learn the **awards ladder** first, because many questions simply ask the rank of an award:
+
+| Award | Field | Rank / key facts |
+| --- | --- | --- |
+| **Bharat Ratna** | Any field (civilian) | Highest civilian award. Instituted on 2 January 1954; first conferred in 1955 on C. Rajagopalachari, S. Radhakrishnan and C. V. Raman. |
+| **Padma Vibhushan** | Any field (civilian) | Second-highest civilian award; for Exceptional and Distinguished Service. |
+| **Padma Bhushan** | Any field (civilian) | Third-highest civilian award; for Distinguished Service of a High Order. |
+| **Padma Shri** | Any field (civilian) | Fourth-highest civilian award; for Distinguished Service. |
+| **Param Vir Chakra (PVC)** | War (gallantry) | India's highest wartime gallantry award. First recipient: Major Somnath Sharma (1947, Kashmir). |
+| **Ashoka Chakra** | Peace time (gallantry) | Highest peacetime gallantry award. |
+| **Maha Vir Chakra / Vir Chakra** | War | Second and third highest wartime gallantry awards. |
+| **Kirti Chakra / Shaurya Chakra** | Peace time | Second and third highest peacetime gallantry awards. |
+| **Bharat Ratna & Padma awards** | Civilian | Padma awards are announced every year on Republic Day (26 January); Bharat Ratna is announced separately through the year. |
+
+**Bharat Ratna facts you must know:**
+
+- First recipients (1955): **C. Rajagopalachari** (last Governor-General), **S. Radhakrishnan** (philosopher and President), **C. V. Raman** (physicist).
+- First woman: **Indira Gandhi** (1971). First posthumous: **Lal Bahadur Shastri** (1966). First sportsperson: **Sachin Tendulkar** (2014).
+- First foreigner: **Khan Abdul Ghaffar Khan** (1987). Only other foreign recipient: **Nelson Mandela** (1990).
+- 2024 recipients: **Karpoori Thakur** (posthumous), **M. S. Swaminathan** (posthumous), **Chaudhary Charan Singh** (posthumous), **P. V. Narasimha Rao** (posthumous) and **Lal Krishna Advani**.
+- Bharat Ratna is *not* restricted to Indian citizens (hence Khan Abdul Ghaffar Khan and Nelson Mandela).
+
+> 📝 **Worked example**
+> **Example 1.** Which is the highest civilian award of India? → **Bharat Ratna**.
+> **Example 2.** Who were the first recipients of the Bharat Ratna? → **C. Rajagopalachari, S. Radhakrishnan and C. V. Raman**.
+> **Example 3.** Which award is higher — Padma Vibhushan or Padma Bhushan? → **Padma Vibhushan**.
+> **Example 4.** Who was the first woman to receive the Bharat Ratna? → **Indira Gandhi**.
+> **Example 5.** Who was the first sportsperson to get the Bharat Ratna? → **Sachin Tendulkar** (2014).
+
+> ⚠️ **Trap:** Bharat Ratna was *instituted* in 1954 but first *awarded* in 1955. The Param Vir Chakra is for wartime; the Ashoka Chakra is its peacetime counterpart — do not swap them.
+
+## 2 · Freedom fighters, national leaders and their titles
+
+This table is the heart of 'personalities' questions. Read it as **title ↔ person ↔ one fact**.
+
+| Title / nickname | Person | Remember |
+| --- | --- | --- |
+| **Father of the Nation** | Mahatma Gandhi | Champaran 1917, Non-Cooperation 1920, Dandi March 1930, Quit India 1942; assassinated 30 January 1948 |
+| **Bapu** / **Mahatma** | Mohandas Karamchand Gandhi | 'Mahatma' was given by Rabindranath Tagore; autobiography *My Experiments with Truth* |
+| **Iron Man of India** | Sardar Vallabhbhai Patel | First Deputy Prime Minister and Home Minister; integrated the princely states; Bardoli Satyagraha (1928); Statue of Unity |
+| **Chacha Nehru** | Jawaharlal Nehru | First Prime Minister (1947–64); 'Tryst with Destiny'; Panchsheel (1954); *The Discovery of India* |
+| **Netaji** | Subhas Chandra Bose | Led the Azad Hind Fauj (INA); Azad Hind Provisional Government (1943); 'Give me blood, and I shall give you freedom' |
+| **Shaheed-e-Azam** | Bhagat Singh | Hindustan Socialist Republican Association; hanged on 23 March 1931 with Rajguru and Sukhdev |
+| **Azad** | Chandra Shekhar Azad | Shot dead at Alfred Park (now Azad Park), Prayagraj, on 27 February 1931 |
+| **Queen of Jhansi** | Rani Lakshmibai | Fought in the Revolt of 1857; died at Gwalior in 1858; 'Khoob ladi mardani woh to Jhansi wali Rani thi' |
+| **Lokmanya** | Bal Gangadhar Tilak | 'Swaraj is my birthright and I shall have it'; newspaper *Kesari*; Lal–Bal–Pal trio |
+| **Punjab Kesari** / **Sher-e-Punjab** | Lala Lajpat Rai | Injured in the lathi charge during the Simon Commission protest (1928); died soon after |
+| **Nightingale of India** | Sarojini Naidu | First Indian woman president of the Indian National Congress (1925); first woman Governor (United Provinces, 1947); led Dandi March with Gandhi |
+| **Gurudev** | Rabindranath Tagore | Nobel Prize in Literature 1913; wrote *Jana Gana Mana*; founded Santiniketan |
+| **Frontier Gandhi** / **Bacha Khan** | Khan Abdul Ghaffar Khan | Khudai Khidmatgar; first foreign recipient of Bharat Ratna (1987) |
+| **Lok Nayak** | Jayaprakash Narayan | Total Revolution; JP movement; Bharat Ratna 1999 |
+| **Mahatma's political guru** | Gopal Krishna Gokhale | Servants of India Society (1905) |
+| **Father of the Indian Constitution** | Dr B. R. Ambedkar | Chairman of the Drafting Committee; first Law Minister; Bharat Ratna 1990; Poona Pact 1932 |
+| **First Education Minister** | Maulana Abul Kalam Azad | National Education Day is his birthday, 11 November |
+| **First individual Satyagrahi** | Vinoba Bhave | Bhoodan (land-gift) movement; Bharat Ratna 1983 |
+| **Saint of the Gutters** / **Saint Teresa of Calcutta** | Mother Teresa | Missionaries of Charity (1950); Nobel Peace Prize 1979; Bharat Ratna 1980; canonised 2016 |
+| **Jai Jawan Jai Kisan** | Lal Bahadur Shastri | Second Prime Minister; Tashkent Agreement 1966; first posthumous Bharat Ratna (1966) |
+| **Iron Lady of India** | Indira Gandhi | First woman Prime Minister; nationalisation of banks (1969); Bharat Ratna 1971 |
+
+**Other key leaders (name the fact):** **Rajendra Prasad** — first President of India (1950–62); **V. V. Giri** — first Acting President and later President; **Sardar Patel** — 'Sardar' title from Bardoli; **Lal Bahadur Shastri** — resigned as railway minister after the Ariyalur train accident (1956), a fact linked directly to Railways; **Charan Singh** — champion of farmers, Bharat Ratna 2024; **Karpoori Thakur** — 'Jan Nayak', Bihar Chief Minister, Bharat Ratna 2024; **P. V. Narasimha Rao** — 'Father of Indian Economic Reforms' (1991 liberalisation), Bharat Ratna 2024; **L. K. Advani** — Deputy Prime Minister (2002–04), Bharat Ratna 2024.
+
+> 📝 **Worked example**
+> **Example 6.** Who is called the 'Iron Man of India'? → **Sardar Vallabhbhai Patel**.
+> **Example 7.** Who was the first Indian woman president of the Indian National Congress? → **Sarojini Naidu**.
+> **Example 8.** 'Give me blood, and I shall give you freedom' was the call of whom? → **Subhas Chandra Bose**.
+> **Example 9.** Who was the first foreign recipient of the Bharat Ratna? → **Khan Abdul Ghaffar Khan**.
+> **Example 10.** Who resigned as Railway Minister after the Ariyalur train disaster? → **Lal Bahadur Shastri**.
+
+> ⚠️ **Trap:** 'Lokmanya' is Tilak, 'Lok Nayak' is Jayaprakash Narayan, 'Lal–Bal–Pal' are Lala Lajpat Rai, Lokmanya Tilak and Bipin Chandra Pal. 'Punjab Kesari' is Lala Lajpat Rai, not Bhagat Singh. 'Nightingale of India' is Sarojini Naidu (not a nurse or Florence Nightingale).
+
+## 3 · Scientists, doctors, engineers and space pioneers
+
+Science personality questions focus on **the father of a programme**, **a Nobel laureate**, or **a famous first**. Learn this table with the award column firmly attached.
+
+| Person | Field | Contribution / title | Award or first |
+| --- | --- | --- | --- |
+| **C. V. Raman** | Physics | Raman Effect (scattering of light); National Science Day is 28 February | Nobel Prize in Physics 1930; Bharat Ratna 1954; first Indian Nobel laureate in science |
+| **Srinivasa Ramanujan** | Mathematics | Number theory; Hardy–Ramanujan number **1729** (1³ + 12³ = 9³ + 10³) | Fellow of the Royal Society; genius who died at 32 |
+| **Homi J. Bhabha** | Nuclear physics | **Father of the Indian nuclear programme**; first Chairman of the Atomic Energy Commission (1948); founded BARC | Died in the Air India crash on Mont Blanc in 1966 |
+| **Vikram Sarabhai** | Space science | **Father of the Indian space programme**; founded Physical Research Laboratory and started the Thumba rocket launch station | ISRO was formed in 1969 under his leadership; died 1971 |
+| **A. P. J. Abdul Kalam** | Aerospace / defence | **Missile Man of India**; led SLV-3; instrumental in Pokhran-II (1998); *Wings of Fire*, *India 2020* | Bharat Ratna 1997; 11th President of India (2002–07) |
+| **Jagadish Chandra Bose** | Physics / botany | Demonstrated microwaves/radio waves; plant response to stimuli (plant physiology) | Pioneer of modern Indian science |
+| **Prafulla Chandra Ray** | Chemistry | Researched nitrites; founded Bengal Chemicals & Pharmaceuticals | Often called the father of Indian chemistry |
+| **Satyendra Nath Bose** | Physics | Bosons and Bose–Einstein statistics; boson named after him | Padma Vibhushan 1954 |
+| **Meghnad Saha** | Astrophysics | Saha ionization equation — explains stellar spectra | Pioneer of Indian astrophysics |
+| **M. Visvesvaraya** | Civil engineering | Dams and water systems; Diwan of Mysore; **Engineer's Day is 15 September** (his birthday) | Bharat Ratna 1955 |
+| **Har Gobind Khorana** | Biochemistry | Breakthroughs on the genetic code | Nobel Prize in Physiology or Medicine 1968 (Indian-American) |
+| **S. Chandrasekhar** | Astrophysics | Chandrasekhar limit (white dwarfs collapse into neutron stars/black holes) | Nobel Prize in Physics 1983 (Indian-American) |
+| **Venkatraman Ramakrishnan** | Structural biology | Structure and function of the ribosome | Nobel Prize in Chemistry 2009 (Indian-American) |
+| **M. S. Swaminathan** | Agricultural science | **Father of the Green Revolution in India**; high-yielding wheat and rice with Norman Borlaug | World Food Prize 1987 (first laureate); Bharat Ratna 2024 (posthumous) |
+| **Verghese Kurien** | Dairy engineering / co-operatives | **Father of the White Revolution** (Operation Flood); Amul and GCMMF | World Food Prize 1989; often called the Milkman of India |
+| **E. Sreedharan** | Railway engineering | **Metro Man of India**; Delhi Metro; Konkan Railway | Padma Vibhushan (2008) |
+| **Rakesh Sharma** | Space | **First Indian in space**; Soyuz T-11 (3 April 1984) | He answered 'Sare Jahan Se Achha' when asked how India looked from orbit |
+| **Kalpana Chawla** | Space | **First woman of Indian origin in space** (1997) | Died in the Space Shuttle Columbia disaster (2003) |
+| **Shubhanshu Shukla** | Space / IAF | **First Indian to visit the International Space Station** (Axiom Mission 4, July 2025) | Second Indian in space after Rakesh Sharma |
+| **Amartya Sen** | Economics | Welfare economics, famine analysis, capability approach; *Development as Freedom* | Nobel Prize in Economics 1998; Bharat Ratna 1999 |
+| **Abhijit Banerjee** | Economics | Experimental approach to fighting poverty (randomised controlled trials) | Nobel Prize in Economics 2019 (with Esther Duflo and Michael Kremer) |
+
+> 📝 **Worked example**
+> **Example 11.** Who is known as the Missile Man of India? → **A. P. J. Abdul Kalam**.
+> **Example 12.** Who was the first Indian to go to space, and in which year? → **Rakesh Sharma, 1984**.
+> **Example 13.** The Raman Effect is associated with which scientist, and when is National Science Day? → **C. V. Raman; 28 February**.
+> **Example 14.** Who is called the Father of the Green Revolution in India? → **M. S. Swaminathan**.
+> **Example 15.** Engineer's Day is celebrated on the birthday of whom? → **M. Visvesvaraya (15 September)**.
+
+> ⚠️ **Trap:** two different 'fathers' — **Homi Bhabha** is the father of the Indian *nuclear* programme, **Vikram Sarabhai** is the father of the Indian *space* programme. Swaminathan = Green Revolution (food grains), Kurien = White Revolution (milk). Rakesh Sharma was the first Indian in space; Shubhanshu Shukla the first Indian on the ISS; Kalpana Chawla the first woman of Indian origin in space.
+
+## 4 · Artists, musicians, filmmakers and writers
+
+Culture questions are mostly direct pairs. Keep the art form attached to the name and remember which honour each person received.
+
+| Person | Field | Key facts / award |
+| --- | --- | --- |
+| **Raja Ravi Varma** | Painting | Oleograph prints of Hindu deities; pioneer of modern Indian painting |
+| **Amrita Sher-Gil** | Painting | Modernist painter; Indian and European styles combined |
+| **Nandalal Bose** | Painting | Kala Bhavana, Santiniketan; illustrated the original Constitution of India |
+| **M. F. Husain** | Painting | 'Picasso of India'; bold modern style |
+| **Dadasaheb Phalke** | Cinema | Made India's first feature film *Raja Harishchandra* (1913); 'Father of Indian Cinema' |
+| **Devika Rani** | Cinema | First recipient of the **Dadasaheb Phalke Award** (1969) |
+| **Satyajit Ray** | Cinema | *Pather Panchali* (1955), Apu trilogy; Bharat Ratna 1992; honorary Oscar 1992 |
+| **Rukmini Devi Arundale** | Dance | Revived Bharatanatyam; founded Kalakshetra |
+| **Uday Shankar** | Dance | Pioneer of modern Indian creative dance; elder brother of Ravi Shankar |
+| **Birju Maharaj** | Dance | Kathak maestro; Padma Vibhushan |
+| **Kelucharan Mohapatra** | Dance | Odissi maestro |
+| **M. S. Subbulakshmi** | Music (Carnatic vocal) | First musician to receive the Bharat Ratna (1998) |
+| **Lata Mangeshkar** | Music (playback singing) | 'Nightingale of Indian film music'; Bharat Ratna 2001; Dadasaheb Phalke Award 1989 |
+| **Asha Bhosle** | Music (playback singing) | Dadasaheb Phalke Award 2000; Padma Vibhushan |
+| **Bismillah Khan** | Music (shehnai) | Bharat Ratna 2001; made the shehnai a concert instrument |
+| **Ravi Shankar** | Music (sitar) | Bharat Ratna 1999; took Indian classical music to the world (Grammy Awards) |
+| **Bhimsen Joshi** | Music (Hindustani vocal) | Kirana gharana; Bharat Ratna 2008 |
+| **Rabindranath Tagore** | Literature, music, painting | Nobel Prize in Literature 1913 for *Gitanjali*; composer of *Jana Gana Mana* |
+| **Bankim Chandra Chatterjee** | Literature | *Anandamath* — contains *Vande Mataram* (National Song) |
+| **Munshi Premchand** | Literature | *Godan*, *Gaban*; greatest Hindi–Urdu novelist |
+
+**Cultural institutions to attach:** **Sangeet Natak Akademi** (1952) for music, dance and drama; **Lalit Kala Akademi** (1954) for visual arts; **Sahitya Akademi** (1954) for literature; **National School of Drama** (1959); all headquartered in New Delhi. The **Dadasaheb Phalke Award** is the highest Indian award in cinema and is presented at the National Film Awards.
+
+> 📝 **Worked example**
+> **Example 16.** Who is the first recipient of the Dadasaheb Phalke Award? → **Devika Rani**.
+> **Example 17.** Who was the first musician to get the Bharat Ratna? → **M. S. Subbulakshmi** (1998).
+> **Example 18.** *Pather Panchali* was directed by whom? → **Satyajit Ray**.
+> **Example 19.** Which dance form is associated with Birju Maharaj? → **Kathak**.
+
+> ⚠️ **Trap:** Dadasaheb Phalke Award (cinema) vs Dhyan Chand Award (sports lifetime achievement) vs Khel Ratna (sports performance). Lata Mangeshkar won both the Dadasaheb Phalke Award (1989) and the Bharat Ratna (2001) — read what the question asks.
+
+## 5 · Sportspersons and sports awards
+
+Sports personality questions ask **who + sport + award or first**. The awards ladder comes first:
+
+| Sports award | For whom / what | Key facts |
+| --- | --- | --- |
+| **Major Dhyan Chand Khel Ratna Award** | Outstanding sportsperson | Highest sporting honour; formerly Rajiv Gandhi Khel Ratna, renamed in 2021 after Major Dhyan Chand; first recipient: **Viswanathan Anand** (chess, 1991–92) |
+| **Arjuna Award** | Outstanding performance over the year | Instituted in 1961; given for consistent performance in national/international events |
+| **Dronacharya Award** | Coaches | Instituted in 1985; named after Dronacharya of the Mahabharata |
+| **Dhyan Chand Award** | Lifetime achievement | Instituted in 2002; for contribution to sport throughout life |
+| **Tenzing Norgay National Adventure Award** | Adventure sports | Named after Tenzing Norgay |
+
+**National Sports Day** is celebrated on **29 August**, the birthday of **Major Dhyan Chand** (1905), the hockey wizard who won Olympic gold medals in 1928, 1932 and 1936.
+
+| Sportsperson | Sport | Remember |
+| --- | --- | --- |
+| **Major Dhyan Chand** | Hockey | Three Olympic golds (1928, 1932, 1936); National Sports Day 29 August; Khel Ratna renamed after him |
+| **Sachin Tendulkar** | Cricket | Bharat Ratna 2014 (first sportsperson); 'God of Cricket'; 100 international centuries |
+| **Viswanathan Anand** | Chess | India's first Grandmaster (1988); first Khel Ratna (1991–92); five-time World Chess Champion |
+| **Gukesh D** | Chess | Youngest World Chess Champion (December 2024, at age 18) after defeating Ding Liren |
+| **Abhinav Bindra** | Shooting | First individual Olympic gold medal for India (10 m air rifle, Beijing 2008) |
+| **Neeraj Chopra** | Javelin throw | Gold at Tokyo 2020 (held 2021) — first Indian Olympic gold in athletics; silver at Paris 2024 |
+| **K. D. Jadhav** | Wrestling | Bronze at Helsinki 1952 — first individual Olympic medal for India as an independent country |
+| **Milkha Singh** | Athletics (400 m) | 'Flying Sikh'; fourth in the 1960 Rome Olympics; *Bhaag Milkha Bhaag* |
+| **P. T. Usha** | Athletics (400 m hurdles) | 'Payyoli Express'; missed bronze at 1984 Los Angeles by 1/100 second; first woman President of the Indian Olympic Association (2022) |
+| **Mary Kom** | Boxing | Six-time world champion; bronze at London 2012 (first Indian woman boxer to win an Olympic medal) |
+| **P. V. Sindhu** | Badminton | Silver at Rio 2016 and bronze at Tokyo 2020 — first Indian woman to win two Olympic medals (both in individual events) |
+| **Saina Nehwal** | Badminton | Bronze at London 2012; former world No. 1 |
+| **Kapil Dev** | Cricket | Captain of India's first Cricket World Cup-winning team (1983) |
+| **M. S. Dhoni** | Cricket | Captain of the 2007 T20 World Cup and 2011 ODI World Cup-winning teams |
+
+> 📝 **Worked example**
+> **Example 20.** Who was the first recipient of the Rajiv Gandhi Khel Ratna Award (now Major Dhyan Chand Khel Ratna)? → **Viswanathan Anand**.
+> **Example 21.** Who was the first Indian to win an individual Olympic gold medal? → **Abhinav Bindra** (2008).
+> **Example 22.** National Sports Day is observed on whose birthday? → **Major Dhyan Chand (29 August)**.
+> **Example 23.** Who is the youngest World Chess Champion? → **Gukesh D** (2024).
+> **Example 24.** The Dronacharya Award is given to whom? → **Coaches**.
+
+> ⚠️ **Trap:** K. D. Jadhav's 1952 bronze is called the first individual Olympic medal for *independent India*; Norman Pritchard had won two silvers in 1900 under British India. 'Major Dhyan Chand Khel Ratna' is for current performance (not lifetime); the *Dhyan Chand Award* is the lifetime achievement award. Abhinav Bindra = first individual Olympic *gold*; K. D. Jadhav = first individual Olympic *medal*.
+
+## 6 · Firsts, quick revision and exam method
+
+**Rapid-fire firsts (revise this list repeatedly):**
+
+- First President — Rajendra Prasad; first woman President — Pratibha Patil; first Vice-President — S. Radhakrishnan.
+- First Prime Minister — Jawaharlal Nehru; first woman Prime Minister — Indira Gandhi; first Deputy PM — Sardar Patel.
+- First Indian Nobel laureate — Rabindranath Tagore (1913); first Indian Nobel in science — C. V. Raman (1930).
+- First Indian in space — Rakesh Sharma (1984); first woman of Indian origin in space — Kalpana Chawla (1997); first Indian on the ISS — Shubhanshu Shukla (2025).
+- First individual Olympic medal for independent India — K. D. Jadhav (1952); first individual Olympic gold — Abhinav Bindra (2008); first Indian Olympic gold in athletics — Neeraj Chopra (2021).
+- First Khel Ratna — Viswanathan Anand; first sportsperson Bharat Ratna — Sachin Tendulkar; first Grandmaster — Viswanathan Anand (1988).
+- First Dadasaheb Phalke Award — Devika Rani (1969); first Jnanpith — G. Sankara Kurup (1965); first musician Bharat Ratna — M. S. Subbulakshmi (1998).
+- First woman Governor — Sarojini Naidu (1947); first Indian woman President of the UN General Assembly — Vijaya Lakshmi Pandit (1953).
+- First recipient of Param Vir Chakra — Major Somnath Sharma (1947); first foreign Bharat Ratna — Khan Abdul Ghaffar Khan (1987).
+
+**Exam method:**
+
+1. **Read the exact cue:** 'first', 'highest', 'father of', 'known as' — each points to a different fact.
+2. **Eliminate by field:** if the question asks for a scientist and the options include Tagore and Tilak, eliminate immediately.
+3. **Watch paired titles:** Iron Man (Patel) vs Iron Lady (Indira); Missile Man (Kalam) vs Metro Man (Sreedharan); Frontier Gandhi (Ghaffar Khan) vs Father of the Nation (Gandhi).
+4. **Use awards as anchors:** Bharat Ratna recipients among sportspersons = only Sachin Tendulkar so far; first musician = M. S. Subbulakshmi; first foreign = Ghaffar Khan.
+
+> 💡 **Remember this:** group personalities into **five families** — national leaders, scientists/engineers, artists/writers, sportspersons, and award firsts. For each person remember **title → field → award/first**. Revise the 2024 Bharat Ratna five names and the sports awards hierarchy separately; they are the most common one-mark questions.
+
+## Remember this
+
+- Bharat Ratna: highest civilian award; instituted 2 January 1954, first awarded 1955 to C. Rajagopalachari, S. Radhakrishnan and C. V. Raman; first woman Indira Gandhi (1971), first posthumous Lal Bahadur Shastri (1966), first sportsperson Sachin Tendulkar (2014), first foreigner Khan Abdul Ghaffar Khan (1987), then Nelson Mandela (1990).
+- Padma awards order: Padma Vibhushan > Padma Bhushan > Padma Shri (announced on Republic Day). Wartime gallantry: Param Vir Chakra > Maha Vir Chakra > Vir Chakra; peacetime: Ashoka Chakra > Kirti Chakra > Shaurya Chakra. First PVC: Major Somnath Sharma.
+- Titles: Father of the Nation – Gandhi; Iron Man – Sardar Patel; Netaji – Subhas Chandra Bose; Shaheed-e-Azam – Bhagat Singh; Lokmanya – Tilak; Punjab Kesari – Lala Lajpat Rai; Nightingale of India – Sarojini Naidu; Frontier Gandhi – Khan Abdul Ghaffar Khan; Lok Nayak – Jayaprakash Narayan; Iron Lady – Indira Gandhi.
+- 2024 Bharat Ratna: Karpoori Thakur, M. S. Swaminathan, Chaudhary Charan Singh, P. V. Narasimha Rao and L. K. Advani.
+- Scientists: C. V. Raman (Raman Effect, Nobel 1930, National Science Day 28 Feb), Ramanujan (1729), Homi Bhabha (nuclear programme), Vikram Sarabhai (space programme), Kalam (Missile Man, 11th President, Bharat Ratna 1997), Visvesvaraya (Engineer's Day 15 Sept), Swaminathan (Green Revolution, World Food Prize 1987), Kurien (White Revolution, World Food Prize 1989).
+- Space firsts: Rakesh Sharma (first Indian in space, 1984); Kalpana Chawla (first woman of Indian origin in space, 1997); Shubhanshu Shukla (first Indian on ISS, Axiom-4, July 2025).
+- Culture: Dadasaheb Phalke (Raja Harishchandra, 1913); Devika Rani (first Dadasaheb Phalke Award, 1969); Satyajit Ray (Pather Panchali, Bharat Ratna and honorary Oscar 1992); M. S. Subbulakshmi (first musician Bharat Ratna, 1998); Lata Mangeshkar (Bharat Ratna 2001); Bismillah Khan (shehnai, 2001); Ravi Shankar (sitar, 1999).
+- Sports awards: Major Dhyan Chand Khel Ratna (highest; renamed 2021; first Viswanathan Anand), Arjuna (1961), Dronacharya (coaches, 1985), Dhyan Chand Award (lifetime, 2002), Tenzing Norgay National Adventure Award; National Sports Day 29 August.
+- Sports firsts: Sachin Tendulkar (first sportsperson Bharat Ratna, 2014); Viswanathan Anand (first Grandmaster 1988 and first Khel Ratna); Abhinav Bindra (first individual Olympic gold, 2008); K. D. Jadhav (first individual Olympic medal for independent India, 1952); Neeraj Chopra (first Indian Olympic gold in athletics, Tokyo 2020/2021); Gukesh D (youngest World Chess Champion, 2024).
+
+---
+
+## Chapter practice — 6 questions
+
+> **How to do this:** attempt each question on paper (or in your head) first, then check **Answer** and **How to solve**. Every solution is written step by step, so you learn the method — not just the answer.
+
+### Q1. Who was the first woman to receive the Bharat Ratna?
+
+- **A.** Sarojini Naidu
+- **B.** Mother Teresa
+- **C.** Indira Gandhi
+- **D.** Vijaya Lakshmi Pandit
+
+**Answer: C — Indira Gandhi**
+**How to solve:** Indira Gandhi, India's first woman Prime Minister, was the first woman to receive the Bharat Ratna (1971). Lal Bahadur Shastri was the first posthumous recipient (1966), Khan Abdul Ghaffar Khan the first foreign recipient (1987), and Sachin Tendulkar the first sportsperson (2014). Mother Teresa received the Bharat Ratna in 1980.
+
+### Q2. Who is known as the 'Father of the White Revolution' in India?
+
+- **A.** Verghese Kurien
+- **B.** M. S. Swaminathan
+- **C.** Norman Borlaug
+- **D.** C. V. Raman
+
+**Answer: A — Verghese Kurien**
+**How to solve:** Verghese Kurien, also called the 'Milkman of India', led Operation Flood and built the Amul cooperative model (GCMMF), earning the World Food Prize in 1989. M. S. Swaminathan is the 'Father of the Green Revolution in India' (high-yielding wheat and rice; World Food Prize 1987; Bharat Ratna 2024, posthumous). Norman Borlaug was the global Green Revolution scientist.
+
+### Q3. The 2024 Bharat Ratna awardees were Karpoori Thakur, M. S. Swaminathan, P. V. Narasimha Rao, L. K. Advani and:
+
+- **A.** Atal Bihari Vajpayee
+- **B.** Chaudhary Charan Singh
+- **C.** Pranab Mukherjee
+- **D.** Nanaji Deshmukh
+
+**Answer: B — Chaudhary Charan Singh**
+**How to solve:** The five Bharat Ratna awards of 2024 were announced for Karpoori Thakur, M. S. Swaminathan, Chaudhary Charan Singh, P. V. Narasimha Rao and L. K. Advani. Four were posthumous (Thakur, Swaminathan, Charan Singh and Narasimha Rao); L. K. Advani received the award in person. Atal Bihari Vajpayee and Nanaji Deshmukh were among the 2015 recipients, and Pranab Mukherjee in 2019.
+
+### Q4. Which Indian scientist founded the Physical Research Laboratory (PRL) and is called the 'Father of the Indian Space Programme'?
+
+- **A.** Vikram Sarabhai
+- **B.** Homi J. Bhabha
+- **C.** Satish Dhawan
+- **D.** A. P. J. Abdul Kalam
+
+**Answer: A — Vikram Sarabhai**
+**How to solve:** Vikram Sarabhai founded the Physical Research Laboratory at Ahmedabad, started the Thumba rocket launch station and guided the creation of ISRO in 1969. Homi J. Bhabha is the father of the Indian nuclear programme and first Chairman of the Atomic Energy Commission; Satish Dhawan led ISRO from 1972 to 1984 and the Sriharikota launch centre is named after him; A. P. J. Abdul Kalam was the 'Missile Man' and led the SLV-3 project.
+
+### Q5. The Dronacharya Award is given to whom?
+
+- **A.** Sportspersons for lifetime achievement
+- **B.** Film directors
+- **C.** Coaches in sports
+- **D.** Authors of children's literature
+
+**Answer: C — Coaches in sports**
+**How to solve:** The Dronacharya Award (instituted in 1985) is given to coaches who have trained sportspersons to outstanding performance. The Major Dhyan Chand Khel Ratna (formerly Rajiv Gandhi Khel Ratna, renamed in 2021) is the highest sporting honour for performance; the Arjuna Award (1961) is for consistent performance; and the Dhyan Chand Award (2002) is for lifetime achievement. Dronacharya is named after the guru of the Pandavas and Kauravas in the Mahabharata.
+
+### Q6. Who became the first Indian to visit the International Space Station?
+
+- **A.** Rakesh Sharma
+- **B.** Shubhanshu Shukla
+- **C.** Kalpana Chawla
+- **D.** Ravish Malhotra
+
+**Answer: B — Shubhanshu Shukla**
+**How to solve:** Group Captain Shubhanshu Shukla of the Indian Air Force flew to the International Space Station in July 2025 on Axiom Mission 4 (Ax-4), becoming the first Indian aboard the ISS and the second Indian in space. Rakesh Sharma was the first Indian in space, on Soyuz T-11 in 1984; Kalpana Chawla was the first woman of Indian origin in space (1997); Ravish Malhotra was Rakesh Sharma's backup.
+
+---
+
+**Up next → Chapter 20: Organisations & institutions from zero**
+
+# Chapter 20 · Organisations & institutions from zero
+
+> United Nations system, world financial and trade bodies, regional groupings, and India's constitutional, regulatory, research and railway organisations with headquarters.
+
+**Subject:** General Awareness · **Track:** Full Prep · **Read time:** 12 min · **Chapter 20 of 20**
+
+Organisation questions are mostly of three types: what does the abbreviation stand for (covered in the abbreviations chapter), where is it headquartered, and which year/members are associated with it. This chapter turns that into a system: the United Nations family, international financial and trade institutions, regional groupings, and India's own constitutional, regulatory, research and railway bodies — each with headquarters and one anchor fact. Learn the four anchors for every organisation: founding year, headquarters, membership, and India's link.
+
+## 1 · The four-anchor method
+
+An organisation never needs random memorisation. For each one, fix these four anchors:
+
+1. **Founding year and trigger** — e.g., IMF and World Bank: Bretton Woods Conference, 1944; WTO: 1995, succeeding GATT.
+2. **Headquarters** — distinguish the main HQ from regional offices (UN HQ New York; UNEP Nairobi; UNESCO Paris).
+3. **Membership and structure** — e.g., UNSC has 15 members (5 permanent + 10 elected); SAARC has 8 members; ASEAN now has 11.
+4. **India's link** — founder member, largest contributor, host country, or recent chair.
+
+> 💡 **Why this works:** examiners rarely ask an isolated fact. They ask 'the headquarters of the organisation that publishes the Human Development Report' — that needs UNDP → New York. Anchors let you jump from function to HQ in one step.
+
+**Headquarters vs regional office — common confusions:**
+
+| Organisation | Headquarters | Commonly confused with |
+| --- | --- | --- |
+| United Nations | New York, USA | Geneva (European Office), Nairobi (UNEP), Vienna (UNIDO, IAEA) |
+| UNESCO | Paris, France | UNICEF (New York) |
+| WHO / WTO / ILO / WIPO / WMO | Geneva, Switzerland | Each other — all in Geneva |
+| IMF / World Bank | Washington, D.C., USA | New York (UN) or Geneva (WTO) |
+| UNEP / UN-Habitat | Nairobi, Kenya | Only major UN offices in Africa |
+| IAEA / OPEC / UNIDO | Vienna, Austria | IAEA is a UN-linked agency; OPEC is not a UN body |
+| ICAO / IATA | Montreal, Canada | ICAO is a UN agency; IATA is an airlines' trade body |
+
+> 📝 **Worked example**
+> **Example 1.** Which organisation publishes the Human Development Report, and where is it headquartered? → **UNDP, New York**.
+> **Example 2.** Which UN environmental body is headquartered in Nairobi? → **UNEP** (United Nations Environment Programme).
+> **Example 3.** Which city hosts both the IAEA and OPEC? → **Vienna**.
+
+## 2 · The United Nations system
+
+The **United Nations Charter** was signed at San Francisco on 26 June 1945 and came into force on **24 October 1945** (now observed as United Nations Day). The UN began with **51 founding members** and today has **193 member states**, with the Holy See and Palestine as permanent observers. India was a founding member and signed the Declaration by United Nations in 1942.
+
+**Six principal organs:**
+
+| Organ | Composition / role | Headquarters |
+| --- | --- | --- |
+| **General Assembly (UNGA)** | All 193 member states; one vote each; makes recommendations, approves budget; meets annually in September | New York |
+| **Security Council (UNSC)** | 15 members — 5 permanent (China, France, Russia, UK, USA) with veto + 10 non-permanent elected for two-year terms; primary responsibility for international peace and security | New York |
+| **Economic and Social Council (ECOSOC)** | 54 members elected for three-year terms; co-ordinates economic, social and environmental work of the UN and its specialised agencies | New York |
+| **International Court of Justice (ICJ)** | 15 judges elected for nine-year terms; principal judicial organ; settles disputes between states | The Hague, Netherlands (Peace Palace) |
+| **Secretariat** | Headed by the Secretary-General; carries out the day-to-day work of the UN | New York |
+| **Trusteeship Council** | Supervised trust territories; suspended operations after Palau became independent in 1994 | New York |
+
+**India and the UNSC:** India has served as a non-permanent member of the UNSC for eight terms — 1950–51, 1967–68, 1972–73, 1977–78, 1984–85, 1991–92, 2011–12 and 2021–22. **Vijaya Lakshmi Pandit** was the first woman President of the UN General Assembly (1953). India, along with Brazil, Germany and Japan, is part of the 'G4' that seeks permanent UNSC reform.
+
+**Specialised agencies and UN bodies (learn the HQ):**
+
+| Organisation | Founded | Headquarters | One-line purpose / memory hook |
+| --- | --- | --- | --- |
+| **ILO** — International Labour Organization | 1919 | Geneva | Tripartite: governments, employers, workers; founded under the Treaty of Versailles |
+| **FAO** — Food and Agriculture Organization | 1945 | Rome | Ends hunger; World Food Day 16 October |
+| **UNESCO** | 1945 | Paris | Education, science, culture; World Heritage Sites |
+| **UNICEF** | 1946 | New York | Children's rights and welfare; Nobel Peace 1965 |
+| **WHO** — World Health Organization | 1948 | Geneva | Global health; World Health Day 7 April |
+| **IMO** — International Maritime Organization | 1948 (work began 1959) | London | Safety and security of shipping |
+| **UNHCR** | 1950 | Geneva | Refugee agency; Nobel Peace 1954 and 1981 |
+| **WMO** — World Meteorological Organization | 1950 | Geneva | Weather, climate, water |
+| **UNRWA** | 1949 | Amman / Gaza | Palestine refugees |
+| **UNCTAD** | 1964 | Geneva | Trade and development |
+| **UNDP** | 1965 | New York | Development; publishes the Human Development Report and HDI |
+| **UNIDO** | 1966 (agency 1985) | Vienna | Industrial development |
+| **UNFPA** | 1969 | New York | Population and reproductive health |
+| **UNEP** | 1972 | Nairobi | Environment; born from the Stockholm Conference |
+| **UN-Habitat** | 1978 | Nairobi | Sustainable cities and human settlements |
+| **WFP** — World Food Programme | 1961 | Rome | Emergency food assistance; Nobel Peace 2020 |
+| **UN Women** | 2010 | New York | Gender equality and women's empowerment |
+| **UN Tourism** (formerly UNWTO) | 1975 | Madrid | Responsible and sustainable tourism |
+| **ITU** — International Telecommunication Union | 1865 | Geneva | Oldest of the UN specialised agencies; ICT standards |
+| **WIPO** — World Intellectual Property Organization | 1967 | Geneva | Patents, copyrights, trademarks |
+| **IAEA** — International Atomic Energy Agency | 1957 | Vienna | 'Atoms for Peace'; nuclear safety; Nobel Peace 2005 |
+| **OPCW** — Organisation for the Prohibition of Chemical Weapons | 1997 | The Hague | Chemical Weapons Convention; Nobel Peace 2013 |
+| **ICAO** — International Civil Aviation Organization | 1944 | Montreal | Standards for civil aviation |
+| **UNFCCC** secretariat | 1992 | Bonn | Climate change convention; COP meets annually |
+| **UNCCD** secretariat | 1994 | Bonn | Combating desertification |
+| **CBD** secretariat | 1992 | Montreal | Biological diversity |
+
+**UN bodies that won the Nobel Peace Prize:** UNHCR (1954, 1981), UNICEF (1965), ILO (1969), UN Peacekeeping Forces (1988), the UN itself with Kofi Annan (2001), IAEA with Mohamed ElBaradei (2005), IPCC with Al Gore (2007 — IPCC is a panel set up by WMO and UNEP, not a UN agency), OPCW (2013), WFP (2020).
+
+> 📝 **Worked example**
+> **Example 4.** Which UN organ has primary responsibility for maintaining international peace and security? → **UN Security Council**.
+> **Example 5.** How many permanent members are there in the UNSC, and how many non-permanent members? → **5 permanent and 10 non-permanent**.
+> **Example 6.** Who was the first woman President of the UN General Assembly? → **Vijaya Lakshmi Pandit** (1953).
+> **Example 7.** Where is the ICJ located, and how many judges does it have? → **The Hague; 15 judges (nine-year terms)**.
+> **Example 8.** Which UN agency, founded in 1919, has a tripartite structure? → **ILO**.
+
+> ⚠️ **Trap:** the ICJ (UN principal judicial organ) is different from the ICC (International Criminal Court, created by the Rome Statute in 2002, also at The Hague — India is not a party to the Rome Statute). UNEP is headquartered in *Nairobi*, not Geneva. The ILO (1919) and ITU (1865) are both old agencies — read whether the question asks 'oldest' or 'founded in 1919'.
+
+## 3 · International financial, trade and economic organisations
+
+These are the institutions behind the news on the economy. The key exam points are **what they do, where they are headquartered, and which report they publish**.
+
+| Organisation | Founded | Headquarters | Must-know facts |
+| --- | --- | --- | --- |
+| **IMF** — International Monetary Fund | 1944 (Bretton Woods); operations from 1947 | Washington, D.C. | 191 members; lends for balance-of-payments problems; **Special Drawing Rights (SDR)**; SDR basket = US dollar, Euro, Chinese yuan, Japanese yen, British pound; *World Economic Outlook*, *Global Financial Stability Report* |
+| **World Bank Group** | 1944 (Bretton Woods); IBRD began 1946 | Washington, D.C. | Five institutions: **IBRD** (loans to middle-income countries), **IDA** (concessional credit to the poorest), **IFC** (private sector), **MIGA** (guarantees against political risk), **ICSID** (investment disputes); publishes *World Development Report* |
+| **WTO** — World Trade Organization | 1995 | Geneva | Successor to GATT (1948); agreements on goods (GATT), services (GATS) and intellectual property (TRIPS); decisions by consensus; Ministerial Conference at least every two years; Dispute Settlement Body |
+| **OECD** | 1961 | Paris | Club of mainly high-income economies; publishes country economic surveys and the 'PISA' education study |
+| **ADB** — Asian Development Bank | 1966 | Manila, Philippines | Development finance for Asia-Pacific; India is a founding member and a major borrower |
+| **AIIB** — Asian Infrastructure Investment Bank | 2016 | Beijing, China | China-led multilateral bank for infrastructure; India is the second-largest shareholder |
+| **NDB** — New Development Bank | 2015 | Shanghai, China | Set up by the BRICS countries; finances infrastructure and sustainable development |
+| **BIS** — Bank for International Settlements | 1930 | Basel, Switzerland | 'Bank of central banks'; hosts the Basel Committee on Banking Supervision (Basel norms) |
+| **FATF** — Financial Action Task Force | 1989 | Paris | Sets global standards against money laundering and terror financing; 'grey list' and 'black list'; India is a member |
+| **WEF** — World Economic Forum | 1971 | Cologny/Geneva, Switzerland | Annual meeting at Davos; publishes the Global Gender Gap Report and Global Risks Report |
+| **OPEC** — Organization of the Petroleum Exporting Countries | 1960 | Vienna | Co-ordinates petroleum policies of major oil exporters; founded at Baghdad; OPEC+ includes non-OPEC producers such as Russia |
+| **FIFA** — Fédération Internationale de Football Association | 1904 | Zurich, Switzerland | World football governing body; organises the FIFA World Cup |
+| **IOC** — International Olympic Committee | 1894 | Lausanne, Switzerland | Organises the Olympic Games; first modern Olympics Athens 1896; Paris 2024, Los Angeles 2028, Brisbane 2032 |
+| **WADA** — World Anti-Doping Agency | 1999 | Montreal, Canada | Global anti-doping code |
+| **Interpol** | 1923 (as ICPC; renamed 1956) | Lyon, France | Police co-operation; issues Red Notices; not a UN agency |
+
+**How the World Bank Group differs from the IMF:** the IMF focuses on **macroeconomic stability and short-term balance-of-payments support**; the World Bank focuses on **long-term development projects and poverty reduction**. Both were created at the **Bretton Woods Conference (1944)** and both have headquarters in Washington, D.C. The IMF's Managing Director is traditionally European and the World Bank President traditionally American — a common exam pairing.
+
+> 📝 **Worked example**
+> **Example 9.** Which institution was set up by the BRICS countries and is headquartered in Shanghai? → **New Development Bank (NDB)**.
+> **Example 10.** The headquarters of the Asian Development Bank is in which city? → **Manila**.
+> **Example 11.** Which organisation publishes the Global Gender Gap Report? → **World Economic Forum**.
+> **Example 12.** What are SDRs, and which organisation issues them? → **Special Drawing Rights — the IMF's international reserve asset**.
+> **Example 13.** Which body sets the Basel norms for banks? → **Basel Committee on Banking Supervision, hosted by the BIS in Basel**.
+
+> ⚠️ **Trap:** WTO is in Geneva, the World Bank and IMF are in Washington, D.C.; ADB is in Manila (not Bangkok); AIIB is in Beijing and NDB in Shanghai; WEF is in Geneva/Cologny, not Davos (Davos is only the meeting venue). The IMF and World Bank are UN specialised agencies, while the WTO is not a UN specialised agency but works closely with the UN.
+
+## 4 · Regional and political groupings
+
+Grouping questions test **members, HQ, founding year and India's role**. Make a grid with these columns.
+
+| Grouping | Founded | Members | Headquarters | Key point |
+| --- | --- | --- | --- | --- |
+| **SAARC** | 1985 (Dhaka) | 8: Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka | Kathmandu | Afghanistan joined in 2007; 19th summit held in Islamabad (2016); 20th summit not held |
+| **ASEAN** | 1967 (Bangkok) | 11: Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, Philippines, Singapore, Thailand, Vietnam, Timor-Leste | Jakarta | Timor-Leste joined on 26 October 2025 as the 11th member; decisions by consensus; ASEAN+3, East Asia Summit, ARF and RCEP are linked to it |
+| **BIMSTEC** | 1997 (Bangkok) | 7: Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka, Thailand | Dhaka | Bridges South Asia and Southeast Asia (Bay of Bengal); free-trade agreement framework under negotiation |
+| **SCO** | 2001 (Shanghai) | 10: China, Russia, Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan, India, Pakistan, Iran, Belarus | Beijing | Eurasian political, economic and security organisation; India and Pakistan joined in 2017; Iran in 2023; Belarus in 2024; Regional Anti-Terrorist Structure (RATS) in Tashkent |
+| **BRICS** | 2006 (BRIC); first summit 2009 | 10: Brazil, Russia, India, China, South Africa, Egypt, Ethiopia, Indonesia, Iran, UAE | No single HQ; NDB in Shanghai | South Africa joined 2010; Egypt, Ethiopia, Iran and UAE joined in 2024; Indonesia became a full member in 2025; 'BRICS+' outreach with partner countries |
+| **G20** | 1999 (finance track); leaders' summit since 2008 | 19 countries + European Union + African Union | No permanent HQ | Au (African Union) joined in 2023; India hosted the 2023 summit in New Delhi; works by consensus |
+| **G7** | 1975 | Canada, France, Germany, Italy, Japan, UK, USA; EU attends | No HQ | Major advanced economies; Russia was suspended in 2014 after the Crimea annexation (earlier G8) |
+| **NAM** | 1961 (Belgrade) | 120 member states | No HQ | Founding leaders include Nehru, Tito, Nasser, Sukarno and Nkrumah; largest grouping after the UN; India hosted the 1983 summit in New Delhi |
+| **Commonwealth of Nations** | Modern form 1949 (London Declaration) | 56 member states | London (Marlborough House) | Mostly former British territories; Mozambique and Rwanda joined though not former British colonies; Gabon and Togo joined in 2022; Commonwealth Games every four years |
+| **European Union** | 1993 (Maastricht Treaty) | 27 member states; 21 use the euro | Brussels | Originated in the European Coal and Steel Community (1951) and Rome Treaties (1957); single market; European Parliament meets in Strasbourg, European Central Bank in Frankfurt |
+| **African Union** | 2002 (replaced OAU, 1963) | 55 member states | Addis Ababa | Agenda 2063; African Continental Free Trade Area (AfCFTA) secretariat in Accra |
+| **NATO** | 1949 (Washington Treaty) | 32 member states | Brussels | Collective defence under Article 5; Finland joined 2023 and Sweden 2024 |
+| **OIC** | 1969 (Rabat) | 57 member states | Jeddah, Saudi Arabia | Organisation of Islamic Cooperation; renamed from 'Islamic Conference' in 2011; India is not a member |
+| **Arab League** | 1945 | 22 member states | Cairo | Regional organisation of Arab countries |
+| **GCC** | 1981 | 6: Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, UAE | Riyadh | Gulf Cooperation Council |
+| **Quad** | Revived 2017 (first Malabar exercises 2007) | India, USA, Japan, Australia | No HQ | Not a military alliance; 'free, open and inclusive Indo-Pacific'; leaders' summits and working groups on vaccines, critical technology, climate and infrastructure |
+| **IORA** | 1997 | Indian Ocean rim countries (23 members) | Port Louis, Mauritius | Indian Ocean Rim Association; promotes regional trade and maritime co-operation |
+
+> 📝 **Worked example**
+> **Example 14.** Which country joined ASEAN as its 11th member in October 2025? → **Timor-Leste**.
+> **Example 15.** Which grouping has the members India, USA, Japan and Australia? → **Quad**.
+> **Example 16.** Which is the only regional grouping in South Asia with a permanent secretariat in Kathmandu? → **SAARC**.
+> **Example 17.** Where is the secretariat of BIMSTEC? → **Dhaka**.
+> **Example 18.** Which two non-regional countries joined BRICS in 2024 along with Egypt and Ethiopia? → **Iran and the United Arab Emirates**.
+> **Example 19.** Which organisation's founding leaders included Jawaharlal Nehru, Josip Broz Tito and Gamal Abdel Nasser? → **Non-Aligned Movement (NAM)**.
+
+> ⚠️ **Trap:** BIMSTEC ≠ SAARC — BIMSTEC includes Myanmar and Thailand (and excludes Afghanistan, Maldives, Pakistan); SAARC has 8 members and no Myanmar/Thailand. NDB is the BRICS bank in Shanghai, while AIIB is the China-led infrastructure bank in Beijing. 'Indo-Pacific' groupings (Quad, IORA) are not the same as SCO or BRICS. G20 includes the EU and the African Union — the AU joined in 2023, bringing the count to 21 'members' (19 countries + EU + AU).
+
+## 5 · India's constitutional, regulatory and statutory bodies
+
+For Indian organisations, the questions are usually **which article/Act created it** and **where its headquarters is**.
+
+| Body | Created by | Year | Headquarters | Key point |
+| --- | --- | --- | --- | --- |
+| **Election Commission of India** | Article 324 | 1950 | New Delhi | Multi-member since 1993 (Chief Election Commissioner + two Election Commissioners) |
+| **UPSC** | Article 315 | Public Service Commission 1926; UPSC 1950 | New Delhi | Recruits Group A and B officers; independence protected by the Constitution |
+| **Finance Commission** | Article 280 | 1951 (first commission) | New Delhi | Constituted every five years; recommends devolution of taxes between the Centre and States |
+| **CAG** — Comptroller and Auditor General | Article 148 | 1950 | New Delhi | Audits Central and State accounts; 'guardian of public purse'; CAG of India since 1950 (earlier Auditor General of India, 1860) |
+| **GST Council** | Article 279A (101st Amendment) | 2016 | New Delhi | Chaired by the Union Finance Minister; recommends GST rates; States have 2/3 representation |
+| **NITI Aayog** | Cabinet resolution (replaced Planning Commission) | 2015 | New Delhi | Think tank; Governing Council of all Chief Ministers; indices such as SDG India Index |
+| **RBI** | RBI Act 1934 | 1935 | Mumbai | Central bank; central office moved to Mumbai in 1937; nationalised 1949 |
+| **SEBI** | SEBI Act 1992 | 1988 (statutory 1992) | Mumbai | Regulates securities and stock markets |
+| **IRDAI** | IRDA Act 1999 | 1999 | Hyderabad | Insurance regulator |
+| **PFRDA** | PFRDA Act 2013 | 2003 (statutory 2013) | New Delhi | Regulates pensions and the National Pension System |
+| **NABARD** | NABARD Act 1981 | 1981 | Mumbai | Apex bank for agricultural and rural development |
+| **SIDBI** | Act of Parliament | 1990 | Lucknow | Apex bank for MSMEs |
+| **EXIM Bank** | Export-Import Bank of India Act 1981 | 1982 | Mumbai | Trade finance |
+| **NHB** | National Housing Bank Act 1987 | 1988 | New Delhi | Housing finance regulator (earlier regulated by RBI) |
+| **NPCI** | Section 8 company under Companies Act (RBI/Indian Banks' Association initiative) | 2008 | Mumbai | Runs UPI, RuPay, IMPS, NACH, FASTag |
+| **UIDAI** | Aadhaar Act 2016 (earlier executive resolution 2009) | 2009 | New Delhi | Issues Aadhaar numbers |
+| **TRAI** | TRAI Act 1997 | 1997 | New Delhi | Telecom regulator |
+| **NHAI** | NHAI Act 1988 | 1988 | New Delhi | Builds and manages national highways |
+| **AAI** | Airports Authority of India Act 1994 | 1995 | New Delhi | Manages airports and air traffic control |
+| **IWAI** | IWAI Act 1985 | 1986 | Noida | Inland waterways authority |
+| **FSSAI** | Food Safety and Standards Act 2006 | 2008 | New Delhi | Food safety regulator |
+| **BIS** | Bureau of Indian Standards Act 1986 (new Act 2016) | 1986 (successor to ISI, 1947) | New Delhi | Standards and certification; ISI mark |
+| **NHRC** | Protection of Human Rights Act 1993 | 1993 | New Delhi | Human rights watchdog; statutory (not constitutional) |
+| **NCW** | National Commission for Women Act 1990 | 1992 | New Delhi | Women's rights |
+| **CVC** | Central Vigilance Commission Act 2003 (earlier 1964 resolution) | 1964/2003 | New Delhi | Vigilance oversight of government organisations |
+| **CIC** | Right to Information Act 2005 | 2005 | New Delhi | Information Commission; RTI appeals |
+| **Lokpal** | Lokpal and Lokayuktas Act 2013 | 2013 | New Delhi | Anti-corruption ombudsman; Chairperson + maximum 8 members |
+| **NGT** | National Green Tribunal Act 2010 | 2010 | New Delhi (principal bench) | Environmental disputes; regional benches at Pune, Bhopal, Kolkata and Chennai |
+
+**Constitutional vs statutory vs executive:** **constitutional** bodies are named in the Constitution (Election Commission, UPSC, Finance Commission, CAG, GST Council, Inter-State Council); **statutory** bodies are created by an Act of Parliament (RBI, SEBI, NHRC, NGT, NABARD, TRAI); **executive** bodies are created by a government resolution (NITI Aayog, CVC before 2003, UIDAI before 2016). Do not call NITI Aayog a statutory body.
+
+> 📝 **Worked example**
+> **Example 20.** Under which Article is the Comptroller and Auditor General of India appointed? → **Article 148**.
+> **Example 21.** Where is the headquarters of IRDAI? → **Hyderabad**.
+> **Example 22.** Which body was established in 2015 to replace the Planning Commission? → **NITI Aayog**.
+> **Example 23.** Which body is the apex institution for agricultural and rural development finance in India? → **NABARD** (Mumbai).
+> **Example 24.** Which Article provides for the GST Council? → **Article 279A**.
+
+> ⚠️ **Trap:** IRDAI is in Hyderabad (not Mumbai or Delhi); SIDBI is in Lucknow; IWAI is in Noida; EXIM Bank and NABARD are in Mumbai. NHRC is statutory, not constitutional. NITI Aayog is an executive body created by a Cabinet resolution, not by an Act or the Constitution. NHAI (1988) is under MoRTH and prepares highway projects; it is not the ministry.
+
+## 6 · Research, space, defence and railway organisations of India
+
+Because this is a railway recruitment exam, the **railway organisations and their headquarters** deserve a dedicated table. Add a small set of research bodies and cultural institutions.
+
+**Indian Railways organisations and training institutes:**
+
+| Organisation | Headquarters / location | Work |
+| --- | --- | --- |
+| **Railway Board** | New Delhi | Apex policy body under the Ministry of Railways; headed by Chairman & CEO |
+| **RDSO** | Lucknow | Research Designs and Standards Organisation — research, standards and safety (developed Kavach) |
+| **CRIS** | New Delhi | Centre for Railway Information Systems — IT systems (PRS, NTES, UTS) |
+| **IRCTC** | New Delhi | Online ticketing, catering and tourism PSU (1999) |
+| **IRFC** | New Delhi | Raises market borrowings for railway projects |
+| **RVNL** | New Delhi | Rail Vikas Nigam Limited — project implementation PSU |
+| **IRCON** | New Delhi | Construction and infrastructure PSU |
+| **RITES** | Gurugram | Rail India Technical and Economic Service — consultancy PSU |
+| **CONCOR** | New Delhi | Container Corporation of India — container logistics PSU |
+| **DFCCIL** | New Delhi | Dedicated Freight Corridor Corporation of India Limited — Eastern and Western DFC |
+| **NHSRCL** | New Delhi | National High Speed Rail Corporation Limited — Mumbai–Ahmedabad high-speed rail |
+| **KRCL** | Navi Mumbai | Konkan Railway Corporation Limited — Konkan route |
+| **MRVC** | Mumbai | Mumbai Railway Vikas Corporation — suburban rail projects |
+| **RailTel** | Gurugram | Railway telecom PSU |
+| **IRICEN** | Pune | Indian Railway Institute of Civil Engineering |
+| **IRIMEE** | Jamalpur | Indian Railway Institute of Mechanical and Electrical Engineering |
+| **IRISET** | Secunderabad | Indian Railway Institute of Signal Engineering and Telecommunications |
+| **NAIR** | Vadodara | National Academy of Indian Railways — personnel/management training |
+| **IRITM** | Lucknow | Indian Railway Institute of Transport Management |
+
+**Research, space, defence and standards bodies:**
+
+| Organisation | Founded | Headquarters | Work / memory hook |
+| --- | --- | --- | --- |
+| **ISRO** | 1969 | Bengaluru | Space research; launch centres at Sriharikota and VSSC, Thiruvananthapuram; satellite centre in Bengaluru; SAC in Ahmedabad |
+| **DRDO** | 1958 | New Delhi | Defence R&D — missiles (Agni, Prithvi, BrahMos with Russia), radars, LCA, submarines |
+| **BARC** | 1954 | Mumbai (Trombay) | Nuclear research under DAE; honours Homi Bhabha |
+| **CSIR** | 1942 | New Delhi | Council of Scientific and Industrial Research — largest network of national laboratories |
+| **ICAR** | 1929 | New Delhi | Indian Council of Agricultural Research — agricultural research and education |
+| **ICMR** | 1911 | New Delhi | Indian Council of Medical Research — biomedical research |
+| **NSIL** | 2019 | Bengaluru | NewSpace India Limited — commercial arm of ISRO |
+| **IN-SPACe** | 2020 | Ahmedabad | Single-window regulator and promoter for private space activities |
+| **AERB** | 1983 | Mumbai | Atomic Energy Regulatory Board — nuclear safety regulator |
+| **DAE** | 1954 | Mumbai | Department of Atomic Energy — under the Prime Minister |
+| **SAI** | 1984 | New Delhi | Sports Authority of India — sports promotion and training |
+| **IOA** | 1927 | New Delhi | Indian Olympic Association — National Olympic Committee |
+| **BCCI** | 1928 | Mumbai | Board of Control for Cricket in India |
+| **ASI** | 1861 | New Delhi | Archaeological Survey of India — founded by Alexander Cunningham; heritage conservation |
+
+**Cultural and educational institutions (all in New Delhi unless stated):** Sangeet Natak Akademi (1952), Lalit Kala Akademi (1954), Sahitya Akademi (1954), National School of Drama (1959), Indira Gandhi National Centre for the Arts (1985), National Archives of India (established 1891; headquarters New Delhi), Indian Museum Kolkata (1814, one of the oldest and largest museums in India), National Library Kolkata.
+
+> 📝 **Worked example**
+> **Example 25.** Where is the Research Designs and Standards Organisation located? → **Lucknow**.
+> **Example 26.** Which PSU is implementing the Eastern and Western Dedicated Freight Corridors? → **DFCCIL, New Delhi**.
+> **Example 27.** Where is the headquarters of ISRO, and what is its commercial arm? → **Bengaluru; NewSpace India Limited (NSIL)**.
+> **Example 28.** Which organisation issues Aadhaar and where is it based? → **UIDAI, New Delhi**.
+> **Example 29.** Where is the National Academy of Indian Railways (NAIR)? → **Vadodara**.
+> **Example 30.** Which body regulates nuclear safety in India? → **AERB** (Atomic Energy Regulatory Board, Mumbai).
+
+> ⚠️ **Trap:** IRICEN (civil) is in Pune, IRIMEE (mechanical) in Jamalpur, IRISET (signal) in Secunderabad and NAIR in Vadodara — don't mix the training cities. RITES and RailTel are in Gurugram, while CRIS, IRCTC, RVNL, IRCON, CONCOR, DFCCIL, NHSRCL and IRFC are in New Delhi; KRCL is in Navi Mumbai. IN-SPACe is in Ahmedabad, not Bengaluru.
+
+## 7 · Exam strategy, traps and final revision
+
+- **Build a HQ map:** draw four columns — New York, Geneva, Washington, Other — and place every organisation. Then do a second map for India: New Delhi, Mumbai, Bengaluru, Other.
+- **Founding-year questions:** UN 1945; IMF/World Bank 1944; WTO 1995; WHO 1948; UNESCO 1945; UNICEF 1946; ILO 1919; FAO 1945; SAARC 1985; ASEAN 1967; BRICS first summit 2009; NAM 1961; NATO 1949; OIC 1969; SCO 2001; NITI Aayog 2015; AIIB 2016; NDB 2015.
+- **Recent changes:** Timor-Leste became the 11th ASEAN member (2025); Indonesia became a full BRICS member (2025); African Union joined the G20 (2023); Belarus joined the SCO (2024); Finland and Sweden joined NATO (2023, 2024); Shubhanshu Shukla became the first Indian on the ISS (2025).
+- **Name traps:** ICJ vs ICC; UNESCO vs UNICEF; WHO vs WTO; IAEA vs OPEC (both Vienna); ICAO vs IATA (both Montreal); NITI vs NIT; ICMR vs ICAR; NDB vs AIIB.
+- **Membership:** SAARC 8; ASEAN 11; BIMSTEC 7; SCO 10; BRICS 10; G20 19 + EU + AU; NATO 32; Commonwealth 56; NAM 120; OIC 57; Arab League 22; GCC 6; EU 27.
+- **India's firsts:** founding UN member; Vijaya Lakshmi Pandit first woman UNGA President (1953); G4 member for UNSC reform; host of G20 2023 and NAM 1983.
+
+> 💡 **Remember this:** learn every organisation with four anchors — **year, HQ, members, India link**. If you can say all four for a body, any question on it becomes a quick single match. Revise the two HQ maps and the membership numbers above before any mock test.
+
+## Remember this
+
+- UN: Charter signed at San Francisco (26 June 1945), in force 24 October 1945; 51 founders, 193 members; HQ New York; six principal organs (Trusteeship Council suspended after 1994); UNSC = 5 permanent + 10 elected members; ICJ = 15 judges at The Hague; India has served 8 terms on the UNSC; Vijaya Lakshmi Pandit first woman UNGA President (1953).
+- UN bodies and HQ: WHO, ILO, WIPO, WMO, ITU, UNHCR, UNCTAD, WTO in Geneva; UNESCO and OECD in Paris; FAO, WFP and IFAD in Rome; UNICEF, UNDP, UNFPA, UN Women in New York; UNEP and UN-Habitat in Nairobi; UNIDO, IAEA, OPEC in Vienna; ICAO and IATA in Montreal; IMO in London; UN Tourism in Madrid; UNFCCC and UNCCD in Bonn; CBD in Montreal.
+- UN Nobel Peace Prizes: UNHCR (1954, 1981), UNICEF (1965), ILO (1969), UN Peacekeeping (1988), UN with Kofi Annan (2001), IAEA with ElBaradei (2005), IPCC with Al Gore (2007), OPCW (2013), WFP (2020).
+- Finance/trade: IMF (1944 Bretton Woods, Washington D.C., SDRs, 191 members); World Bank Group = IBRD, IDA, IFC, MIGA, ICSID (Washington D.C.); WTO (1995, Geneva, successor to GATT); ADB (1966, Manila); AIIB (2016, Beijing); NDB (2015, Shanghai, BRICS bank); BIS (1930, Basel); FATF (1989, Paris); WEF (1971, Davos meeting); OPEC (1960, Vienna); Interpol (1923/1956, Lyon); IOC (1894, Lausanne); FIFA (1904, Zurich); WADA (1999, Montreal).
+- Regional groupings: SAARC (1985, 8 members, Kathmandu); ASEAN (1967, 11 members after Timor-Leste joined 26 Oct 2025, Jakarta); BIMSTEC (1997, 7 members, Dhaka); SCO (2001, 10 members, Beijing); BRICS (2006/2009, 10 members — Egypt, Ethiopia, Iran, UAE joined 2024, Indonesia 2025; NDB in Shanghai); G20 (19 + EU + AU, AU joined 2023); NAM (1961, 120 members); Commonwealth (56, London); EU (27, eurozone 21); AU (2002, 55, Addis Ababa); NATO (1949, 32, Brussels); OIC (1969, 57, Jeddah); Arab League (1945, 22, Cairo); GCC (1981, 6, Riyadh); Quad (India, USA, Japan, Australia); IORA (1997, Port Louis).
+- India constitutional/statutory bodies: Election Commission (Art 324, 1950), UPSC (Art 315), Finance Commission (Art 280), CAG (Art 148), GST Council (Art 279A); RBI 1935 Mumbai; SEBI 1992 Mumbai; IRDAI 1999 Hyderabad; PFRDA New Delhi; NABARD 1981 Mumbai; SIDBI 1990 Lucknow; EXIM Bank 1982 Mumbai; NPCI 2008 Mumbai; UIDAI 2009 New Delhi; NHAI 1988 New Delhi; AAI 1995 New Delhi; IWAI 1986 Noida; FSSAI 2008 New Delhi; NGT 2010 New Delhi; NHRC 1993 New Delhi; NITI Aayog 2015 New Delhi (executive body).
+- Railway organisations: Railway Board New Delhi; RDSO Lucknow; CRIS, IRCTC, IRFC, RVNL, IRCON, CONCOR, DFCCIL, NHSRCL New Delhi; RITES and RailTel Gurugram; KRCL Navi Mumbai; MRVC Mumbai; IRICEN Pune, IRIMEE Jamalpur, IRISET Secunderabad, NAIR Vadodara, IRITM Lucknow.
+- Research/space/culture: ISRO 1969 Bengaluru; DRDO 1958 New Delhi; BARC 1954 Mumbai; CSIR 1942 New Delhi; ICAR 1929 New Delhi; ICMR 1911 New Delhi; NSIL 2019 Bengaluru; IN-SPACe 2020 Ahmedabad; AERB 1983 Mumbai; SAI 1984; IOA 1927; BCCI 1928 Mumbai; ASI 1861; Sangeet Natak Akademi 1952, Lalit Kala Akademi 1954, Sahitya Akademi 1954; Indian Museum Kolkata 1814.
+
+---
+
+## Chapter practice — 6 questions
+
+> **How to do this:** attempt each question on paper (or in your head) first, then check **Answer** and **How to solve**. Every solution is written step by step, so you learn the method — not just the answer.
+
+### Q1. How many member states does the United Nations have?
+
+- **A.** 191
+- **B.** 192
+- **C.** 195
+- **D.** 193
+
+**Answer: D — 193**
+**How to solve:** The United Nations has 193 member states; the Holy See and Palestine are permanent observers. The UN Charter was signed at San Francisco on 26 June 1945 and came into force on 24 October 1945 (United Nations Day), with 51 founding members, including India. The headquarters is in New York.
+
+### Q2. Where is the headquarters of the World Trade Organization (WTO)?
+
+- **A.** Washington, D.C., USA
+- **B.** Paris, France
+- **C.** New York, USA
+- **D.** Geneva, Switzerland
+
+**Answer: D — Geneva, Switzerland**
+**How to solve:** The WTO is headquartered in Geneva, Switzerland. It was established in 1995 as the successor to GATT (General Agreement on Tariffs and Trade, 1948) and deals with rules of trade in goods (GATT), services (GATS) and intellectual property (TRIPS), with a Dispute Settlement Body. The IMF and World Bank are in Washington, D.C.; UNESCO and OECD are in Paris; the UN is in New York.
+
+### Q3. The New Development Bank (NDB), established by the BRICS countries, is headquartered in:
+
+- **A.** Beijing, China
+- **B.** New Delhi, India
+- **C.** Shanghai, China
+- **D.** Moscow, Russia
+
+**Answer: C — Shanghai, China**
+**How to solve:** The New Development Bank (NDB, earlier called the BRICS Development Bank) was set up in 2015 and is headquartered in Shanghai, China. It finances infrastructure and sustainable development projects in BRICS and other emerging economies. Beijing is the headquarters of the China-led Asian Infrastructure Investment Bank (AIIB, 2016), where India is the second-largest shareholder.
+
+### Q4. Which country joined ASEAN as its 11th member on 26 October 2025?
+
+- **A.** Papua New Guinea
+- **B.** Bangladesh
+- **C.** Fiji
+- **D.** Timor-Leste
+
+**Answer: D — Timor-Leste**
+**How to solve:** Timor-Leste (East Timor) joined ASEAN on 26 October 2025 at the 47th ASEAN Summit, becoming its 11th member after a long accession process. ASEAN was founded in 1967 in Bangkok by Indonesia, Malaysia, the Philippines, Singapore and Thailand; Brunei, Cambodia, Laos, Myanmar and Vietnam joined later. Its secretariat is in Jakarta, Indonesia.
+
+### Q5. NITI Aayog is which type of body?
+
+- **A.** Constitutional body
+- **B.** Statutory body created by an Act of Parliament
+- **C.** Judicial body
+- **D.** Executive body created by a Cabinet resolution
+
+**Answer: D — Executive body created by a Cabinet resolution**
+**How to solve:** NITI Aayog was created in 2015 by a Cabinet resolution, replacing the Planning Commission, so it is an executive (non-constitutional, non-statutory) body. Constitutional bodies include the Election Commission (Article 324), UPSC (Article 315), Finance Commission (Article 280), CAG (Article 148) and GST Council (Article 279A). Statutory bodies such as RBI, SEBI, NHRC, NGT, TRAI and NABARD are created by Acts of Parliament.
+
+### Q6. The Research Designs and Standards Organisation (RDSO) of Indian Railways is located at:
+
+- **A.** Lucknow
+- **B.** New Delhi
+- **C.** Pune
+- **D.** Vadodara
+
+**Answer: A — Lucknow**
+**How to solve:** RDSO is headquartered at Lucknow and is the research, design and standards body of Indian Railways; it developed the Kavach anti-collision system. CRIS (Centre for Railway Information Systems) is in New Delhi, IRICEN (civil engineering training) in Pune, NAIR (National Academy of Indian Railways) in Vadodara, IRIMEE in Jamalpur and IRISET in Secunderabad.
+
+---
+
+**You have finished the General Awareness book.** Next book: [Full Prep Roadmap](RRB-NTPC-Full-Prep-Roadmap.md). For extra mixed practice use the [Question Bank](RRB-NTPC-Question-Bank-312.md) and [Flashcards](RRB-NTPC-Flashcards-195.md).
 
 **Back to:** [All files & how to use](README.md)

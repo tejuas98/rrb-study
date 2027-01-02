@@ -2,9 +2,9 @@
 
 > The next layer after the sprint lessons — for the aspirant who wants 30+ in GA.
 
-**Subject:** General Awareness · **Chapter 12 of 13** · **Full Prep only (not needed for 5 Jan)** · **Read time:** 16 min
+**Subject:** General Awareness · **Chapter 12 of 20** · **Full Prep** · **Read time:** 16 min
 
-The sprint GA lessons give you the 70% that repeats. This Full Prep lesson adds the next 20%: administration under the great empires, British constitutional Acts, post-independence consolidation, constitutional bodies, deeper economy and railway institutions. Read it in Phase 1–2 of Full Prep and make one-page notes; do not try to cram it before 5 January.
+The sprint GA lessons give you the 70% that repeats. This Full Prep lesson adds the next 20%: administration under the great empires, British constitutional Acts, post-independence consolidation, constitutional bodies, deeper economy and railway institutions. Read it in Phase 1–2 of Full Prep and make one-page notes; do not try to cram it.
 
 ## 1 · Administration & economy in ancient and medieval India
 
@@ -103,7 +103,7 @@ The sprint GA lessons give you the 70% that repeats. This Full Prep lesson adds 
 
 ---
 
-> **Chapter practice:** this full-prep extension has no dedicated bank questions yet. Finish the core chapters first, then use the [Question Bank](../RRB-NTPC-Question-Bank-178.md) for mixed practice.
+> **Chapter practice:** this full-prep extension has no dedicated bank questions yet. Finish the core chapters first, then use the [Question Bank](../RRB-NTPC-Question-Bank-312.md) for mixed practice.
 
 ---
 

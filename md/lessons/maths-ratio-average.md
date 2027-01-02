@@ -2,7 +2,7 @@
 
 > Turn words into a single 'unit' and solve most questions without algebra.
 
-**Subject:** Maths · **Chapter 4 of 9** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
+**Subject:** Maths · **Chapter 4 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
 
 Ratio questions become easy when you think in 'parts'. Average questions become easy when you remember Sum = Average × Number. Ages are just ratio/average questions with 'years ago' or 'years hence' tagged on.
 
@@ -84,32 +84,32 @@ Never average the two averages directly unless the group sizes are equal.
 
 ### Q1. Two numbers are in the ratio 3 : 4 and their sum is 84. What is the smaller number?
 
-- **A.** 24
-- **B.** 32
-- **C.** 36
+- **A.** 36
+- **B.** 24
+- **C.** 32
 - **D.** 40
 
-**Answer: C — 36**
+**Answer: A — 36**
 **How to solve:** Let the numbers be 3x and 4x. Then 7x = 84 → x = 12. Smaller number = 3 × 12 = 36 (larger = 48).
 
 ### Q2. ₹1,200 is divided among A, B and C in the ratio 2 : 3 : 5. What is C's share?
 
 - **A.** ₹240
-- **B.** ₹360
-- **C.** ₹480
-- **D.** ₹600
+- **B.** ₹600
+- **C.** ₹360
+- **D.** ₹480
 
-**Answer: D — ₹600**
+**Answer: B — ₹600**
 **How to solve:** Total parts = 2 + 3 + 5 = 10. One part = 1200 ÷ 10 = ₹120. C gets 5 parts = 5 × 120 = ₹600.
 
 ### Q3. If A : B = 2 : 3 and B : C = 4 : 5, then A : C is:
 
-- **A.** 8 : 15
-- **B.** 2 : 5
+- **A.** 2 : 5
+- **B.** 8 : 15
 - **C.** 8 : 12
 - **D.** 3 : 5
 
-**Answer: A — 8 : 15**
+**Answer: B — 8 : 15**
 **How to solve:** Make B common. A : B = 2 : 3 = 8 : 12 and B : C = 4 : 5 = 12 : 15. So A : B : C = 8 : 12 : 15, hence A : C = 8 : 15.
 
 ### Q4. The average of 5 numbers is 28. The average of the first four numbers is 25. What is the fifth number?
@@ -126,10 +126,10 @@ Never average the two averages directly unless the group sizes are equal.
 
 - **A.** 13
 - **B.** 13.5
-- **C.** 14
-- **D.** 14.5
+- **C.** 14.5
+- **D.** 14
 
-**Answer: C — 14**
+**Answer: D — 14**
 **How to solve:** Total of 10 numbers = 10 × 15 = 150. Total after removing 24 = 150 − 24 = 126. New average = 126 ÷ 9 = 14.
 
 ### Q6. What is the average of the first 10 natural numbers?
@@ -145,21 +145,21 @@ Never average the two averages directly unless the group sizes are equal.
 ### Q7. A father is three times as old as his son. If the sum of their ages is 48 years, how old is the father?
 
 - **A.** 32 years
-- **B.** 36 years
-- **C.** 40 years
+- **B.** 40 years
+- **C.** 36 years
 - **D.** 42 years
 
-**Answer: B — 36 years**
+**Answer: C — 36 years**
 **How to solve:** Let the son's age be x. Then the father's age = 3x. So x + 3x = 48 → 4x = 48 → x = 12. Father = 3 × 12 = 36 years.
 
 ### Q8. The present ages of A and B are in the ratio 4 : 5 and their sum is 45 years. What will be A's age after 5 years?
 
 - **A.** 20 years
 - **B.** 24 years
-- **C.** 25 years
-- **D.** 30 years
+- **C.** 30 years
+- **D.** 25 years
 
-**Answer: C — 25 years**
+**Answer: D — 25 years**
 **How to solve:** Let ages be 4x and 5x. 9x = 45 → x = 5. A's present age = 4 × 5 = 20 years. After 5 years, A = 20 + 5 = 25 years.
 
 ---

@@ -2,7 +2,7 @@
 
 > Climate conventions, space and defence, biotech, computers and a repeatable monthly CA method.
 
-**Subject:** General Awareness · **Chapter 13 of 13** · **Full Prep only (not needed for 5 Jan)** · **Read time:** 15 min
+**Subject:** General Awareness · **Chapter 13 of 20** · **Full Prep** · **Read time:** 15 min
 
 This is the Full Prep layer for the science-and-technology and environment questions that go beyond one-liners, plus a concrete system for collecting current affairs for the next attempt. You cannot 'finish' current affairs — you can only build a habit that keeps converting news into exam facts. Read this once in Phase 1, then use the workflow section every week.
 
@@ -38,7 +38,7 @@ This is the Full Prep layer for the science-and-technology and environment quest
 
 ## 3 · The current-affairs system for the next attempt
 
-Current affairs is where most aspirants waste the most time: ten PDFs, five Telegram channels, zero recall. The fix is a small system, run daily, with a fixed source list and a revision cycle. This is the system to start after 5 January.
+Current affairs is where most aspirants waste the most time: ten PDFs, five Telegram channels, zero recall. The fix is a small system, run daily, with a fixed source list and a revision cycle. You can start this system straight away.
 
 1. **Choose one daily source (20–30 minutes).** A newspaper's national/editorial page plus a monthly compilation is enough. Add one monthly magazine/capsule (any standard one) and one official PIB press-release scan for schemes and appointments. Do not add a second daily source unless the first is consistently finished.
 2. **Read with a question filter.** For every news item, ask: *Could this become a one-line question?* If yes, extract a fact in one of six buckets — **Awards & honours, Sports, Summits & visits, Defence & exercises, Schemes & appointments, Science & space / Reports & indices**. Ignore political commentary and speculation unless it changes a fact.
@@ -83,8 +83,50 @@ Current affairs is where most aspirants waste the most time: ten PDFs, five Tele
 
 ---
 
-> **Chapter practice:** this full-prep extension has no dedicated bank questions yet. Finish the core chapters first, then use the [Question Bank](../RRB-NTPC-Question-Bank-178.md) for mixed practice.
+## Chapter practice — 4 questions
+
+> **How to do this:** attempt each question on paper (or in your head) first, then check **Answer** and **How to solve**. Every solution is written step by step, so you learn the method — not just the answer.
+
+### Q1. Which gas is most abundant in the Earth's atmosphere?
+
+- **A.** Oxygen
+- **B.** Argon
+- **C.** Nitrogen
+- **D.** Carbon dioxide
+
+**Answer: C — Nitrogen**
+**How to solve:** Nitrogen makes up about 78% of dry air by volume, oxygen about 21%, argon about 0.93% and carbon dioxide about 0.04% (rising slowly due to emissions). Oxygen is the most abundant element in the Earth's crust, while nitrogen is the most abundant gas in the atmosphere. The ozone layer, which absorbs harmful ultraviolet radiation, lies in the stratosphere.
+
+### Q2. Which international agreement, adopted in 1987, phases out ozone-depleting substances such as chlorofluorocarbons (CFCs)?
+
+- **A.** Kyoto Protocol
+- **B.** Paris Agreement
+- **C.** Montreal Protocol
+- **D.** Basel Convention
+
+**Answer: C — Montreal Protocol**
+**How to solve:** The Montreal Protocol on Substances that Deplete the Ozone Layer was adopted in 1987 and is one of the most successful environmental treaties, with universal ratification. It phased out CFCs and halons; the Kigali Amendment (2016) added the phase-down of hydrofluorocarbons (HFCs). The Kyoto Protocol (1997) and Paris Agreement (2015) deal with greenhouse gases and climate change under the UNFCCC; the Basel Convention (1989) controls transboundary movement of hazardous waste.
+
+### Q3. Which ISRO launch vehicle carried the Chandrayaan-3 mission?
+
+- **A.** PSLV
+- **B.** LVM3
+- **C.** GSLV Mk II
+- **D.** SSLV
+
+**Answer: B — LVM3**
+**How to solve:** Chandrayaan-3 was launched by the LVM3 (Launch Vehicle Mark-3, formerly GSLV Mk III) in July 2023. Its Vikram lander touched down near the lunar south pole on 23 August 2023, making India the fourth country to soft-land on the Moon and the first to land near the south pole. The Pragyan rover explored the surface; the mission followed the Chandrayaan-2 orbiter (2019), which is still functioning.
+
+### Q4. Which organisation is India's premier nuclear research centre, located at Trombay, Mumbai?
+
+- **A.** Indian Space Research Organisation (ISRO)
+- **B.** Defence Research and Development Organisation (DRDO)
+- **C.** Bhabha Atomic Research Centre (BARC)
+- **D.** Council of Scientific and Industrial Research (CSIR)
+
+**Answer: C — Bhabha Atomic Research Centre (BARC)**
+**How to solve:** The Bhabha Atomic Research Centre (BARC) at Trombay, Mumbai, is India's premier nuclear research facility. It was founded in 1954 as the Atomic Energy Establishment, Trombay, and renamed after Homi J. Bhabha. It works under the Department of Atomic Energy (DAE); the Atomic Energy Regulatory Board (AERB, Mumbai) is the nuclear safety regulator. CSIR (1942) is a network of national laboratories, ISRO (1969) is in Bengaluru and DRDO (1958) in New Delhi.
 
 ---
 
-**Previous chapter:** [Full Prep: extended history, polity, economy & railways](ga-full-history-polity.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)
+**Previous chapter:** [Full Prep: extended history, polity, economy & railways](ga-full-history-polity.md) · **Next chapter:** [Indian literature from zero](ga-literature.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)

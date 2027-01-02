@@ -2,7 +2,7 @@
 
 > Two formulas, a few variations, and free marks if you read carefully.
 
-**Subject:** Maths · **Chapter 3 of 9** · **Sprint must-do (also in Full Prep)** · **Read time:** 7 min
+**Subject:** Maths · **Chapter 3 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 7 min
 
 Simple interest (SI) is calculated only on the original principal. Compound interest (CI) is calculated on principal plus the interest already added. Exam questions are usually direct if you keep rate and time in the same units.
 
@@ -85,22 +85,22 @@ When a question says "compounded half-yearly" at R% per annum for n years, never
 
 ### Q1. Find the simple interest on ₹5,000 at 8% per annum for 3 years.
 
-- **A.** ₹1,000
-- **B.** ₹1,200
+- **A.** ₹1,200
+- **B.** ₹1,000
 - **C.** ₹1,400
 - **D.** ₹1,500
 
-**Answer: B — ₹1,200**
+**Answer: A — ₹1,200**
 **How to solve:** SI = P × R × T / 100 = 5000 × 8 × 3 / 100 = ₹1,200. (Amount would be 5000 + 1200 = ₹6,200.)
 
 ### Q2. At what rate of simple interest will ₹8,000 become ₹9,200 in 2 years?
 
 - **A.** 6.5%
-- **B.** 7%
-- **C.** 7.5%
+- **B.** 7.5%
+- **C.** 7%
 - **D.** 8%
 
-**Answer: C — 7.5%**
+**Answer: B — 7.5%**
 **How to solve:** Interest = 9200 − 8000 = ₹1,200. SI = PRT/100 → 1200 = 8000 × R × 2 / 100 → R = (1200 × 100) ÷ 16000 = 7.5% per annum.
 
 ### Q3. In how many years will ₹4,000 earn ₹600 as simple interest at 5% per annum?
@@ -115,22 +115,22 @@ When a question says "compounded half-yearly" at R% per annum for n years, never
 
 ### Q4. Find the compound interest on ₹10,000 at 10% per annum for 2 years, compounded annually.
 
-- **A.** ₹2,100
-- **B.** ₹2,000
-- **C.** ₹2,200
-- **D.** ₹2,310
+- **A.** ₹2,000
+- **B.** ₹2,200
+- **C.** ₹2,310
+- **D.** ₹2,100
 
-**Answer: A — ₹2,100**
+**Answer: D — ₹2,100**
 **How to solve:** Amount = 10000 × (1 + 10/100)² = 10000 × 1.1 × 1.1 = ₹12,100. CI = 12100 − 10000 = ₹2,100. (SI would be only ₹2,000.)
 
 ### Q5. What is the difference between compound interest and simple interest on ₹20,000 for 2 years at 10% per annum?
 
 - **A.** ₹100
-- **B.** ₹200
-- **C.** ₹220
-- **D.** ₹400
+- **B.** ₹220
+- **C.** ₹400
+- **D.** ₹200
 
-**Answer: B — ₹200**
+**Answer: D — ₹200**
 **How to solve:** For 2 years, CI − SI = P × (R/100)² = 20000 × (10/100)² = 20000 × 0.01 = ₹200. (SI = 4000; CI = 4200.)
 
 ---

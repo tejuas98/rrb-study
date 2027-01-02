@@ -2,7 +2,7 @@
 
 > Cell, tissues, digestion, circulation, genetics, vitamins and the channel's reproduction facts.
 
-**Subject:** General Awareness · **Chapter 8 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 13 min
+**Subject:** General Awareness · **Chapter 8 of 20** · **Sprint must-do (also in Full Prep)** · **Read time:** 13 min
 
 NTPC biology is mostly 'which part does what' and 'which vitamin deficiency causes what'. Learn the labelled tables, understand the life processes as simple stories, and memorise the channel-flagged reproduction and plant-transport facts. Do not memorise Latin names beyond the common ones in the quiz.
 
@@ -136,21 +136,21 @@ NTPC biology is mostly 'which part does what' and 'which vitamin deficiency caus
 ### Q1. Which organism reproduces by fragmentation?
 
 - **A.** Amoeba
-- **B.** Spirogyra
-- **C.** Hydra
+- **B.** Hydra
+- **C.** Spirogyra
 - **D.** Yeast
 
-**Answer: B — Spirogyra**
+**Answer: C — Spirogyra**
 **How to solve:** Spirogyra, a filamentous green alga, multiplies by fragmentation: its filament breaks into pieces and each piece grows into a new organism. Amoeba and Paramecium reproduce by binary fission; Hydra and yeast reproduce by budding.
 
 ### Q2. Where does protein synthesis take place in a cell?
 
 - **A.** Mitochondria
-- **B.** Ribosome
-- **C.** Nucleus
-- **D.** Golgi apparatus
+- **B.** Nucleus
+- **C.** Golgi apparatus
+- **D.** Ribosome
 
-**Answer: B — Ribosome**
+**Answer: D — Ribosome**
 **How to solve:** Ribosomes are the sites of protein synthesis — they translate mRNA into protein. Mitochondria are the powerhouse (ATP production); the nucleus stores DNA; the Golgi apparatus packages and modifies proteins.
 
 ### Q3. Which gland secretes insulin?
@@ -166,31 +166,31 @@ NTPC biology is mostly 'which part does what' and 'which vitamin deficiency caus
 ### Q4. Which plant tissue transports water and minerals from roots to other parts?
 
 - **A.** Phloem
-- **B.** Xylem
-- **C.** Cambium
+- **B.** Cambium
+- **C.** Xylem
 - **D.** Cortex
 
-**Answer: B — Xylem**
+**Answer: C — Xylem**
 **How to solve:** Xylem carries water and dissolved minerals upward from roots to stems and leaves. Phloem carries food (sugars) made in leaves to other parts of the plant. Cambium is the meristematic tissue that helps in secondary growth.
 
 ### Q5. Which vitamin is synthesised in the skin in the presence of sunlight?
 
-- **A.** Vitamin A
-- **B.** Vitamin B12
-- **C.** Vitamin C
-- **D.** Vitamin D
+- **A.** Vitamin D
+- **B.** Vitamin A
+- **C.** Vitamin B12
+- **D.** Vitamin C
 
-**Answer: D — Vitamin D**
+**Answer: A — Vitamin D**
 **How to solve:** Vitamin D is made in the skin when ultraviolet-B light converts 7-dehydrocholesterol. Its deficiency causes rickets in children and osteomalacia in adults. Vitamin C (ascorbic acid) causes scurvy; vitamin A deficiency causes night blindness.
 
 ### Q6. Deficiency of iodine in the diet causes:
 
 - **A.** Anaemia
-- **B.** Goitre
-- **C.** Rickets
+- **B.** Rickets
+- **C.** Goitre
 - **D.** Scurvy
 
-**Answer: B — Goitre**
+**Answer: C — Goitre**
 **How to solve:** Iodine is needed by the thyroid gland to make thyroxine. Its deficiency causes goitre (enlarged thyroid) and, in children, cretinism. Anaemia = iron deficiency; rickets = vitamin D; scurvy = vitamin C.
 
 ### Q7. Who is known as the father of genetics?

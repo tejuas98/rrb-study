@@ -1,6 +1,6 @@
 /* Railway Prep service worker — offline-first, versioned cache.
    Bump VERSION whenever any app file changes so clients get the new build. */
-const VERSION = 'railway-prep-v3';
+const VERSION = 'railway-prep-v4';
 const CACHE = VERSION;
 const ASSETS = [
   './',
@@ -32,6 +32,7 @@ const ASSETS = [
   'lessons-ga-11.js',
   'lessons-ga-12.js',
   'lessons-ga-13.js',
+  'lessons-ga-14.js',
   'app.js',
   'icons/icon-192.png',
   'icons/icon-512.png',

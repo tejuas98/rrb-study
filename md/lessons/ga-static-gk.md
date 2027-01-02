@@ -2,7 +2,7 @@
 
 > The mixed bag RRB loves — with a full railway section because this is a railway exam.
 
-**Subject:** General Awareness · **Chapter 10 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 13 min
+**Subject:** General Awareness · **Chapter 10 of 20** · **Sprint must-do (also in Full Prep)** · **Read time:** 13 min
 
 Static GK has no single syllabus, so NTPC repeats a familiar set: national symbols, awards, important days, sports tournaments, firsts, headquarters, schemes and — above all — Indian Railways facts. Learn the tables here, then skim the takeaways the night before.
 
@@ -145,7 +145,7 @@ Static GK has no single syllabus, so NTPC repeats a familiar set: national symbo
 - **Gauges:** broad gauge 1,676 mm (most of Indian Railways), metre gauge 1,000 mm, narrow gauge 762 mm and 610 mm. Project Unigauge converts to broad gauge. **Longest platform** — Hubballi (Shri Siddharoodha Swamiji Hubballi Junction, 1,507 m, world's longest); **longest tunnel** — Pir Panjal tunnel (T-80, 11.2 km, Jammu & Kashmir, on the Banihal–Qazigund section); **highest railway station** — Ghoom (Darjeeling Himalayan Railway, ~2,258 m); **highest rail bridge** — Chenab Bridge (world's highest arch railway bridge, 359 m above the river, USBRL Kashmir); **longest railway bridge** — Bhupen Hazarika Setu (Dhola–Sadiya, Assam, 4.94 km; also called Dhola-Sadiya bridge, road + rail? Actually it is a road bridge with rail? Careful: Bogibeel is road-rail; Dhola-Sadiya is road only. Longest rail bridge: Vembanad Rail Bridge (4.62 km, Kerala). Avoid uncertain superlatives; mention Chenab and Pir Panjal which are safe.)
 - **Railway UNESCO World Heritage Sites in India:** **Chhatrapati Shivaji Maharaj Terminus** (Mumbai, 2004), **Darjeeling Himalayan Railway** (1999, 'toy train'), **Nilgiri Mountain Railway** (2005), **Kalka–Shimla Railway** (2008) — the last three together are inscribed as **Mountain Railways of India**.
 - **Railway budget:** the separate Railway Budget was merged with the Union Budget in **2017** (railway budget presented separately from 1924 until then). **Railway Board** — apex body under the Ministry of Railways (Chairman + CEO and members); **Railway Convention Committee** etc. avoid.
-- **Railway recruitment:** RRB NTPC is for Non-Technical Popular Categories (station master, clerk, goods guard, junior accountant, commercial apprentice, etc.); CBT-1 is the first stage; **CBT-2**, **Typing Skill Test / CBAT / Computer-Based Aptitude Test** (for station master and traffic assistant) follow — the exact CBT-2 pattern and typing test requirements must be checked in the official CEN 07/2026 notice. **Negative marking:** 1/3 mark for each wrong answer in CBT-1; **normalisation** is applied across shifts.
+- **Railway recruitment (CEN 07/2026):** RRB NTPC is for Non-Technical Popular Categories (station master, clerk, goods guard, junior accountant, commercial apprentice, etc.). The selection process for CEN 07/2026 is **CBT-1 → CBT-2 → Document Verification and Medical Examination**; the Computer-Based Typing Skill Test (CBTST) has been **dispensed with** for this notification (Para 13.0(c)). CBT-2 has 120 questions in 90 minutes — General Awareness 50, Mathematics 35, Reasoning 35. **Negative marking:** 1/3 mark for each wrong answer; **normalisation** is applied across shifts.
 
 > 💡 **Railway fact traps:** First train = 1853 (Bori Bunder–Thane), NOT 1857. First electric train = 1925 (Bombay VT–Kurla). Vande Bharat first run = 15 February 2019 (Delhi–Varanasi). Kolkata Metro = India's first metro (1984). Railway Budget merged with Union Budget in 2017. HQ of Northern Railway = New Delhi; North Eastern = Gorakhpur; NFR = Maligaon; East Coast = Bhubaneswar; South Western = Hubballi; West Central = Jabalpur; North Central = Prayagraj; East Central = Hajipur; South East Central = Bilaspur. Darjeeling Himalayan Railway = UNESCO 1999; Nilgiri = 2005; Kalka–Shimla = 2008; CSMT = 2004.
 
@@ -186,7 +186,7 @@ Static GK has no single syllabus, so NTPC repeats a familiar set: national symbo
 - **Financial/development:** IMF and World Bank (Washington DC), WTO, WHO, ILO, UNESCO (Paris), FAO (Rome), IAEA (Vienna), UNEP (Nairobi), ADB (Manila), AIIB (Beijing), NDB (New Development Bank, Shanghai), SAARC/BIMSTEC etc.
 - **OPEC** — Vienna; **OPEC+** includes non-OPEC oil exporters like Russia. **Commonwealth** — 56 members, London; Secretary-General Shirley Botchwey (2025). **OIC** — Organisation of Islamic Cooperation, Jeddah. **Amnesty International** — London; **ICRC** — Geneva; **Interpol** — Lyon; **WEF** — Davos (Geneva HQ); **World Economic Forum Annual Meeting** at Davos.
 
-> 💡 **How to revise this lesson in 10 minutes:** cover the right column of each table and answer aloud. Any fact you miss, write it on a small card. On 5 January, the night before, read only the bold terms in this lesson and the 'Key takeaways' below.
+> 💡 **How to revise this lesson in 10 minutes:** cover the right column of each table and answer aloud. Any fact you miss, write it on a small card. On the night before the exam, read only the bold terms in this lesson and the 'Key takeaways' below.
 
 ## Remember this
 
@@ -204,38 +204,38 @@ Static GK has no single syllabus, so NTPC repeats a familiar set: national symbo
 
 ---
 
-## Chapter practice — 11 questions
+## Chapter practice — 15 questions
 
 > **How to do this:** attempt each question on paper (or in your head) first, then check **Answer** and **How to solve**. Every solution is written step by step, so you learn the method — not just the answer.
 
 ### Q1. When did India's first nuclear research reactor, Apsara, achieve criticality?
 
-- **A.** 4 August 1956
-- **B.** 15 August 1947
-- **C.** 26 January 1950
-- **D.** 11 May 1998
+- **A.** 15 August 1947
+- **B.** 26 January 1950
+- **C.** 11 May 1998
+- **D.** 4 August 1956
 
-**Answer: A — 4 August 1956**
+**Answer: D — 4 August 1956**
 **How to solve:** Apsara achieved criticality on 4 August 1956 at the Bhabha Atomic Research Centre (then AEET), Trombay, Mumbai. It was India's first research reactor and was designed with UK assistance. 11 May 1998 was the Pokhran-II nuclear tests.
 
 ### Q2. Who invented the computer mouse?
 
-- **A.** Douglas Engelbart
-- **B.** Bill Gates
-- **C.** Charles Babbage
-- **D.** Alan Turing
+- **A.** Bill Gates
+- **B.** Charles Babbage
+- **C.** Alan Turing
+- **D.** Douglas Engelbart
 
-**Answer: A — Douglas Engelbart**
+**Answer: D — Douglas Engelbart**
 **How to solve:** Douglas Engelbart invented the computer mouse in the 1960s (patented in 1970) while working at Stanford Research Institute. Bill Gates co-founded Microsoft; Charles Babbage designed the Analytical Engine; Alan Turing developed the theory of computing and cracked Enigma.
 
 ### Q3. Who composed the national song 'Vande Mataram'?
 
 - **A.** Rabindranath Tagore
-- **B.** Bankim Chandra Chattopadhyay
-- **C.** Sarojini Naidu
-- **D.** Subramania Bharati
+- **B.** Sarojini Naidu
+- **C.** Subramania Bharati
+- **D.** Bankim Chandra Chattopadhyay
 
-**Answer: B — Bankim Chandra Chattopadhyay**
+**Answer: D — Bankim Chandra Chattopadhyay**
 **How to solve:** 'Vande Mataram' was written by Bankim Chandra Chattopadhyay (in Sanskritised Bengali) and included in his novel Anandamath (1882). It was first sung at the 1896 Calcutta session of the Congress. The national anthem 'Jana Gana Mana' was written by Rabindranath Tagore.
 
 ### Q4. Which is the national aquatic animal of India?
@@ -260,42 +260,42 @@ Static GK has no single syllabus, so NTPC repeats a familiar set: national symbo
 
 ### Q6. Which planet is known as the Red Planet?
 
-- **A.** Venus
-- **B.** Mars
+- **A.** Mars
+- **B.** Venus
 - **C.** Jupiter
 - **D.** Mercury
 
-**Answer: B — Mars**
+**Answer: A — Mars**
 **How to solve:** Mars appears red because of iron oxide (rust) on its surface, hence the Red Planet. Venus is the hottest planet; Jupiter is the largest; Mercury is the smallest and closest to the Sun.
 
 ### Q7. India's first passenger train ran on 16 April 1853 between:
 
-- **A.** Bori Bunder (Bombay) and Thane
-- **B.** Howrah and Hooghly
-- **C.** Delhi and Agra
-- **D.** Madras and Arcot
+- **A.** Howrah and Hooghly
+- **B.** Delhi and Agra
+- **C.** Madras and Arcot
+- **D.** Bori Bunder (Bombay) and Thane
 
-**Answer: A — Bori Bunder (Bombay) and Thane**
+**Answer: D — Bori Bunder (Bombay) and Thane**
 **How to solve:** On 16 April 1853, India's first passenger train ran from Bori Bunder (Bombay) to Thane — about 34 km — with three steam locomotives (Sahib, Sindh and Sultan) and about 400 passengers. It was operated by the Great Indian Peninsula Railway (GIPR). 16 April is observed as Indian Railways Day.
 
 ### Q8. Kavach, the indigenous automatic train protection system, was developed by:
 
 - **A.** ISRO
-- **B.** RDSO
-- **C.** DRDO
-- **D.** HAL
+- **B.** DRDO
+- **C.** HAL
+- **D.** RDSO
 
-**Answer: B — RDSO**
+**Answer: D — RDSO**
 **How to solve:** Kavach was developed by the Research Designs and Standards Organisation (RDSO), Lucknow, the research arm of Indian Railways. It is an anti-collision/automatic train protection (ATP) system that prevents overspeeding and signal passing at danger. ISRO is the space agency; DRDO is defence R&D; HAL makes aircraft.
 
 ### Q9. Which zonal railway has its headquarters at Hajipur?
 
-- **A.** East Coast Railway
-- **B.** East Central Railway
+- **A.** East Central Railway
+- **B.** East Coast Railway
 - **C.** North Eastern Railway
 - **D.** South Eastern Railway
 
-**Answer: B — East Central Railway**
+**Answer: A — East Central Railway**
 **How to solve:** East Central Railway (ECR) is headquartered at Hajipur (Bihar). East Coast Railway → Bhubaneswar; North Eastern Railway → Gorakhpur; South Eastern Railway → Kolkata; South Central Railway → Secunderabad; South Western Railway → Hubballi.
 
 ### Q10. Which is the highest gallantry award of India?
@@ -317,6 +317,46 @@ Static GK has no single syllabus, so NTPC repeats a familiar set: national symbo
 
 **Answer: B — Indian Railways**
 **How to solve:** Indian Railways' motto is 'Lifeline of the Nation'. It is the world's fourth-largest national rail network (after the USA, China and Russia) and one of the largest employers in the world. Its mascot is Bholu, the elephant.
+
+### Q12. Under PM-KISAN, how much income support is provided per year to eligible farmer families?
+
+- **A.** ₹4,000
+- **B.** ₹8,000
+- **C.** ₹10,000
+- **D.** ₹6,000
+
+**Answer: D — ₹6,000**
+**How to solve:** PM-KISAN (Pradhan Mantri Kisan Samman Nidhi, launched in 2019) gives eligible landholding farmer families ₹6,000 per year in three equal instalments of ₹2,000, transferred directly to their bank accounts (DBT) through the Aadhaar-linked system. It is a central-sector scheme implemented with the states; certain categories such as institutional landholders and income-tax payers are excluded.
+
+### Q13. Ayushman Bharat – PM-JAY provides annual health cover of how much per eligible family?
+
+- **A.** ₹5 lakh
+- **B.** ₹2 lakh
+- **C.** ₹3 lakh
+- **D.** ₹10 lakh
+
+**Answer: A — ₹5 lakh**
+**How to solve:** Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (PM-JAY, launched in 2018) provides health cover of ₹5 lakh per family per year for secondary and tertiary hospitalisation to eligible poor and vulnerable families, with cashless and paperless treatment at empanelled hospitals. It has been expanded to senior citizens aged 70 and above regardless of income. Ayushman Arogya Mandirs (earlier Health and Wellness Centres) form the primary healthcare component of Ayushman Bharat.
+
+### Q14. Which scheme aims to provide functional household tap connections to every rural household?
+
+- **A.** Swachh Bharat Mission (Gramin)
+- **B.** PM Garib Kalyan Rojgar Abhiyaan
+- **C.** Jal Jeevan Mission (Har Ghar Jal)
+- **D.** PM Awas Yojana (Gramin)
+
+**Answer: C — Jal Jeevan Mission (Har Ghar Jal)**
+**How to solve:** Jal Jeevan Mission (Har Ghar Jal), launched in 2019 under the Ministry of Jal Shakti, aims to provide safe and adequate drinking water through functional household tap connections to every rural household. Swachh Bharat Mission (Gramin) focuses on sanitation, PM Awas Yojana (Gramin) on rural housing and PM Garib Kalyan Rojgar Abhiyaan on rural employment and infrastructure.
+
+### Q15. Loans under the PM MUDRA Yojana are given under which categories?
+
+- **A.** Shishu, Kishor and Tarun
+- **B.** Kisan, Vyapari and Udyami
+- **C.** Micro, Small and Medium
+- **D.** Bal, Yuva and Vridh
+
+**Answer: A — Shishu, Kishor and Tarun**
+**How to solve:** Pradhan Mantri MUDRA Yojana (PMMY, 2015) gives unsecured loans to non-corporate, non-farm micro and small enterprises through banks, NBFCs and MFIs in three categories: Shishu (up to ₹50,000), Kishor (₹50,000 to ₹5 lakh) and Tarun (above ₹5 lakh to ₹10 lakh), with Tarun Plus introduced later for larger amounts. MUDRA stands for Micro Units Development and Refinance Agency; MSME stands for Micro, Small and Medium Enterprises.
 
 ---
 

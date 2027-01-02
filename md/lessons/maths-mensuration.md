@@ -2,9 +2,9 @@
 
 > Formula recall + one careful look at units = direct marks.
 
-**Subject:** Maths · **Chapter 8 of 9** · **Sprint must-do (also in Full Prep)** · **Read time:** 9 min
+**Subject:** Maths · **Chapter 8 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 9 min
 
-Mensuration questions rarely hide the formula — they test whether you remember it and whether you convert units. Learn the formulas below, do one example per shape, and do not go into proofs before 5 January.
+Mensuration questions rarely hide the formula — they test whether you remember it and whether you convert units. Learn the formulas below, do one example per shape, and do not spend time on proofs while practising.
 
 ## 1 · 2D shapes
 
@@ -93,31 +93,31 @@ If a value is wrongly recorded, use: correct mean = old mean + (correct value �
 ### Q1. The side of a square is 7 cm. What is its area?
 
 - **A.** 28 cm²
-- **B.** 49 cm²
-- **C.** 14 cm²
+- **B.** 14 cm²
+- **C.** 49 cm²
 - **D.** 56 cm²
 
-**Answer: B — 49 cm²**
+**Answer: C — 49 cm²**
 **How to solve:** Area of a square = side × side = 7 × 7 = 49 cm². (Perimeter = 4 × 7 = 28 cm — do not confuse area with perimeter.)
 
 ### Q2. The length and breadth of a rectangle are 12 cm and 5 cm. What is the length of its diagonal?
 
-- **A.** 13 cm
-- **B.** 15 cm
-- **C.** 17 cm
+- **A.** 15 cm
+- **B.** 17 cm
+- **C.** 13 cm
 - **D.** 12 cm
 
-**Answer: A — 13 cm**
+**Answer: C — 13 cm**
 **How to solve:** Diagonal = √(l² + b²) = √(12² + 5²) = √(144 + 25) = √169 = 13 cm. (5-12-13 is a standard Pythagorean triple.)
 
 ### Q3. The radius of a circle is 7 cm. What is its circumference? (Take π = 22/7)
 
-- **A.** 22 cm
-- **B.** 44 cm
+- **A.** 44 cm
+- **B.** 22 cm
 - **C.** 154 cm
 - **D.** 49 cm
 
-**Answer: B — 44 cm**
+**Answer: A — 44 cm**
 **How to solve:** Circumference = 2πr = 2 × 22/7 × 7 = 44 cm. (Area = πr² = 22/7 × 7 × 7 = 154 cm².)
 
 ### Q4. The edge of a cube is 4 cm. What is its volume?

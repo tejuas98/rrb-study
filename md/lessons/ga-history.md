@@ -2,7 +2,7 @@
 
 > The names, dates and 'who did what' that RRB actually asks.
 
-**Subject:** General Awareness · **Chapter 2 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 12 min
+**Subject:** General Awareness · **Chapter 2 of 20** · **Sprint must-do (also in Full Prep)** · **Read time:** 12 min
 
 History looks huge, but NTPC tests a small set of high-frequency facts: IVC sites, Buddhism/Jainism, Mauryas, Guptas, Delhi Sultanate, Mughals and the freedom struggle. The channel review flagged history as a core area. Read this as a story with dates, then hammer the tables and the quiz.
 
@@ -168,11 +168,11 @@ History looks huge, but NTPC tests a small set of high-frequency facts: IVC site
 ### Q1. In which language is the Tripitaka written?
 
 - **A.** Sanskrit
-- **B.** Pali
-- **C.** Prakrit
-- **D.** Tamil
+- **B.** Prakrit
+- **C.** Tamil
+- **D.** Pali
 
-**Answer: B — Pali**
+**Answer: D — Pali**
 **How to solve:** The Tripitaka ('three baskets' — Vinaya, Sutta and Abhidhamma Pitaka) is the Buddhist canon written in Pali. Ashoka's inscriptions were largely in Prakrit (written in Brahmi), which is a related but different point.
 
 ### Q2. Who wrote the Prayag Prashasti, and about whom?
@@ -198,11 +198,11 @@ History looks huge, but NTPC tests a small set of high-frequency facts: IVC site
 ### Q4. Which three dynasties fought the Tripartite Struggle?
 
 - **A.** Palas, Cholas and Chalukyas
-- **B.** Palas, Rashtrakutas and Gurjara-Pratiharas
-- **C.** Cholas, Pandyas and Cheras
-- **D.** Ghaznavids, Ghurids and Khiljis
+- **B.** Cholas, Pandyas and Cheras
+- **C.** Ghaznavids, Ghurids and Khiljis
+- **D.** Palas, Rashtrakutas and Gurjara-Pratiharas
 
-**Answer: B — Palas, Rashtrakutas and Gurjara-Pratiharas**
+**Answer: D — Palas, Rashtrakutas and Gurjara-Pratiharas**
 **How to solve:** The Tripartite Struggle (roughly 8th–9th centuries) was fought for control of Kannauj among the Palas of Bengal, the Gurjara-Pratiharas of western/central India and the Rashtrakutas of the Deccan. It weakened all three.
 
 ---

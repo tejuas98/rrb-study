@@ -2,9 +2,9 @@
 
 > Atomic structure, periodic table, acids–bases, metals and the channel's flagged laws.
 
-**Subject:** General Awareness · **Chapter 7 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 11 min
+**Subject:** General Awareness · **Chapter 7 of 20** · **Sprint must-do (also in Full Prep)** · **Read time:** 11 min
 
-Chemistry questions in NTPC usually test one clear fact: which bond is formed, what is the chemical name or formula of a common substance, what happens when an acid meets a base, or who gave a particular law. Learn the tables and formulas here; you do not need long reaction mechanisms for 5 January.
+Chemistry questions in NTPC usually test one clear fact: which bond is formed, what is the chemical name or formula of a common substance, what happens when an acid meets a base, or who gave a particular law. Learn the tables and formulas here; you do not need long reaction mechanisms for CBT-1.
 
 ## 1 · Matter, atom & the periodic table
 
@@ -120,12 +120,12 @@ Chemistry questions in NTPC usually test one clear fact: which bond is formed, w
 
 ### Q1. Which type of bond is formed by the transfer of electrons?
 
-- **A.** Covalent bond
-- **B.** Ionic bond
+- **A.** Ionic bond
+- **B.** Covalent bond
 - **C.** Metallic bond
 - **D.** Hydrogen bond
 
-**Answer: B — Ionic bond**
+**Answer: A — Ionic bond**
 **How to solve:** An ionic (electrovalent) bond forms when one atom transfers electrons to another, creating oppositely charged ions held by electrostatic attraction — e.g., NaCl (Na⁺Cl⁻), MgO, CaO. A covalent bond forms by sharing electrons — e.g., H₂, O₂, CH₄, H₂O.
 
 ### Q2. Which gas is produced when a metal such as zinc reacts with dilute hydrochloric acid?
@@ -141,21 +141,21 @@ Chemistry questions in NTPC usually test one clear fact: which bond is formed, w
 ### Q3. What is the pH of a neutral solution at 25 °C?
 
 - **A.** 0
-- **B.** 7
-- **C.** 10
+- **B.** 10
+- **C.** 7
 - **D.** 14
 
-**Answer: B — 7**
+**Answer: C — 7**
 **How to solve:** At 25 °C a neutral solution has pH 7 (pure water). pH below 7 = acidic; above 7 = basic/alkaline. The pH scale runs from 0 to 14; litmus turns red in acid and blue in base.
 
 ### Q4. What is the chemical formula of baking soda?
 
-- **A.** Na₂CO₃
-- **B.** NaHCO₃
+- **A.** NaHCO₃
+- **B.** Na₂CO₃
 - **C.** NaOH
 - **D.** CaCO₃
 
-**Answer: B — NaHCO₃**
+**Answer: A — NaHCO₃**
 **How to solve:** Baking soda is sodium bicarbonate (sodium hydrogen carbonate), NaHCO₃. Washing soda is Na₂CO₃·10H₂O; caustic soda is NaOH; limestone/marble is CaCO₃. Baking soda is a mild base used in antacids and baking powder.
 
 ### Q5. Which gas is most abundant in the Earth's atmosphere?

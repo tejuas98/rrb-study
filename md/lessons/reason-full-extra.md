@@ -2,9 +2,9 @@
 
 > The remaining Reasoning chapters — formulas, rules and a practice plan.
 
-**Subject:** Reasoning · **Chapter 8 of 8** · **Full Prep only (not needed for 5 Jan)** · **Read time:** 10 min
+**Subject:** Reasoning · **Chapter 8 of 16** · **Full Prep** · **Read time:** 10 min
 
-These topics appear in NTPC reasoning at basic-to-moderate level. They are not worth cramming before 5 January; learn them one at a time in Full Prep after your core arithmetic and one-line reasoning are strong.
+These topics appear in NTPC reasoning at basic-to-moderate level. They are not worth cramming; learn them one at a time in Full Prep after your core arithmetic and one-line reasoning are strong.
 
 ## 1 · Calendar
 
@@ -66,7 +66,7 @@ Other facts: hands coincide 11 times in 12 hours; the minute hand gains 55 minut
 - Angle = |30H − 5.5M|; take the smaller angle if >180°.
 - n(A∪B) = n(A) + n(B) − n(A∩B); neither = total − union.
 - Mirror swaps left-right; water swaps top-bottom.
-- Full Prep: topic-wise practice + PYQs; don't cram before 5 Jan.
+- Full Prep: topic-wise practice + PYQs; learn steadily rather than cramming.
 
 ---
 
@@ -77,11 +77,11 @@ Other facts: hands coincide 11 times in 12 hours; the minute hand gains 55 minut
 ### Q1. If 1 January 2027 is a Friday, what day of the week will be 1 February 2027?
 
 - **A.** Saturday
-- **B.** Sunday
-- **C.** Monday
+- **B.** Monday
+- **C.** Sunday
 - **D.** Tuesday
 
-**Answer: C — Monday**
+**Answer: B — Monday**
 **How to solve:** January has 31 days. 31 ÷ 7 = 4 weeks + 3 odd days. So 1 February is 3 days after Friday → Monday.
 
 ### Q2. On which day of the week did India celebrate its first Independence Day, 15 August 1947?
@@ -96,12 +96,12 @@ Other facts: hands coincide 11 times in 12 hours; the minute hand gains 55 minut
 
 ### Q3. What is the angle between the hour hand and the minute hand of a clock at 3:30?
 
-- **A.** 75°
-- **B.** 90°
-- **C.** 105°
+- **A.** 90°
+- **B.** 105°
+- **C.** 75°
 - **D.** 60°
 
-**Answer: A — 75°**
+**Answer: C — 75°**
 **How to solve:** Minute hand at 30 minutes = 6 × 30 = 180°. Hour hand at 3:30 = 3.5 × 30 = 105°. Difference = 180° − 105° = 75°. (Formula: |30H − 5.5M| = |90 − 165| = 75°.)
 
 ### Q4. At what time between 4 and 5 o'clock will the hour and minute hands coincide?
@@ -116,14 +116,14 @@ Other facts: hands coincide 11 times in 12 hours; the minute hand gains 55 minut
 
 ### Q5. In a group of 60 students, 35 play cricket, 30 play football and 10 play both. How many students play neither game?
 
-- **A.** 5
-- **B.** 10
+- **A.** 10
+- **B.** 5
 - **C.** 15
 - **D.** 0
 
-**Answer: A — 5**
+**Answer: B — 5**
 **How to solve:** Number who play at least one game = 35 + 30 − 10 = 55. Neither = 60 − 55 = 5.
 
 ---
 
-**Previous chapter:** [Seating arrangement & puzzles](reason-puzzles.md) · **Next chapter:** [Art & culture: the easiest GA marks](ga-art-culture.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)
+**Previous chapter:** [Seating arrangement & puzzles](reason-puzzles.md) · **Next chapter:** [Analytical reasoning from zero](reason-analytical.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)

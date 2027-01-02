@@ -2,7 +2,7 @@
 
 > The parent of profit–loss, interest, discount and data interpretation.
 
-**Subject:** Maths · **Chapter 1 of 9** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
+**Subject:** Maths · **Chapter 1 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
 
 Percentage simply means 'out of 100'. If you can understand fractions and multiply, you can do percentage. Almost every other arithmetic chapter uses it, so learn this slowly and do not move on until the examples make sense.
 
@@ -102,60 +102,60 @@ Let B = 100. If A is 25% more than B, A = 125. Then B is less than A by:
 
 - **A.** 30
 - **B.** 32
-- **C.** 36
-- **D.** 40
+- **C.** 40
+- **D.** 36
 
-**Answer: C — 36**
+**Answer: D — 36**
 **How to solve:** 10% of 240 = 24; 5% of 240 = 12; so 15% = 24 + 12 = 36.
 
 ### Q2. A number increased by 20% becomes 360. What was the original number?
 
-- **A.** 288
-- **B.** 300
+- **A.** 300
+- **B.** 288
 - **C.** 320
 - **D.** 340
 
-**Answer: B — 300**
+**Answer: A — 300**
 **How to solve:** Let the number be x. x × 1.20 = 360, so x = 360 ÷ 1.2 = 300. Check: 300 + 20% of 300 = 360.
 
 ### Q3. The price of a ₹500 article is first increased by 10% and then decreased by 10%. What is the final price?
 
 - **A.** ₹500 (no change)
-- **B.** ₹495 (1% decrease)
-- **C.** ₹505 (1% increase)
+- **B.** ₹505 (1% increase)
+- **C.** ₹495 (1% decrease)
 - **D.** ₹490 (2% decrease)
 
-**Answer: B — ₹495 (1% decrease)**
+**Answer: C — ₹495 (1% decrease)**
 **How to solve:** 500 × 1.10 × 0.90 = 500 × 0.99 = ₹495. A 10% rise followed by a 10% fall always gives a net fall of (10×10)/100 = 1%.
 
 ### Q4. If 25% of a number is 75, what is the number?
 
 - **A.** 225
 - **B.** 250
-- **C.** 300
-- **D.** 325
+- **C.** 325
+- **D.** 300
 
-**Answer: C — 300**
+**Answer: D — 300**
 **How to solve:** 25% = 1/4, so the number = 75 × 4 = 300.
 
 ### Q5. In an examination, 35% of candidates failed and 455 passed. How many candidates appeared in total?
 
-- **A.** 650
-- **B.** 700
+- **A.** 700
+- **B.** 650
 - **C.** 750
 - **D.** 800
 
-**Answer: B — 700**
+**Answer: A — 700**
 **How to solve:** Passed = 100% − 35% = 65%. If 65% = 455, then 1% = 455 ÷ 65 = 7, so 100% = 700.
 
 ### Q6. A's salary is 25% more than B's salary. By what percent is B's salary less than A's salary?
 
-- **A.** 20%
-- **B.** 25%
-- **C.** 16.67%
+- **A.** 25%
+- **B.** 16.67%
+- **C.** 20%
 - **D.** 30%
 
-**Answer: A — 20%**
+**Answer: C — 20%**
 **How to solve:** Let B = 100, then A = 125. B is less than A by 125 − 100 = 25. Required % = 25/125 × 100 = 20%.
 
 ### Q7. The population of a town is 10,000. It increases by 10% in the first year and by 20% in the second year. What is the population after 2 years?

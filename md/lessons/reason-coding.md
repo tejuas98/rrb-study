@@ -2,7 +2,7 @@
 
 > Letter shifts, reverse alphabet, digit codes and substitutions.
 
-**Subject:** Reasoning · **Chapter 3 of 8** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
+**Subject:** Reasoning · **Chapter 3 of 16** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
 
 Coding–decoding looks scary because it is a jumble of letters. Underneath, there are only a few patterns. Write the letters with their positions and test each pattern one by one.
 
@@ -80,42 +80,42 @@ Sometimes letters are coded as their position numbers, or as sums/products of po
 
 ### Q1. If CAT is coded as 3120 (using A = 1, B = 2, …, Z = 26), how will DOG be coded?
 
-- **A.** 4157
-- **B.** 4167
-- **C.** 3157
+- **A.** 4167
+- **B.** 3157
+- **C.** 4157
 - **D.** 4127
 
-**Answer: A — 4157**
+**Answer: C — 4157**
 **How to solve:** C=3, A=1, T=20 → 3120. So D=4, O=15, G=7 → 4157. Write each letter's position one after another.
 
 ### Q2. In a certain code, BOOK is written as CPPL. How is PEN written in that code?
 
-- **A.** QFO
-- **B.** PFO
-- **C.** QGO
-- **D.** QFN
+- **A.** PFO
+- **B.** QGO
+- **C.** QFN
+- **D.** QFO
 
-**Answer: A — QFO**
+**Answer: D — QFO**
 **How to solve:** Each letter moves one step forward: B→C, O→P, O→P, K→L. Apply the same: P→Q, E→F, N→O → QFO.
 
 ### Q3. If 'red' is called 'blue', 'blue' is called 'green', 'green' is called 'yellow' and 'yellow' is called 'black', what is the colour of a clear sky?
 
 - **A.** Blue
-- **B.** Green
-- **C.** Yellow
+- **B.** Yellow
+- **C.** Green
 - **D.** Black
 
-**Answer: B — Green**
+**Answer: C — Green**
 **How to solve:** The real colour of a clear sky is blue. In the question's code, 'blue' is called 'green', so the answer is green. (First find the real thing, then apply the code.)
 
 ### Q4. If FRIEND is written as HTKGPF, how is CANDLE written in the same code?
 
-- **A.** ECPFNG
-- **B.** ECPGNF
-- **C.** EBPFNG
-- **D.** ECPFMG
+- **A.** ECPGNF
+- **B.** EBPFNG
+- **C.** ECPFMG
+- **D.** ECPFNG
 
-**Answer: A — ECPFNG**
+**Answer: D — ECPFNG**
 **How to solve:** Each letter of FRIEND moves +2: F→H, R→T, I→K, E→G, N→P, D→F. Apply +2 to CANDLE: C→E, A→C, N→P, D→F, L→N, E→G → ECPFNG.
 
 ---

@@ -8,7 +8,7 @@
     title: "Geography: India & the world in one map",
     subtitle: "Physical features, rivers, climate, soils, forests and the terms the channel flagged.",
     read: 12,
-    intro: "Geography questions are usually one-line: which state does the Tropic of Cancer pass through, which river is called Dakshin Ganga, which soil is best for cotton, which is the highest peak of the Andaman & Nicobar Islands. You do not need a detailed atlas for 5 January. Learn this India map plus the world superlatives and the channel's flagged terms.",
+    intro: "Geography questions are usually one-line: which state does the Tropic of Cancer pass through, which river is called Dakshin Ganga, which soil is best for cotton, which is the highest peak of the Andaman & Nicobar Islands. You do not need a detailed atlas for CBT-1. Learn this India map plus the world superlatives and the channel's flagged terms.",
     sections: [
       {
         h: "1 · India's location, size and neighbours",

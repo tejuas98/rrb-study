@@ -2,7 +2,7 @@
 
 > Parts, Articles, rights, Parliament and amendments — the channel's second favourite zone.
 
-**Subject:** General Awareness · **Chapter 3 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 13 min
+**Subject:** General Awareness · **Chapter 3 of 20** · **Sprint must-do (also in Full Prep)** · **Read time:** 13 min
 
 Polity is the most predictable part of GA: the same Articles and concepts come back in different words. Do not try to memorise the whole Constitution. Learn the parts and Article numbers below, understand how Parliament and the courts work, and practise the quiz.
 
@@ -177,11 +177,11 @@ Polity is the most predictable part of GA: the same Articles and concepts come b
 ### Q1. Which Article of the Constitution contains Fundamental Duties?
 
 - **A.** Article 32
-- **B.** Article 44
-- **C.** Article 51A
+- **B.** Article 51A
+- **C.** Article 44
 - **D.** Article 105
 
-**Answer: C — Article 51A**
+**Answer: B — Article 51A**
 **How to solve:** Fundamental Duties are in Part IVA, Article 51A — added by the 42nd Amendment (1976) on the Swaran Singh Committee's recommendation. There were originally 10 duties; the 86th Amendment (2002) added the 11th (education of children aged 6–14).
 
 ### Q2. Which Article protects the privileges of Members of Parliament?

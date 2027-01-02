@@ -157,7 +157,7 @@ Scores and journeys on Reddit are self-reported. GitHub projects are independent
 - Advice: NTPC has more current-affairs weight; add it to your preparation rather than relying only on SSC-style GS.
 - Keep one CA source and revise it repeatedly.
 
-**What to steal:** Every day, 20–30 minutes of current affairs. In the last 4 days, use the verified 2026 CA lesson and the monthly capsule.
+**What to steal:** Every day, 20–30 minutes of current affairs — one source and one monthly capsule, revised repeatedly.
 
 ### RRB NTPC 2026 exam pattern: CBT-1, CBT-2, qualifying marks
 
@@ -165,8 +165,8 @@ Scores and journeys on Reddit are self-reported. GitHub projects are independent
 
 > CBT-1 has 40 GA + 30 Maths + 30 Reasoning in 90 minutes. CBT-2 (120 Qs, 90 min) has 50 GA + 35 Maths + 35 Reasoning. Both have −1/3 negative marking.
 
-- CBT-1 is qualifying; its normalized score shortlists roughly 20× vacancies for CBT-2. So a strong CBT-1 helps your next stage.
-- CBT-2 is both screening and scoring — its marks enter the final merit list.
+- CBT-1 is screening in nature: its normalized score is used to shortlist candidates at 15 times the community-wise vacancies for CBT-2 (Para 13.2). A strong CBT-1 gets you to the next stage — that is all.
+- CBT-2 is the scoring stage: its normalized score decides the 1:1 shortlist for Document Verification and empanelment (Para 13.2.3). The CBT-1 score is not carried into the final merit.
 - Minimum qualifying: 40% General/EWS, 30% OBC/SC, 25% ST. Qualifying is not the same as the shortlisting cutoff.
 - For CEN 07/2026 UG, the typing skill test was dispensed with. Re-check the next CEN; rules can change.
 
@@ -217,10 +217,10 @@ Scores and journeys on Reddit are self-reported. GitHub projects are independent
 > Resource collections save search time, but collecting files is not studying. Pick one item and finish it.
 
 - Contains timelines, exam lists, notes and PDFs across many exams.
-- Large repositories are 100+ MB — not a 4-day resource and not something to scroll instead of solving questions.
-- Use it after this exam only when you need a specific book/notes source.
+- Large repositories are 100+ MB — use them only when you need a specific book or notes source, never as a substitute for solving questions.
+- Use it when you need a specific book or notes source.
 
-**What to steal:** After 5 Jan, pick at most one Maths, one Reasoning and one GA resource from the Library and close the rest.
+**What to steal:** Pick at most one Maths, one Reasoning and one GA resource from the Library and close the rest.
 
 ### Previous-year question compilation for government exams
 
@@ -249,7 +249,7 @@ Scores and journeys on Reddit are self-reported. GitHub projects are independent
 ## Official-notice caveats
 
 - CBT-1 pattern (100 Qs / 90 min, Maths 30, Reasoning 30, GA 40, +1 / −1⁄3) is taken from the CEN 07/2026 notice and its corrigenda. Re-verify in the official notice for your cycle.
-- CBT-2 pattern, qualifying marks and the typing skill test details come from coaching summaries (Adda247) and **must be verified with the official CEN 07/2026 notice**. CEN 07/2026 dispensed with the typing test for UG posts; that may change in the next notification.
+- CBT-2 pattern (120 questions in 90 minutes — GA 50, Maths 35, Reasoning 35), qualifying marks (UR/EWS 40%, OBC-NCL 30%, SC 30%, ST 25%) and the selection stages follow the CEN 07/2026 notice: CBT-1 → CBT-2 → Document Verification and Medical Examination, with the Computer-Based Typing Skill Test (CBTST) dispensed with for this notification. Re-verify in the official notice for your cycle.
 - Current affairs for 2027 and later are not pre-filled. Use the daily workflow above with a source you trust, and verify facts before memorising them.
 
 **See also:** [Full Prep Roadmap](RRB-NTPC-Full-Prep-Roadmap.md) · [Current Affairs 2026](RRB-NTPC-Current-Affairs-2026.md) · [All files](README.md)

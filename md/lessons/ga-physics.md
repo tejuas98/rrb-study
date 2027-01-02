@@ -2,7 +2,7 @@
 
 > Units, motion, light, electricity and the channel's exact science facts.
 
-**Subject:** General Awareness · **Chapter 6 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 11 min
+**Subject:** General Awareness · **Chapter 6 of 20** · **Sprint must-do (also in Full Prep)** · **Read time:** 11 min
 
 RRB science is not a physics degree. It asks definitions, units, formulas and everyday 'why' questions. This lesson gives you the minimum you must know, explains each formula in plain words, and ends with the channel-flagged facts (mirage, Ohm's law, R = ρL/A, Apsara) that are most likely to appear.
 
@@ -120,31 +120,31 @@ RRB science is not a physics degree. It asks definitions, units, formulas and ev
 ### Q1. Why does a mirage form on a hot road?
 
 - **A.** Reflection by clouds
-- **B.** Total internal reflection due to atmospheric refraction
-- **C.** Diffraction of light
-- **D.** Polarisation of light
+- **B.** Diffraction of light
+- **C.** Polarisation of light
+- **D.** Total internal reflection due to atmospheric refraction
 
-**Answer: B — Total internal reflection due to atmospheric refraction**
+**Answer: D — Total internal reflection due to atmospheric refraction**
 **How to solve:** On hot days, air near the ground becomes hotter and less dense, so its refractive index is lower. Light from the sky or distant objects bends more and more as it passes through these layers and undergoes total internal reflection, producing a virtual, inverted image of the sky — a mirage.
 
 ### Q2. What is the SI unit of force?
 
 - **A.** Joule
 - **B.** Watt
-- **C.** Newton
-- **D.** Pascal
+- **C.** Pascal
+- **D.** Newton
 
-**Answer: C — Newton**
+**Answer: D — Newton**
 **How to solve:** The SI unit of force is the newton (N), defined as the force that gives a 1 kg mass an acceleration of 1 m/s² (F = ma). Joule = energy; watt = power; pascal = pressure.
 
 ### Q3. Ohm's law is expressed as:
 
-- **A.** V = IR
-- **B.** P = VI
+- **A.** P = VI
+- **B.** V = IR
 - **C.** V = I/R
 - **D.** R = VI
 
-**Answer: A — V = IR**
+**Answer: B — V = IR**
 **How to solve:** Ohm's law: potential difference V = current I × resistance R, so V = IR. P = VI is the electric power formula. Resistance R = V/I, not I/R or VI.
 
 ### Q4. A wire is stretched so that its length is doubled and its radius is halved. Its resistance becomes:
@@ -159,12 +159,12 @@ RRB science is not a physics degree. It asks definitions, units, formulas and ev
 
 ### Q5. The speed of light is fastest in:
 
-- **A.** Vacuum
-- **B.** Water
-- **C.** Glass
-- **D.** Diamond
+- **A.** Water
+- **B.** Glass
+- **C.** Diamond
+- **D.** Vacuum
 
-**Answer: A — Vacuum**
+**Answer: D — Vacuum**
 **How to solve:** Light travels fastest in vacuum — about 3 × 10⁸ m/s (299,792,458 m/s). It slows down in denser media: refractive index n = c/v. That is why a pencil appears bent in water (refraction).
 
 ---

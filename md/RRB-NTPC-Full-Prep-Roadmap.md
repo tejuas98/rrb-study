@@ -1,6 +1,6 @@
 # RRB NTPC UG — Full Prep Roadmap (Next Attempt)
 
-**For the next NTPC UG cycle. The exact exam month is unknown, so this roadmap is built in phases from your current date; slide the final phases when the official CEN is released. The goal is not 'finish books' — it is score, speed and accuracy on a full-length exam.**
+**For your next NTPC UG attempt. The exact exam month is unknown, so this roadmap is built in flexible phases; stretch or compress them to suit your own start date and the official CEN when it is released. The goal is not 'finish books' — it is score, speed and accuracy on a full-length exam.**
 
 > Built for the next NTPC UG notification. Always re-check the pattern, dates and eligibility in the official CEN when it is released.
 
@@ -15,13 +15,13 @@
 
 ## Phases
 
-### 6–12 Jan 2027 — Phase 0 · Reset & diagnose
+### 7–10 days — Phase 0 · Reset & diagnose
 
 **Goal:** Close the exam chapter, restart your routine, and find your real starting level.
 
 **Focus:**
 
-- Take 2–3 days of genuine rest after 5 January — no guilt, no books.
+- Take 2–3 days of genuine rest before starting — no guilt, no books.
 - Take one baseline mock or the 30-Q self-test in this app. Record the score honestly.
 - Set up: one notebook per subject, an error log, a current-affairs notebook, and a fixed study place.
 - Pick one source per subject from the Library. Delete the rest of the PDF collection from your home screen.
@@ -32,7 +32,7 @@
 - [ ] Notebooks and folders set up
 - [ ] One source per subject chosen
 
-### 13 Jan – 31 Mar 2027 (11 weeks) — Phase 1 · Foundation from zero
+### Next 10–12 weeks — Phase 1 · Foundation from zero
 
 **Goal:** Build the basic language of Maths, Reasoning and GA. No timed pressure yet.
 
@@ -50,7 +50,7 @@
 - [ ] Core Reasoning topics completed
 - [ ] First static-GK pass completed
 
-### Apr – May 2027 (8 weeks) — Phase 2 · Build with PYQs
+### Next 8 weeks — Phase 2 · Build with PYQs
 
 **Goal:** Convert concepts into exam-style question recognition using previous-year questions.
 
@@ -68,7 +68,7 @@
 - [ ] 1 full mock per week started
 - [ ] Error log has at least 50 analysed entries
 
-### Jun – Jul 2027 (8 weeks) — Phase 3 · Speed & exam temperament
+### Next 8 weeks — Phase 3 · Speed & exam temperament
 
 **Goal:** Increase timed accuracy and learn which questions to skip under pressure.
 
@@ -86,7 +86,7 @@
 - [ ] Average time per section planned
 - [ ] 2 complete CA months revised
 
-### Aug – Sep 2027 (8 weeks) — Phase 4 · Exam mode
+### Next 8 weeks — Phase 4 · Exam mode
 
 **Goal:** Think only in exam questions. Close weak-but-high-yield gaps.
 

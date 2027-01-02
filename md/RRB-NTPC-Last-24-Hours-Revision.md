@@ -1,6 +1,6 @@
 # RRB NTPC — Last 24 Hours Revision Sheet
 
-**Use on 4 January evening and the morning of 5 January.** No new topics. Read only this sheet, your error log and your formula notes. Sleep early.
+**Use on the evening before the exam and on exam morning.** No new topics. Read only this sheet, your error log and your formula notes. Sleep early.
 
 ## Exam-day targets and rules
 
@@ -32,13 +32,13 @@
 ### Strategy
 
 #### Know the battlefield
-*Pattern, scoring, qualifying vs selection, and what to ignore for the next 4 days. · [Full lesson](lessons/exam-map.md) · 7 min*
+*Pattern, scoring, qualifying vs selection, and what to ignore when time is short. · [Full lesson](lessons/exam-map.md) · 7 min*
 
 - CBT-1: 100 Qs / 90 min — GA 40, Maths 30, Reasoning 30. +1 correct, −1/3 wrong, 0 skipped.
 - OBC qualifying: 30%. Shortlisting cutoff: higher. Aim 40–50+ marks, not 30.
 - Blind 1-in-4 guess = zero expected value. Attempt only if you know it or eliminate 2 options.
-- In 4 days: GA + easy Reasoning + direct Maths only. Skip hard topics without guilt.
-- CBT-2 (next stage): 120 Qs / 90 min — GA 50, Maths 35, Reasoning 35. CBT-1 score decides who reaches it.
+- When time is short: GA + easy Reasoning + direct Maths only. Skip hard topics without guilt.
+- CBT-2 (next stage): 120 Qs / 90 min — GA 50, Maths 35, Reasoning 35. CBT-1 normalized score only shortlists for CBT-2 (15× community-wise vacancies); CBT-2 normalized score decides DV and final empanelment.
 - Your target: 70–75% accuracy, not maximum attempts.
 
 #### The 3-pass exam method

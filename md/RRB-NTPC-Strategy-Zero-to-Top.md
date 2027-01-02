@@ -6,18 +6,18 @@
 
 ## Chapters in this book
 
-1. [Know the battlefield](lessons/exam-map.md) — Pattern, scoring, qualifying vs selection, and what to ignore for the next 4 days. **(Sprint must-do)**
+1. [Know the battlefield](lessons/exam-map.md) — Pattern, scoring, qualifying vs selection, and what to ignore when time is short. **(Sprint must-do)**
 2. [The 3-pass exam method](lessons/exam-strategy.md) — How to collect sure marks in 90 minutes without freezing or guessing. **(Sprint must-do)**
 
 ---
 
 # Chapter 1 · Know the battlefield
 
-> Pattern, scoring, qualifying vs selection, and what to ignore for the next 4 days.
+> Pattern, scoring, qualifying vs selection, and what to ignore when time is short.
 
 **Subject:** Strategy · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 7 min · **Chapter 1 of 2**
 
-You are starting from zero with four days left. That is not enough time to learn everything, but it is enough to learn where easy marks live and how to stop losing marks. This lesson is the map. Read it once now, and once again on 4 January.
+You are starting from zero with limited time. That is not enough to learn everything, but it is enough to learn where easy marks live and how to stop losing marks. This lesson is the map. Read it once now, and revisit it on the day before the exam.
 
 ## The paper in front of you
 
@@ -31,7 +31,7 @@ You are starting from zero with four days left. That is not enough time to learn
 
 **Marking:** +1 for a correct answer, −1/3 for a wrong answer, 0 for an unattempted question. There is **no sectional cutoff** in CBT-1 for NTPC; you only need the overall qualifying mark and a high enough total to be shortlisted for CBT-2.
 
-Pattern and rules are based on the CEN 07/2026 cycle as reported in October 2026. Always cross-check the official CEN and your admit card.
+Pattern and rules follow CEN 07/2026 and its corrigenda. Always cross-check the official CEN and your admit card.
 
 ## The one equation that changes your strategy
 
@@ -50,7 +50,7 @@ So a blind guess does not "give you a chance" — it adds risk without adding ex
 
 ## Qualifying is not selection
 
-Minimum qualifying marks are usually **40% for General/EWS, 30% for OBC/SC and 25% for ST**. For you (OBC), 30 marks keeps you eligible. But shortlisting for CBT-2 is based on the **normalized CBT-1 score**, roughly 20 times the number of vacancies. That cutoff is much higher than 30.
+Minimum qualifying marks are usually **40% for General/EWS, 30% for OBC/SC and 25% for ST**. For you (OBC), 30 marks keeps you eligible. But shortlisting for CBT-2 is based on the **normalized CBT-1 score**: candidates are called at **15 times the community-wise vacancies** (CEN 07/2026, Para 13.2). That cutoff is much higher than 30.
 
 Think in two targets:
 
@@ -59,9 +59,9 @@ Think in two targets:
 
 Your exact shortlisting cutoff depends on your zone, category, shift difficulty and vacancies. Nobody can promise a number. What you control is your accuracy and the number of sure questions you find.
 
-## What is high-yield in 4 days — and what to skip
+## What is high-yield when time is short — and what to skip
 
-| Subject | Do this now | Skip for 5 January |
+| Subject | Do this now | Skip for now |
 | --- | --- | --- |
 | **GA (40)** | Art & culture, history dates/names, polity articles, geography one-liners, economy basics, science one-liners, computer one-liners and the verified 2026 current-affairs sheet. Read them three times. | Current affairs before July 2026, deep ancient/medieval history, long economy chapters, memorising every national park or river. |
 | **Reasoning (30)** | Analogy, odd one out, number/letter series, coding–decoding, blood relations, directions, ranking, mathematical operations, syllogism, alphabet counting. | 5-person seating/scheduling puzzles, complex circular arrangements, deep calendar/clock, non-verbal rotations. |
@@ -78,13 +78,13 @@ You do not need to be good at everything. You need a portfolio of sure marks:
 - **Maths:** 10–16 attempts, target 7–10 correct. Direct formula questions only.
 - **Total:** about 48–68 attempts at 70–75% accuracy → roughly **32–42 marks**. If the GA sheet lands well, a little higher.
 
-Could the shortlisting cutoff be higher than 42? Yes. That is why 4 days of zero-base study is a long shot, not a guarantee. But this plan gives you the best possible shot from where you are today — and the Full Prep track in this app is designed to make next time completely different.
+Could the shortlisting cutoff be higher than 42? Yes. That is why a last-minute zero-base sprint is a long shot, not a guarantee. But this plan gives you the best possible shot from where you are today — and the Full Prep track in this app is designed to make next time completely different.
 
-## CBT-1 is qualifying, but it still matters
+## CBT-1 is screening, but it still matters
 
-Don't fall into the trap of thinking "only qualifying, so 30 is enough." The normalised CBT-1 score decides who gets called for CBT-2. Once you are in CBT-2, that score is the one that matters for final merit.
+Don't fall into the trap of thinking "only qualifying, so 30 is enough." The normalised CBT-1 score decides who gets called for CBT-2 — it is used only for that shortlisting, at 15 times the community-wise vacancies. After that, it is the **normalised CBT-2 score** that decides the 1:1 shortlist for Document Verification and final empanelment; the CBT-1 score is not carried into the final merit.
 
-For the next cycle (CBT-2 pattern from the same 2026 cycle): **120 questions in 90 minutes — General Awareness 50, Mathematics 35, Reasoning 35**, still +1 and −1/3. GA gets even bigger. The Full Prep track starts with CBT-1 foundations and keeps GA as a daily habit, so you are ready for both stages.
+CBT-2 (same cycle, CEN 07/2026): **120 questions in 90 minutes — General Awareness 50, Mathematics 35, Reasoning 35**, still +1 and −1/3, with qualifying marks of 40% (UR/EWS), 30% (OBC-NCL, SC) and 25% (ST). The normalised CBT-2 score decides the 1:1 shortlist for Document Verification and empanelment. GA gets even bigger. The Full Prep track starts with CBT-1 foundations and keeps GA as a daily habit, so you are ready for both stages.
 
 > 💡 **Bottom line for today:** the exam rewards calm, accurate attempts. Learn the easy stuff deeply, skip the hard stuff without ego, and never press an option you cannot justify.
 
@@ -93,8 +93,8 @@ For the next cycle (CBT-2 pattern from the same 2026 cycle): **120 questions in 
 - CBT-1: 100 Qs / 90 min — GA 40, Maths 30, Reasoning 30. +1 correct, −1/3 wrong, 0 skipped.
 - OBC qualifying: 30%. Shortlisting cutoff: higher. Aim 40–50+ marks, not 30.
 - Blind 1-in-4 guess = zero expected value. Attempt only if you know it or eliminate 2 options.
-- In 4 days: GA + easy Reasoning + direct Maths only. Skip hard topics without guilt.
-- CBT-2 (next stage): 120 Qs / 90 min — GA 50, Maths 35, Reasoning 35. CBT-1 score decides who reaches it.
+- When time is short: GA + easy Reasoning + direct Maths only. Skip hard topics without guilt.
+- CBT-2 (next stage): 120 Qs / 90 min — GA 50, Maths 35, Reasoning 35. CBT-1 normalized score only shortlists for CBT-2 (15× community-wise vacancies); CBT-2 normalized score decides DV and final empanelment.
 - Your target: 70–75% accuracy, not maximum attempts.
 
 ---
@@ -183,6 +183,6 @@ In the long run, the difference between 40 and 48 marks is often not knowledge �
 
 ---
 
-**You have finished the Strategy book.** Next book: [Mathematics — Zero to Top](RRB-NTPC-Maths-Zero-to-Top.md). For extra mixed practice use the [Question Bank](RRB-NTPC-Question-Bank-178.md) and [Flashcards](RRB-NTPC-Flashcards-195.md).
+**You have finished the Strategy book.** Next book: [Mathematics — Zero to Top](RRB-NTPC-Maths-Zero-to-Top.md). For extra mixed practice use the [Question Bank](RRB-NTPC-Question-Bank-312.md) and [Flashcards](RRB-NTPC-Flashcards-195.md).
 
 **Back to:** [All files & how to use](README.md)

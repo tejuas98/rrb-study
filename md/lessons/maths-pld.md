@@ -2,7 +2,7 @@
 
 > Cost price, selling price, marked price — and which one is the base.
 
-**Subject:** Maths · **Chapter 2 of 9** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
+**Subject:** Maths · **Chapter 2 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
 
 Profit and discount questions are formula questions once you identify the base. Profit/loss is calculated on cost price; discount is calculated on marked price. If you mix those two up, every answer goes wrong.
 
@@ -100,12 +100,12 @@ CP₁ = 990/1.1 = 900; CP₂ = 990/0.9 = 1100; total CP = 2000; total SP = 1980 
 
 ### Q2. A shopkeeper marks his goods 40% above cost price and allows a discount of 25%. What is his profit percent?
 
-- **A.** 5%
-- **B.** 10%
-- **C.** 15%
+- **A.** 10%
+- **B.** 15%
+- **C.** 5%
 - **D.** 20%
 
-**Answer: A — 5%**
+**Answer: C — 5%**
 **How to solve:** Let CP = 100, so MP = 140. After 25% discount, SP = 140 × 0.75 = 105. Profit = 105 − 100 = 5, so profit% = 5%.
 
 ### Q3. An article is bought for ₹400 and sold for ₹500. Find the profit percent.
@@ -120,12 +120,12 @@ CP₁ = 990/1.1 = 900; CP₂ = 990/0.9 = 1100; total CP = 2000; total SP = 1980 
 
 ### Q4. By selling an article at a loss of 10%, a man gets ₹450. At what price should he sell it to gain 10%?
 
-- **A.** ₹495
-- **B.** ₹500
-- **C.** ₹550
+- **A.** ₹550
+- **B.** ₹495
+- **C.** ₹500
 - **D.** ₹600
 
-**Answer: C — ₹550**
+**Answer: A — ₹550**
 **How to solve:** Selling price at 10% loss = 90% of CP = 450, so CP = 450 ÷ 0.9 = ₹500. For a 10% gain, SP = 500 × 1.10 = ₹550.
 
 ---

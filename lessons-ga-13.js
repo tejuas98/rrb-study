@@ -34,7 +34,7 @@
       },
       {
         h: "3 · The current-affairs system for the next attempt",
-        body: `<p>Current affairs is where most aspirants waste the most time: ten PDFs, five Telegram channels, zero recall. The fix is a small system, run daily, with a fixed source list and a revision cycle. This is the system to start after 5 January.</p>
+        body: `<p>Current affairs is where most aspirants waste the most time: ten PDFs, five Telegram channels, zero recall. The fix is a small system, run daily, with a fixed source list and a revision cycle. You can start this system straight away.</p>
 <ol>
 <li><strong>Choose one daily source (20–30 minutes).</strong> A newspaper's national/editorial page plus a monthly compilation is enough. Add one monthly magazine/capsule (any standard one) and one official PIB press-release scan for schemes and appointments. Do not add a second daily source unless the first is consistently finished.</li>
 <li><strong>Read with a question filter.</strong> For every news item, ask: <em>Could this become a one-line question?</em> If yes, extract a fact in one of six buckets — <strong>Awards &amp; honours, Sports, Summits &amp; visits, Defence &amp; exercises, Schemes &amp; appointments, Science &amp; space / Reports &amp; indices</strong>. Ignore political commentary and speculation unless it changes a fact.</li>

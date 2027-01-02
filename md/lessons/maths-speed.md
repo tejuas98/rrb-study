@@ -2,7 +2,7 @@
 
 > One formula, careful units, and relative speed.
 
-**Subject:** Maths · **Chapter 6 of 9** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
+**Subject:** Maths · **Chapter 6 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
 
 Speed = Distance / Time. That is the whole chapter. The only extra ideas are unit conversion (km/h to m/s), relative speed for trains, and upstream/downstream for boats.
 
@@ -82,12 +82,12 @@ Let boat speed in still water = u, stream speed = v.
 
 ### Q1. A car travels at a uniform speed of 90 km/h for 2.5 hours. What distance does it cover?
 
-- **A.** 200 km
-- **B.** 225 km
+- **A.** 225 km
+- **B.** 200 km
 - **C.** 250 km
 - **D.** 180 km
 
-**Answer: B — 225 km**
+**Answer: A — 225 km**
 **How to solve:** Distance = Speed × Time = 90 × 2.5 = 225 km. (2.5 hours = 2 hours 30 minutes; 90 × 2 = 180 and 90 × 0.5 = 45.)
 
 ### Q2. A train 150 m long crosses a pole in 15 seconds. What is its speed in km/h?
@@ -104,10 +104,10 @@ Let boat speed in still water = u, stream speed = v.
 
 - **A.** 20 seconds
 - **B.** 25 seconds
-- **C.** 30 seconds
-- **D.** 36 seconds
+- **C.** 36 seconds
+- **D.** 30 seconds
 
-**Answer: C — 30 seconds**
+**Answer: D — 30 seconds**
 **How to solve:** Speed = 54 × 5/18 = 15 m/s. To cross a platform, the train covers its own length + platform length = 200 + 250 = 450 m. Time = 450 ÷ 15 = 30 seconds.
 
 ### Q4. The speed of a boat in still water is 8 km/h and the speed of the stream is 2 km/h. How long will the boat take to travel 30 km downstream?

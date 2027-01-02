@@ -1,10 +1,10 @@
 # Full Prep: algebra, geometry, trigonometry & probability
 
-> The chapters to learn after 5 January — with the formulas you will reuse.
+> The extra chapters to master in Full Prep — with the formulas you will reuse.
 
-**Subject:** Maths · **Chapter 9 of 9** · **Full Prep only (not needed for 5 Jan)** · **Read time:** 11 min
+**Subject:** Maths · **Chapter 9 of 13** · **Full Prep** · **Read time:** 11 min
 
-Do not try to cram this lesson before 5 January. It is your map for the next cycle: the extra chapters that appear in NTPC Maths but were ruthlessly skipped in the 4-day sprint. Learn each one slowly in Full Prep Phase 1–2.
+This lesson maps the extra chapters that appear in NTPC Maths but are easy to skip when time is short. Learn each one slowly in Full Prep Phase 1–2 — no cramming.
 
 ## 1 · Algebra
 
@@ -88,8 +88,8 @@ Do not try to cram this lesson before 5 January. It is your map for the next cyc
 
 ---
 
-> **Chapter practice:** this full-prep extension has no dedicated bank questions yet. Finish the core chapters first, then use the [Question Bank](../RRB-NTPC-Question-Bank-178.md) for mixed practice.
+> **Chapter practice:** this full-prep extension has no dedicated bank questions yet. Finish the core chapters first, then use the [Question Bank](../RRB-NTPC-Question-Bank-312.md) for mixed practice.
 
 ---
 
-**Previous chapter:** [Mensuration, mean & easy DI](maths-mensuration.md) · **Next chapter:** [Analogy & odd one out](reason-analogy-odd.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../README.md)
+**Previous chapter:** [Mensuration, mean & easy DI](maths-mensuration.md) · **Next chapter:** [Decimals & fractions from zero](maths-decimals-fractions.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../README.md)

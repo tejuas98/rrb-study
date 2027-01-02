@@ -2,9 +2,9 @@
 
 > For Full Prep: draw slots, use definite clues first, eliminate.
 
-**Subject:** Reasoning · **Chapter 7 of 8** · **Full Prep only (not needed for 5 Jan)** · **Read time:** 9 min
+**Subject:** Reasoning · **Chapter 7 of 16** · **Full Prep** · **Read time:** 9 min
 
-In the 4-day sprint, long puzzles are a time trap: one 5-person puzzle can eat 5–8 minutes and give one mark. For Full Prep, though, puzzles are learnable and can become reliable marks. This lesson gives you the basic framework; build speed with daily practice later.
+When time is short, long puzzles are a time trap: one 5-person puzzle can eat 5–8 minutes and give one mark. For Full Prep, though, puzzles are learnable and can become reliable marks. This lesson gives you the basic framework; build speed with daily practice later.
 
 ## 1 · Linear seating
 
@@ -47,7 +47,7 @@ In a 90-minute paper, a 5-question puzzle set can be gold or a grave:
 - **Bad set:** many "either/or" possibilities. Skip; do one-line reasoning instead.
 - **Rule:** spend 45 seconds reading the clues. If you cannot place at least two items definitely, skip the set.
 
-> 💡 **Sprint plan (before 5 Jan):** skip this lesson if you have not finished the core reasoning lessons. **Full Prep plan:** from Phase 1–2, solve 2 easy puzzles per day, then 1 moderate set under a timer; always review the clue that cracked it.
+> 💡 **Sprint plan:** skip this lesson if you have not finished the core reasoning lessons. **Full Prep plan:** from Phase 1–2, solve 2 easy puzzles per day, then 1 moderate set under a timer; always review the clue that cracked it.
 
 ## Remember this
 
@@ -56,7 +56,7 @@ In a 90-minute paper, a 5-question puzzle set can be gold or a grave:
 - Scheduling: grid with rows/columns; use ticks and crosses.
 - Immediately before/after = adjacent. Two between = one slot between.
 - 45-second set test: if two items cannot be placed, skip the set.
-- Full Prep: 2 easy puzzles daily; do not learn puzzles in the last 4 days.
+- Full Prep: 2 easy puzzles daily; puzzles become reliable marks with steady practice.
 
 ---
 
@@ -67,11 +67,11 @@ In a 90-minute paper, a 5-question puzzle set can be gold or a grave:
 ### Q1. Five friends A, B, C, D and E sit in a straight row facing north. A sits at the extreme left. C sits second to the right of A. B sits immediately right of C. E sits at the extreme right. Who sits exactly in the middle?
 
 - **A.** B
-- **B.** C
-- **C.** D
-- **D.** A
+- **B.** D
+- **C.** A
+- **D.** C
 
-**Answer: B — C**
+**Answer: D — C**
 **How to solve:** Positions 1 to 5 from left: A at 1; C is second to the right of A → position 3; B is immediate right of C → position 4; E at 5; D takes the remaining position 2. Row: A, D, C, B, E. Middle (position 3) = C.
 
 ### Q2. A, B, C and D sit around a circular table facing the centre. A is opposite C and B is immediately to the right of A. Who is immediately to the left of C?
@@ -86,12 +86,12 @@ In a 90-minute paper, a 5-question puzzle set can be gold or a grave:
 
 ### Q3. Five persons M, N, O, P and Q sit in a row facing north. M sits in the middle. N sits second to the left of M. O sits at the extreme right. P sits immediately right of M. Who sits second to the right of N?
 
-- **A.** M
-- **B.** P
-- **C.** Q
-- **D.** O
+- **A.** P
+- **B.** Q
+- **C.** O
+- **D.** M
 
-**Answer: A — M**
+**Answer: D — M**
 **How to solve:** Positions 1–5: M = 3; N = second to the left of M = 1; O = 5; P = immediate right of M = 4; remaining Q = 2. Row: N, Q, M, P, O. Second to the right of N (position 1 + 2 = 3) is M.
 
 ---

@@ -2,7 +2,7 @@
 
 > The LCM method makes most of these one-minute questions.
 
-**Subject:** Maths · **Chapter 5 of 9** · **Sprint must-do (also in Full Prep)** · **Read time:** 7 min
+**Subject:** Maths · **Chapter 5 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 7 min
 
 Never add days to find how long two people take together — add their one-day work. The LCM method turns fractions into whole units and is far easier to calculate under exam pressure.
 
@@ -84,31 +84,31 @@ A filling pipe has positive work; a leaking/emptying pipe has negative work.
 ### Q2. A can do a work in 10 days and B in 15 days. They work together for 3 days. What fraction of the work is still left?
 
 - **A.** 1/3
-- **B.** 1/2
-- **C.** 2/5
-- **D.** 3/5
+- **B.** 2/5
+- **C.** 3/5
+- **D.** 1/2
 
-**Answer: B — 1/2**
+**Answer: D — 1/2**
 **How to solve:** A's one day = 1/10, B's = 1/15. Together = 1/10 + 1/15 = 3/30 + 2/30 = 5/30 = 1/6 per day. In 3 days they do 3 × 1/6 = 1/2. Work left = 1 − 1/2 = 1/2.
 
 ### Q3. If 5 men can complete a work in 12 days, how many days will 6 men take (working at the same rate)?
 
 - **A.** 9 days
-- **B.** 10 days
-- **C.** 11 days
-- **D.** 14 days
+- **B.** 11 days
+- **C.** 14 days
+- **D.** 10 days
 
-**Answer: B — 10 days**
+**Answer: D — 10 days**
 **How to solve:** Total work = 5 × 12 = 60 man-days. With 6 men, days = 60 ÷ 6 = 10 days. (More men → fewer days: inverse proportion.)
 
 ### Q4. Pipe A can fill a tank in 6 hours while pipe B can empty it in 9 hours. If both are opened together, how long will it take to fill the empty tank?
 
 - **A.** 12 hours
-- **B.** 15 hours
-- **C.** 18 hours
+- **B.** 18 hours
+- **C.** 15 hours
 - **D.** 20 hours
 
-**Answer: C — 18 hours**
+**Answer: B — 18 hours**
 **How to solve:** A's rate = +1/6 per hour; B's rate = −1/9 per hour (emptying). Net rate = 1/6 − 1/9 = 3/18 − 2/18 = 1/18 per hour. Time = 18 hours.
 
 ---

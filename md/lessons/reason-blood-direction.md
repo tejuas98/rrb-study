@@ -2,7 +2,7 @@
 
 > Draw a family tree. Draw an axis. Never solve these in your head.
 
-**Subject:** Reasoning · **Chapter 4 of 8** · **Sprint must-do (also in Full Prep)** · **Read time:** 9 min
+**Subject:** Reasoning · **Chapter 4 of 16** · **Sprint must-do (also in Full Prep)** · **Read time:** 9 min
 
 These two topics are diagram questions. If you try to hold the relationships or directions in your head, you will make a careless error. Draw once and the answer is obvious.
 
@@ -80,21 +80,21 @@ Fix North = up (+y), South = down (−y), East = right (+x), West = left (−x).
 ### Q1. Pointing to a photograph, a man said, 'She is the daughter of my grandfather's only son.' How is the girl in the photograph related to him?
 
 - **A.** Cousin
-- **B.** Sister
-- **C.** Niece
+- **B.** Niece
+- **C.** Sister
 - **D.** Aunt
 
-**Answer: B — Sister**
+**Answer: C — Sister**
 **How to solve:** Grandfather's only son = the man's father. The daughter of the man's father is his sister (or the man's own daughter? No — his father's daughter is his sister). So she is his sister.
 
 ### Q2. A is B's brother. C is B's mother. D is C's father. How is A related to D?
 
-- **A.** Grandson
-- **B.** Grandfather
-- **C.** Son
-- **D.** Nephew
+- **A.** Grandfather
+- **B.** Son
+- **C.** Nephew
+- **D.** Grandson
 
-**Answer: A — Grandson**
+**Answer: D — Grandson**
 **How to solve:** C is A's mother too (since A and B are siblings). D is C's father, so D is A's grandfather. A is male (B's brother), so A is D's grandson.
 
 ### Q3. If P + Q means 'P is the father of Q', P − Q means 'P is the mother of Q', P × Q means 'P is the brother of Q' and P ÷ Q means 'P is the sister of Q', which expression shows that A is the maternal uncle of B?
@@ -109,12 +109,12 @@ Fix North = up (+y), South = down (−y), East = right (+x), West = left (−x).
 
 ### Q4. A man walks 5 km north, turns right and walks 3 km, then turns right again and walks 5 km. How far and in which direction is he from the starting point?
 
-- **A.** 3 km east
-- **B.** 3 km west
+- **A.** 3 km west
+- **B.** 3 km east
 - **C.** 5 km north
 - **D.** 8 km east
 
-**Answer: A — 3 km east**
+**Answer: B — 3 km east**
 **How to solve:** Start (0,0). 5 km north → (0,5). Right turn = east, 3 km → (3,5). Right turn = south, 5 km → (3,0). He is 3 km east of the start.
 
 ### Q5. A person walks 10 m south, turns left and walks 6 m, then turns left again and walks 10 m. In which direction is he from the starting point?
@@ -129,12 +129,12 @@ Fix North = up (+y), South = down (−y), East = right (+x), West = left (−x).
 
 ### Q6. Sunita walks 4 km north, turns right and walks 3 km, then turns right again and walks 4 km. How far is she from the starting point?
 
-- **A.** 3 km
-- **B.** 4 km
+- **A.** 4 km
+- **B.** 3 km
 - **C.** 5 km
 - **D.** 7 km
 
-**Answer: A — 3 km**
+**Answer: B — 3 km**
 **How to solve:** Start (0,0) → north (0,4) → right (east) (3,4) → right (south) (3,0). She is 3 km from the start (3-4-5 triangle applies when you need the diagonal, but here she ends due east at 3 km).
 
 ---

@@ -2,7 +2,7 @@
 
 > Venn diagrams for logic; careful filtering for letter–symbol questions.
 
-**Subject:** Reasoning · **Chapter 6 of 8** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
+**Subject:** Reasoning · **Chapter 6 of 16** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
 
 Syllogism is about what must be true in every possible case, not what is likely. Alphabet and word-formation questions are punctuation marks: easy if you slow down and follow the exact instruction.
 
@@ -115,12 +115,12 @@ You may get a string like `7 R # 4 A M 2 @ K 9` and a condition such as "number 
 
 ### Q4. Which letter is 7th to the right of the 10th letter from the left in the English alphabet?
 
-- **A.** P
-- **B.** Q
+- **A.** Q
+- **B.** P
 - **C.** R
 - **D.** S
 
-**Answer: B — Q**
+**Answer: A — Q**
 **How to solve:** The 10th letter from the left is J (A=1 … J=10). Moving 7 places to the right: 10 + 7 = 17 → Q. (Shortcut: 'right' means add when both counts are from the left.)
 
 ### Q5. Which of the following words CANNOT be formed using the letters of the word 'ADMINISTRATION' (each letter only as many times as it appears)?

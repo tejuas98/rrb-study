@@ -2,7 +2,7 @@
 
 > Classical dances, folk arts, UNESCO tags and academies — learn the pairs.
 
-**Subject:** General Awareness · **Chapter 1 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 9 min
+**Subject:** General Awareness · **Chapter 1 of 20** · **Sprint must-do (also in Full Prep)** · **Read time:** 9 min
 
 Art and culture questions are pure memory, and the same names repeat: dance ↔ state, dance ↔ founder, item ↔ dance, folk art ↔ state. The Telegram channel review flagged art & culture as a favourite area. Learn the tables below and you should walk into the exam with 3–5 sure marks.
 
@@ -108,34 +108,34 @@ UNESCO's ICH list protects living traditions — songs, dances, festivals, craft
 
 ### Q1. Who founded Sattriya dance?
 
-- **A.** Siddhendra Yogi
-- **B.** Srimanta Sankardeva
+- **A.** Srimanta Sankardeva
+- **B.** Siddhendra Yogi
 - **C.** Kelucharan Mohapatra
 - **D.** Birju Maharaj
 
-**Answer: B — Srimanta Sankardeva**
+**Answer: A — Srimanta Sankardeva**
 **How to solve:** Sattriya was founded by the 15th-century saint-reformer Srimanta Sankardeva in the satras (monasteries) of Assam. It was recognised as a classical dance in 2000 — the 8th and latest addition to the classical list. Siddhendra Yogi is linked to Kuchipudi and Kelucharan Mohapatra to Odissi.
 
 ### Q2. Which dance uses Tarangam and Bhamakalapam?
 
 - **A.** Bharatanatyam
-- **B.** Kathakali
-- **C.** Kuchipudi
+- **B.** Kuchipudi
+- **C.** Kathakali
 - **D.** Manipuri
 
-**Answer: C — Kuchipudi**
+**Answer: B — Kuchipudi**
 **How to solve:** Tarangam is Kuchipudi's famous item where the dancer performs on the rim of a brass pot, often balancing a pot of water on the head. Bhamakalapam is a Kuchipudi dance-drama centred on Satyabhama. Kuchipudi comes from Andhra Pradesh and was systematised by Siddhendra Yogi.
 
 ### Q3. Which classical dance is associated with Tribhangi?
 
 - **A.** Kathak
-- **B.** Manipuri
-- **C.** Odissi
+- **B.** Odissi
+- **C.** Manipuri
 - **D.** Mohiniyattam
 
-**Answer: C — Odissi**
+**Answer: B — Odissi**
 **How to solve:** Tribhangi is the three-bend posture — bends at the head/neck, torso and knee — that gives Odissi its sculptural grace. Odissi belongs to Odisha; Kelucharan Mohapatra was its great exponent. Tribhanga (three bends) is also seen in Odissi temple sculpture.
 
 ---
 
-**Previous chapter:** [Full Prep: calendar, clock, Venn & non-verbal](reason-full-extra.md) · **Next chapter:** [History: ancient, medieval & modern India](ga-history.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)
+**Previous chapter:** [Interpretation of graphs & data](reason-graphs-di.md) · **Next chapter:** [History: ancient, medieval & modern India](ga-history.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)

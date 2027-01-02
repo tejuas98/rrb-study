@@ -8,7 +8,7 @@
     title: "Current Affairs 2026: the verified capsule",
     subtitle: "Nobel, awards, sports, summits, defence, films and the channel's high-probability list — all checked.",
     read: 14,
-    intro: "Current affairs is the most unpredictable part of GA, but the 2026 cycle has a clear set of big events: Nobel Prizes, major awards, sports championships, summits, military exercises and the channel's flagged 'probable topics'. Everything in the main tables below was cross-checked against Wikipedia or the channel's verified sheet on 1 January 2027. Read this lesson on Day 3 and again on the morning of Day 4.",
+    intro: "Current affairs is the most unpredictable part of GA, but the 2026 cycle has a clear set of big events: Nobel Prizes, major awards, sports championships, summits, military exercises and the channel's flagged 'probable topics'. Everything in the main tables below was cross-checked against Wikipedia or the channel's verified sheet on 1 January 2027. Read this lesson once, then revise the key tables the next morning.",
     sections: [
       {
         h: "1 · Nobel Prizes 2026 (memorise names + fields)",
@@ -88,7 +88,7 @@
       },
       {
         h: "5 · The 30-minute final revision list",
-        body: `<p>On the morning of 4 January and again on the morning of 5 January, read only this list aloud. Twelve lines, about 30 minutes total.</p>
+        body: `<p>Read this list aloud on the morning of the exam and again in your final revision. Twelve lines, about 30 minutes total.</p>
 <ol>
 <li><strong>Culture:</strong> Sattriya–Assam–Sankardeva; Kuchipudi–Andhra–Siddhendra Yogi (Bhamakalapam, Tarangam); Odissi–Odisha–Tribhangi–Kelucharan Mohapatra; Garba–Gujarat–UNESCO ICH 2023; Kathputli–Rajasthan.</li>
 <li><strong>History:</strong> Tripitaka–Pali; Prayag Prashasti–Harishena–Samudragupta; Fa-Hien–Chandragupta II; Tripartite struggle–Palas/Rashtrakutas/Gurjara-Pratiharas; Plassey–1757; Rowlatt–1919; Jallianwala–13 April 1919; Bhagat Singh &amp; Batukeshwar Dutt–8 April 1929.</li>
@@ -103,7 +103,7 @@
 <li><strong>Sports:</strong> India–Women's Cricket World Cup 2025 (maiden title, beat South Africa); India–Men's T20 World Cup 2026 (beat New Zealand by 96 runs); Spain–FIFA World Cup 2026 (beat Argentina 1–0, hosts USA-Canada-Mexico); Winter Olympics 2026–Milano Cortina (Norway top); Asian Games 2026–Aichi-Nagoya (China top); Vithya Ramraj–400 m hurdles bronze, 54.75 s national record, relay gold + silver; Olympics 2028–Los Angeles.</li>
 <li><strong>Summits &amp; defence:</strong> NATO 2026–Ankara; Yoga Day 2026–'Yoga for Healthy Ageing'–Red Road Kolkata; IMC 2026–Yashobhoomi, New Delhi; PRAGATI 2026–Umroi, Meghalaya, 13 nations; Mountain Guardian 2026–India &amp; UAE, Uttarakhand; TARA–DRDO-IAF glide kit.</li>
 </ol>
-<div class="callout"><strong>How to use this lesson without fooling yourself:</strong> current affairs answers are exact. If you do not remember the name, do not 'feel' an option is right — skip it unless you can eliminate two options. One certain current-affairs mark is worth three blind guesses. Revise the 30-minute list three times (today, 3 Jan, 4 Jan) instead of reading new PDFs.</div>`
+<div class="callout"><strong>How to use this lesson without fooling yourself:</strong> current affairs answers are exact. If you do not remember the name, do not 'feel' an option is right — skip it unless you can eliminate two options. One certain current-affairs mark is worth three blind guesses. Revise the 30-minute list three times on three different days instead of reading new PDFs.</div>`
       }
     ],
     takeaways: [

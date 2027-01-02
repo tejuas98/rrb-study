@@ -2,7 +2,7 @@
 
 > Two formulas for ranks; strict BODMAS after symbol substitution.
 
-**Subject:** Reasoning · **Chapter 5 of 8** · **Sprint must-do (also in Full Prep)** · **Read time:** 7 min
+**Subject:** Reasoning · **Chapter 5 of 16** · **Sprint must-do (also in Full Prep)** · **Read time:** 7 min
 
 Ranking questions are pure formula questions once you visualise the row. Mathematical operations questions are BODMAS questions in disguise — the only new step is replacing the symbols before solving.
 
@@ -76,42 +76,42 @@ These questions give an equation with a wrong sign and ask which interchange mak
 
 ### Q1. In a class of 40 students, Ravi is 12th from the top. What is his rank from the bottom?
 
-- **A.** 28th
-- **B.** 29th
+- **A.** 29th
+- **B.** 28th
 - **C.** 30th
 - **D.** 27th
 
-**Answer: B — 29th**
+**Answer: A — 29th**
 **How to solve:** Rank from bottom = Total − Rank from top + 1 = 40 − 12 + 1 = 29th.
 
 ### Q2. In a row of 35 children, A is 11th from the left end and B is 15th from the right end. How many children are sitting between A and B?
 
 - **A.** 8
-- **B.** 9
-- **C.** 10
-- **D.** 11
+- **B.** 10
+- **C.** 11
+- **D.** 9
 
-**Answer: B — 9**
+**Answer: D — 9**
 **How to solve:** B's position from the left = 35 − 15 + 1 = 21st. A is 11th. Children between them = 21 − 11 − 1 = 9.
 
 ### Q3. In a row of students, X is 7th from the left and Y is 9th from the right. If X and Y interchange their places, X becomes 15th from the left. How many students are there in the row?
 
 - **A.** 22
-- **B.** 23
-- **C.** 24
+- **B.** 24
+- **C.** 23
 - **D.** 25
 
-**Answer: B — 23**
+**Answer: C — 23**
 **How to solve:** After interchange, X occupies Y's old place, which is 15th from the left AND 9th from the right. Total = 15 + 9 − 1 = 23. (The '7th from left' detail is extra; it only helps locate X's original place.)
 
 ### Q4. If '+' means '×', '−' means '+', '×' means '÷' and '÷' means '−', then what is the value of 8 + 4 − 6 × 2 ÷ 3?
 
 - **A.** 28
 - **B.** 30
-- **C.** 32
-- **D.** 36
+- **C.** 36
+- **D.** 32
 
-**Answer: C — 32**
+**Answer: D — 32**
 **How to solve:** Replace the signs first: 8 × 4 + 6 ÷ 2 − 3. Now apply BODMAS: 6 ÷ 2 = 3. So 32 + 3 − 3 = 32.
 
 ### Q5. If '#' means '+', '@' means '−' and '$' means '×', what is the value of 12 # 6 @ 4 $ 3?

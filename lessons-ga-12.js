@@ -8,7 +8,7 @@
     title: "Full Prep: extended history, polity, economy & railways",
     subtitle: "The next layer after the sprint lessons — for the aspirant who wants 30+ in GA.",
     read: 16,
-    intro: "The sprint GA lessons give you the 70% that repeats. This Full Prep lesson adds the next 20%: administration under the great empires, British constitutional Acts, post-independence consolidation, constitutional bodies, deeper economy and railway institutions. Read it in Phase 1–2 of Full Prep and make one-page notes; do not try to cram it before 5 January.",
+    intro: "The sprint GA lessons give you the 70% that repeats. This Full Prep lesson adds the next 20%: administration under the great empires, British constitutional Acts, post-independence consolidation, constitutional bodies, deeper economy and railway institutions. Read it in Phase 1–2 of Full Prep and make one-page notes; do not try to cram it.",
     sections: [
       {
         h: "1 · Administration & economy in ancient and medieval India",

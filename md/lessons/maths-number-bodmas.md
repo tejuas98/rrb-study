@@ -2,7 +2,7 @@
 
 > The order of operations, divisibility shortcuts and calculation basics.
 
-**Subject:** Maths · **Chapter 7 of 9** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
+**Subject:** Maths · **Chapter 7 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
 
 You do not need advanced number theory. You need the order of operations, the divisibility tests, HCF/LCM, squares/cubes and a few identities. These make simplification questions quick and safe.
 
@@ -96,22 +96,22 @@ Also learn 11²=121, 12²=144, 13²=169, 14²=196, 15²=225, 16²=256, 17²=289,
 
 ### Q1. Simplify: 12 + 6 × 3 − 8 ÷ 4
 
-- **A.** 28
-- **B.** 30
-- **C.** 50
-- **D.** 46
+- **A.** 30
+- **B.** 50
+- **C.** 46
+- **D.** 28
 
-**Answer: A — 28**
+**Answer: D — 28**
 **How to solve:** Step 1 — Division and multiplication come before addition and subtraction: 6 × 3 = 18 and 8 ÷ 4 = 2. Step 2 — Rewrite: 12 + 18 − 2. Step 3 — Add and subtract left to right: 12 + 18 = 30, then 30 − 2 = 28. Trap: adding first (12 + 6 = 18) would wrongly give 18 × 3 = 54.
 
 ### Q2. Simplify: (48 ÷ 12) + (7 × 3) − 5
 
 - **A.** 18
-- **B.** 20
-- **C.** 24
-- **D.** 16
+- **B.** 24
+- **C.** 16
+- **D.** 20
 
-**Answer: B — 20**
+**Answer: D — 20**
 **How to solve:** Step 1 — Brackets first: 48 ÷ 12 = 4 and 7 × 3 = 21. Step 2 — Rewrite: 4 + 21 − 5. Step 3 — Left to right: 4 + 21 = 25, then 25 − 5 = 20.
 
 ### Q3. What is the HCF of 36 and 48?
@@ -127,41 +127,41 @@ Also learn 11²=121, 12²=144, 13²=169, 14²=196, 15²=225, 16²=256, 17²=289,
 ### Q4. What is the LCM of 12 and 18?
 
 - **A.** 24
-- **B.** 36
-- **C.** 48
-- **D.** 72
+- **B.** 48
+- **C.** 72
+- **D.** 36
 
-**Answer: B — 36**
+**Answer: D — 36**
 **How to solve:** 12 = 2² × 3, 18 = 2 × 3². LCM takes the highest power of each prime: 2² × 3² = 4 × 9 = 36.
 
 ### Q5. Simplify: 8 + 4 × (6 − 2) ÷ 2
 
 - **A.** 24
-- **B.** 16
-- **C.** 12
-- **D.** 20
+- **B.** 12
+- **C.** 20
+- **D.** 16
 
-**Answer: B — 16**
+**Answer: D — 16**
 **How to solve:** Step 1 — Brackets first: 6 − 2 = 4, so the question becomes 8 + 4 × 4 ÷ 2. Step 2 — Multiplication and division have equal priority, so go left to right: 4 × 4 = 16, then 16 ÷ 2 = 8. Step 3 — Addition: 8 + 8 = 16. Trap: adding 8 + 4 first gives 24, which is wrong.
 
 ### Q6. Simplify: 36 ÷ 6 × 2 + 5 − 3
 
-- **A.** 5
-- **B.** 17
-- **C.** 14
+- **A.** 14
+- **B.** 5
+- **C.** 17
 - **D.** 12
 
-**Answer: C — 14**
+**Answer: A — 14**
 **How to solve:** Step 1 — Division and multiplication go left to right, in the order written: 36 ÷ 6 = 6, then 6 × 2 = 12. Step 2 — Now add and subtract left to right: 12 + 5 = 17, then 17 − 3 = 14. Trap: doing 6 × 2 first gives 36 ÷ 12 = 3 → 3 + 5 − 3 = 5, which is wrong.
 
 ### Q7. Simplify: 12 ÷ 3 + 2 × (5 − 1)²
 
-- **A.** 20
-- **B.** 96
-- **C.** 40
-- **D.** 36
+- **A.** 36
+- **B.** 20
+- **C.** 96
+- **D.** 40
 
-**Answer: D — 36**
+**Answer: A — 36**
 **How to solve:** Step 1 — Bracket first: 5 − 1 = 4. Step 2 — Order (power): 4² = 16. Step 3 — Division and multiplication before addition: 12 ÷ 3 = 4 and 2 × 16 = 32. Step 4 — Add: 4 + 32 = 36. Trap: 4² is 4 × 4 = 16, not 4 × 2 = 8.
 
 ### Q8. Simplify: 0.25 × 0.4 + 0.75 × 0.4
@@ -177,21 +177,21 @@ Also learn 11²=121, 12²=144, 13²=169, 14²=196, 15²=225, 16²=256, 17²=289,
 ### Q9. Simplify: 1/4 of 60 + 3 × 8
 
 - **A.** 21
-- **B.** 39
-- **C.** 30
+- **B.** 30
+- **C.** 39
 - **D.** 42
 
-**Answer: B — 39**
+**Answer: C — 39**
 **How to solve:** Step 1 — 'Of' means multiply and is done before ÷, ×, +, −: 1/4 of 60 = 60 ÷ 4 = 15. Step 2 — Multiplication: 3 × 8 = 24. Step 3 — Add: 15 + 24 = 39. Trap: 21 comes from taking 1/4 of (60 + 24) = 84, which ignores the BODMAS order.
 
 ### Q10. Evaluate: 87² − 13²
 
-- **A.** 7300
-- **B.** 7500
-- **C.** 6400
-- **D.** 7400
+- **A.** 7400
+- **B.** 7300
+- **C.** 7500
+- **D.** 6400
 
-**Answer: D — 7400**
+**Answer: A — 7400**
 **How to solve:** Step 1 — Use the identity a² − b² = (a − b)(a + b) with a = 87 and b = 13. Step 2 — a − b = 74 and a + b = 100. Step 3 — Multiply: 74 × 100 = 7400. The identity turns two big squares into one easy multiplication.
 
 ---

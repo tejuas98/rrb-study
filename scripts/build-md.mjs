@@ -243,7 +243,7 @@ const orderedAll = ORDER.reduce((acc, sub) => acc.concat(LESSONS.filter((l) => l
 const LESSON_BY_ID = Object.fromEntries(LESSONS.map((l) => [l.id, l]));
 const lessonFile = (id) => path.join('lessons', id + '.md');
 const lessonLink = (fromRel, id) => rel(path.join(OUT, fromRel), path.join(OUT, lessonFile(id)));
-const trackText = (l) => l.mustSprint ? 'Sprint must-do (also in Full Prep)' : 'Full Prep only (not needed for 5 Jan)';
+const trackText = (l) => l.mustSprint ? 'Sprint must-do (also in Full Prep)' : 'Full Prep';
 const SUBJECT_BOOK = {
   Strategy: 'RRB-NTPC-Strategy-Zero-to-Top.md',
   Maths: 'RRB-NTPC-Maths-Zero-to-Top.md',
@@ -388,10 +388,10 @@ const TASK_RESOURCE_LINKS = {
 };
 function writeSprintPlaybook() {
   let out = '# RRB NTPC CBT-1 — 4-Day Sprint Playbook\n\n';
-  out += '**Days:** Friday 1 January – Monday 4 January 2027 · **Exam:** Tuesday 5 January 2027 (CBT-1, CEN 07/2026) · **Pattern:** 100 questions / 90 minutes · +1 correct, −1⁄3 wrong, 0 skipped · Maths 30, Reasoning 30, General Awareness 40.\n\n';
-  out += '> **Honest reality check.** Four days cannot cover the whole syllabus and no plan can guarantee selection. This sprint targets roughly **32–42 marks from 48–68 accurate attempts** — enough to give you a real shot, not a promise. Cutoffs depend on vacancies, competition and normalisation. After 5 January, switch to the [Full Prep Roadmap](RRB-NTPC-Full-Prep-Roadmap.md) for the next attempt.\n\n';
+  out += '**Format:** Four-day sprint · **Exam:** CBT-1 (CEN 07/2026) · **Pattern:** 100 questions / 90 minutes · +1 correct, −1⁄3 wrong, 0 skipped · Maths 30, Reasoning 30, General Awareness 40.\n\n';
+  out += '> **Honest reality check.** Four days cannot cover the whole syllabus and no plan can guarantee selection. This sprint targets roughly **32–42 marks from 48–68 accurate attempts** — enough to give you a real shot, not a promise. Cutoffs depend on vacancies, competition and normalisation. After the exam, switch to the [Full Prep Roadmap](RRB-NTPC-Full-Prep-Roadmap.md) for your next attempt.\n\n';
   out += '## The rule that decides your score\n\n';
-  out += '- **Attempt only what you can justify.** A blind 1-in-4 guess has expected value zero and adds variance you cannot afford.\n- **If you can eliminate two options, a calculated guess becomes positive** — then it is allowed.\n- **Order in the paper:** General Awareness → Reasoning → Mathematics. GA needs no calculation and Maths gets your freshest remaining time.\n- **Two passes.** Pass 1: collect every sure mark and every 2-option elimination. Pass 2: return only to flagged questions where you can make progress. Never spend more than 90 seconds on one question on the first pass.\n- If Reasoning looks easier than Maths on your paper, swap those two blocks. Keep GA first.\n- Start the app with **Sprint · 5 Jan** selected; every task below has a checkbox in the app and a lesson link here.\n\n';
+  out += '- **Attempt only what you can justify.** A blind 1-in-4 guess has expected value zero and adds variance you cannot afford.\n- **If you can eliminate two options, a calculated guess becomes positive** — then it is allowed.\n- **Order in the paper:** General Awareness → Reasoning → Mathematics. GA needs no calculation and Maths gets your freshest remaining time.\n- **Two passes.** Pass 1: collect every sure mark and every 2-option elimination. Pass 2: return only to flagged questions where you can make progress. Never spend more than 90 seconds on one question on the first pass.\n- If Reasoning looks easier than Maths on your paper, swap those two blocks. Keep GA first.\n- Start the app with the **Sprint** track selected; every task below has a checkbox in the app and a lesson link here.\n\n';
   out += '## Day-by-day plan\n\n';
   for (const d of SPRINT.days) {
     out += '### ' + t(d.title) + '\n\n**' + d.label + '**\n\n*Focus:* ' + t(d.focus) + '\n\n';
@@ -502,7 +502,7 @@ function writeTopperPlaybook() {
     out += '\n**What to steal:** ' + t(s.steal) + '\n\n';
   });
   out += '## Official-notice caveats\n\n';
-  out += '- CBT-1 pattern (100 Qs / 90 min, Maths 30, Reasoning 30, GA 40, +1 / −1⁄3) is taken from the CEN 07/2026 notice and its corrigenda. Re-verify in the official notice for your cycle.\n- CBT-2 pattern, qualifying marks and the typing skill test details come from coaching summaries (Adda247) and **must be verified with the official CEN 07/2026 notice**. CEN 07/2026 dispensed with the typing test for UG posts; that may change in the next notification.\n- Current affairs for 2027 and later are not pre-filled. Use the daily workflow above with a source you trust, and verify facts before memorising them.\n\n';
+  out += '- CBT-1 pattern (100 Qs / 90 min, Maths 30, Reasoning 30, GA 40, +1 / −1⁄3) is taken from the CEN 07/2026 notice and its corrigenda. Re-verify in the official notice for your cycle.\n- CBT-2 pattern (120 questions in 90 minutes — GA 50, Maths 35, Reasoning 35), qualifying marks (UR/EWS 40%, OBC-NCL 30%, SC 30%, ST 25%) and the selection stages follow the CEN 07/2026 notice: CBT-1 → CBT-2 → Document Verification and Medical Examination, with the Computer-Based Typing Skill Test (CBTST) dispensed with for this notification. Re-verify in the official notice for your cycle.\n- Current affairs for 2027 and later are not pre-filled. Use the daily workflow above with a source you trust, and verify facts before memorising them.\n\n';
   out += '**See also:** [Full Prep Roadmap](RRB-NTPC-Full-Prep-Roadmap.md) · [Current Affairs 2026](RRB-NTPC-Current-Affairs-2026.md) · [All files](README.md)\n';
   writeDoc('RRB-NTPC-Topper-Playbook.md', out);
   return 'RRB-NTPC-Topper-Playbook.md';
@@ -574,7 +574,7 @@ function writeCurrentAffairs() {
   const caCards = CARDS.filter((c) => c.subject === 'GA' && c.topic === 'Current Affairs 2026');
   const caName = 'RRB-NTPC-Current-Affairs-2026.md';
   let out = '# RRB NTPC — Current Affairs 2026: Verified Capsule & Practice\n\n';
-  out += '> **Scope:** facts from 2026 that were cross-checked against reliable sources. Current affairs for 2027 and beyond cannot be pre-filled — keep a 20-minute daily habit and verify facts before memorising. For the 5 January 2027 exam, revise the last 8–10 months and stop collecting new sources in the final week.\n\n';
+  out += '> **Scope:** facts from 2026 that were cross-checked against reliable sources. Current affairs for 2027 and beyond cannot be pre-filled — keep a 20-minute daily habit and verify facts before memorising. For the exam, revise the last 8–10 months of current affairs and stop collecting new sources in the final week.\n\n';
   if (l) {
     out += lessonCore(l, { heading: 'Current Affairs 2026 — the verified capsule' }) + '\n\n---\n\n';
   }
@@ -600,7 +600,7 @@ function writeCurrentAffairs() {
 function writeLast24() {
   const must = orderedAll.filter((l) => l.mustSprint);
   let out = '# RRB NTPC — Last 24 Hours Revision Sheet\n\n';
-  out += '**Use on 4 January evening and the morning of 5 January.** No new topics. Read only this sheet, your error log and your formula notes. Sleep early.\n\n';
+  out += '**Use on the evening before the exam and on exam morning.** No new topics. Read only this sheet, your error log and your formula notes. Sleep early.\n\n';
   out += '## Exam-day targets and rules\n\n';
   out += '| Window | Section | Plan |\n| --- | --- | --- |\n';
   for (const b of SPRINT.examDay.blocks) out += '| ' + b.window + ' | ' + t(b.section) + ' | ' + t(b.plan).replace(/\|/g, '\\|') + ' |\n';
@@ -634,7 +634,7 @@ function writeReadme(files) {
   };
   const subjCount = (sub) => orderedAll.filter((l) => l.subject === sub).length;
   let out = '# Railway Prep — Markdown Library & Complete Course\n\n';
-  out += '**RRB NTPC UG CBT-1 (CEN 07/2026) · exam Tuesday 5 January 2027 · plus a complete system to top the next attempt.**\n\n';
+  out += '**RRB NTPC UG CBT-1 (CEN 07/2026) · the complete zero-base course, plus a system to top your attempt.**\n\n';
   out += 'Every chapter in this folder is a self-contained lesson: zero-base explanation → worked examples → memory tricks → **Remember this** → **Chapter practice** (questions only from that chapter) → **Answer + How to solve** in step-by-step detail → link to the next chapter. You can learn everything from these Markdown files alone; the website is optional.\n\n';
   out += '## The one path to follow — zero to top (everything in Markdown)\n\n';
   out += '| Step | Open this | What to do |\n| --- | --- | --- |\n';
@@ -647,13 +647,13 @@ function writeReadme(files) {
   out += '**New here?** Read the [Strategy book](RRB-NTPC-Strategy-Zero-to-Top.md), then open the first Maths chapter: [Percentage from zero](lessons/maths-percentage.md).\n\n';
   out += '### How every chapter works\n\n';
   out += '1. **Concept from zero** — no prior knowledge assumed; every term is explained.\n2. **Worked examples** — each step shown, not just the final answer.\n3. **Formula boxes, memory hooks and traps** — what to remember and the mistake to avoid.\n4. **Remember this** — the chapter distilled into a few lines for revision.\n5. **Chapter practice** — ' + (QUIZ.length ? 'questions from that chapter only. Attempt each one first, then read **Answer** and **How to solve** (written step by step).' : 'questions with worked solutions.') + '\n6. **Navigation** — standalone chapter files end with **Previous chapter · Next chapter · Subject book** so the flow never breaks.\n\n';
-  out += '## Exam is on 5 January 2027 — the 4-day sprint\n\n';
+  out += '## Short on time? The sprint track\n\n';
   out += '| If you want to… | Open |\n| --- | --- |\n';
-  out += '| Follow the day-by-day plan for 1–4 January | [4-Day Sprint Playbook](RRB-NTPC-4-Day-Sprint-Playbook.md) |\n';
-  out += '| Revise on 4 January night / exam morning | [Last 24 Hours Revision Sheet](RRB-NTPC-Last-24-Hours-Revision.md) |\n';
+  out += '| Follow the day-by-day 4-day sprint plan | [4-Day Sprint Playbook](RRB-NTPC-4-Day-Sprint-Playbook.md) |\n';
+  out += '| Revise in the last 24 hours and on exam morning | [Last 24 Hours Revision Sheet](RRB-NTPC-Last-24-Hours-Revision.md) |\n';
   out += '| Revise only 2026 current affairs | [Current Affairs 2026](RRB-NTPC-Current-Affairs-2026.md) |\n\n';
   out += '**Marking:** CBT-1 is 100 questions in 90 minutes — Maths 30, Reasoning 30, General Awareness 40 — with +1 for correct, −1⁄3 for wrong and 0 for skipped. **Sprint target:** roughly **32–42 marks from 48–68 accurate attempts** (a pacing guide, not a guarantee). Attempt order: GA → Reasoning → Maths. A blind 1-in-4 guess has zero expected value; eliminate two options first.\n\n';
-  out += '> **Honesty first:** four days from zero cannot cover the whole syllabus and nothing here can promise selection. For the 5 January exam, use the Sprint Playbook and the must-do chapters. To top the next attempt, follow the six-step path above from day one. Always verify the pattern, dates, CBT-2 rules and typing-test details with the official RRB CEN notice and your admit card.\n\n';
+  out += '> **Honesty first:** a four-day sprint from zero cannot cover the whole syllabus and nothing here can promise selection. If your exam is close, use the Sprint Playbook and the must-do chapters. For complete preparation, follow the six-step path above from day one. Always verify the pattern, dates, CBT-2 rules and skill-test details with the official RRB CEN notice and your admit card.\n\n';
 
   out += '## Optional: the phone app\n\n';
   out += 'The app is in the folder one level up (`rrb-study/index.html`) and at **https://railway-prep.hackathon-hub.workers.dev**. It is a **mobile-first offline PWA** with five bottom tabs: **Today** (daily plan and streak), **Learn** (' + counts.lessons + ' lessons), **Practice** (Quick Practice, Chapter-wise practice, Sectional Tests, Full Mock 100 Qs / 90 min, Fix your mistakes), **Cards** (' + counts.cards + ' flashcards with spaced review) and **Plan** (schedule, exam day, syllabus tracker, mocks, library, research).\n\n';
@@ -687,7 +687,7 @@ function writeReadme(files) {
 const summary = [];
 const nLessons = writeLessons();
 summary.push({ title: '4-Day Sprint Playbook', file: writeSprintPlaybook(), desc: 'Day-by-day schedule, exam-day 90-minute plan, attempt targets and all must-do lesson links.' });
-summary.push({ title: 'Last 24 Hours Revision Sheet', file: writeLast24(), desc: 'Every must-do lesson distilled to its takeaways plus exam-day rules — read on 4 January night.' });
+summary.push({ title: 'Last 24 Hours Revision Sheet', file: writeLast24(), desc: 'Every must-do lesson distilled to its takeaways plus exam-day rules — read on the night before the exam.' });
 summary.push({ title: 'Mathematics — Zero to Top', file: writeSubjectCompilation('Maths'), desc: 'All Maths chapters in one file, each followed by chapter practice with step-by-step solutions.' });
 summary.push({ title: 'Reasoning — Zero to Top', file: writeSubjectCompilation('Reasoning'), desc: 'All Reasoning chapters in one file, each followed by chapter practice with step-by-step solutions.' });
 summary.push({ title: 'General Awareness — Zero to Top', file: writeSubjectCompilation('GA'), desc: 'All GA chapters in one file, each followed by chapter practice with step-by-step solutions.' });
