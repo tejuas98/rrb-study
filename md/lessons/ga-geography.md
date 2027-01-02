@@ -270,4 +270,4 @@ India is divided into six major physiographic units:
 
 ---
 
-**Previous chapter:** [Indian polity & Constitution](ga-polity.md) · **Next chapter:** [Economy: money, banks, budget & taxes](ga-economy.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Indian polity & Constitution](ga-polity.md) · **Next chapter:** [Economy: money, banks, budget & taxes](ga-economy.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

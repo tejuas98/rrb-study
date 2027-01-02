@@ -488,4 +488,4 @@ Read this list aloud on the morning of the exam and again in your final revision
 
 ---
 
-**See also:** [General Awareness compilation](RRB-NTPC-General-Awareness-Zero-to-Top.md) · [Question Bank](RRB-NTPC-Question-Bank-312.md) · [All files](../README.md)
+**See also:** [General Awareness — Zero to Top](RRB-NTPC-General-Awareness-Zero-to-Top.md) · [Question Bank](RRB-NTPC-Question-Bank-312.md) · [All files](../README.md)

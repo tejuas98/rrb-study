@@ -247,4 +247,4 @@ Modern Indian writing covers the 19th and 20th centuries: the national awakening
 
 ---
 
-**Previous chapter:** [Environment, science–tech & the current-affairs system](ga-full-environment-tech.md) · **Next chapter:** [Monuments & places from zero](ga-monuments.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Environment, science–tech & the current-affairs system](ga-full-environment-tech.md) · **Next chapter:** [Monuments & places from zero](ga-monuments.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

@@ -116,4 +116,4 @@ The core GA chapters give you the 70% that repeats. This chapter adds the next 2
 
 ---
 
-**Previous chapter:** [Current Affairs 2026: the verified capsule](ga-current-affairs.md) · **Next chapter:** [Environment, science–tech & the current-affairs system](ga-full-environment-tech.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Current Affairs 2026: the verified capsule](ga-current-affairs.md) · **Next chapter:** [Environment, science–tech & the current-affairs system](ga-full-environment-tech.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

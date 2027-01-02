@@ -213,4 +213,4 @@ Also learn 11²=121, 12²=144, 13²=169, 14²=196, 15²=225, 16²=256, 17²=289,
 
 ---
 
-**Previous chapter:** [Speed, time, distance — trains & boats](maths-speed.md) · **Next chapter:** [Mensuration, mean & easy DI](maths-mensuration.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Speed, time, distance — trains & boats](maths-speed.md) · **Next chapter:** [Mensuration, mean & easy DI](maths-mensuration.md) · **Subject index:** [Mathematics — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

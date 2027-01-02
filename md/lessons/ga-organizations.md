@@ -415,4 +415,4 @@ Because this is a railway recruitment exam, the **railway organisations and thei
 
 ---
 
-**Previous chapter:** [Great personalities & awards from zero](ga-personalities.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Great personalities & awards from zero](ga-personalities.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

@@ -273,4 +273,4 @@ In an exam question, the same quantity may be given as a fraction in one line an
 
 ---
 
-**Previous chapter:** [Algebra, geometry, trigonometry & probability](maths-full-extra.md) · **Next chapter:** [Elementary algebra from zero](maths-algebra.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Algebra, geometry, trigonometry & probability](maths-full-extra.md) · **Next chapter:** [Elementary algebra from zero](maths-algebra.md) · **Subject index:** [Mathematics — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

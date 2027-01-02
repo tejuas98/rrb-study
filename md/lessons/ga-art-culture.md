@@ -147,4 +147,4 @@ UNESCO's ICH list protects living traditions — songs, dances, festivals, craft
 
 ---
 
-**Previous chapter:** [Interpretation of graphs & data](reason-graphs-di.md) · **Next chapter:** [History: ancient, medieval & modern India](ga-history.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Interpretation of graphs & data](reason-graphs-di.md) · **Next chapter:** [History: ancient, medieval & modern India](ga-history.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

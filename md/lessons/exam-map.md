@@ -96,4 +96,4 @@ CBT-2 (same cycle, CEN 07/2026): **120 questions in 90 minutes — General Aware
 
 ---
 
-**Next chapter:** [The 3-pass exam method](exam-strategy.md) · **Subject book:** [Strategy — Zero to Top](../RRB-NTPC-Strategy-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Next chapter:** [The 3-pass exam method](exam-strategy.md) · **Subject index:** [Strategy — Zero to Top](../RRB-NTPC-Strategy-Zero-to-Top.md) · [All files & how to use](../../README.md)

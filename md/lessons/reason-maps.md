@@ -228,4 +228,4 @@ Map questions often describe symbols in words, for example: "On a map, a red cro
 
 ---
 
-**Previous chapter:** [Decision making from zero](reason-decision-making.md) · **Next chapter:** [Interpretation of graphs & data](reason-graphs-di.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Decision making from zero](reason-decision-making.md) · **Next chapter:** [Interpretation of graphs & data](reason-graphs-di.md) · **Subject index:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

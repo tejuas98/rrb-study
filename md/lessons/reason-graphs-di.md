@@ -253,4 +253,4 @@ Check: 120 + 90 + 60 + 45 + 45 = 360° ✓
 
 ---
 
-**Previous chapter:** [Maps: directions, scale & routes](reason-maps.md) · **Next chapter:** [Art & culture: the easiest GA marks](ga-art-culture.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Maps: directions, scale & routes](reason-maps.md) · **Next chapter:** [Art & culture: the easiest GA marks](ga-art-culture.md) · **Subject index:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

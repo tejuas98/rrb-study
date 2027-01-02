@@ -103,4 +103,4 @@ This lesson maps the extension chapters that appear in NTPC Maths. Learn each on
 
 ---
 
-**Previous chapter:** [Mensuration, mean & easy DI](maths-mensuration.md) · **Next chapter:** [Decimals & fractions from zero](maths-decimals-fractions.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Mensuration, mean & easy DI](maths-mensuration.md) · **Next chapter:** [Decimals & fractions from zero](maths-decimals-fractions.md) · **Subject index:** [Mathematics — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

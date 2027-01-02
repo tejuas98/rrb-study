@@ -105,4 +105,4 @@ In a 90-minute paper, a 5-question puzzle set can be gold or a grave:
 
 ---
 
-**Previous chapter:** [Syllogism, alphabet & word formation](reason-syllogism-alphabet.md) · **Next chapter:** [Calendar, clock, Venn & non-verbal](reason-full-extra.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Syllogism, alphabet & word formation](reason-syllogism-alphabet.md) · **Next chapter:** [Calendar, clock, Venn & non-verbal](reason-full-extra.md) · **Subject index:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

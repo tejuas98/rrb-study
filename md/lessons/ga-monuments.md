@@ -297,4 +297,4 @@ Monuments and places questions ask two things: which dynasty or ruler built a fa
 
 ---
 
-**Previous chapter:** [Indian literature from zero](ga-literature.md) · **Next chapter:** [World & social–economic geography from zero](ga-world-geography.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Indian literature from zero](ga-literature.md) · **Next chapter:** [World & social–economic geography from zero](ga-world-geography.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

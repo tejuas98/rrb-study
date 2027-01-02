@@ -229,4 +229,4 @@ Learn these connector groups — they are the signposts of every jumbled paragra
 
 ---
 
-**Previous chapter:** [Analytical reasoning from zero](reason-analytical.md) · **Next chapter:** [Data sufficiency from zero](reason-data-sufficiency.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Analytical reasoning from zero](reason-analytical.md) · **Next chapter:** [Data sufficiency from zero](reason-data-sufficiency.md) · **Subject index:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

@@ -209,4 +209,4 @@ For each proposed action, ask:
 
 ---
 
-**Previous chapter:** [Statement & conclusion from zero](reason-statement-conclusion.md) · **Next chapter:** [Decision making from zero](reason-decision-making.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Statement & conclusion from zero](reason-statement-conclusion.md) · **Next chapter:** [Decision making from zero](reason-decision-making.md) · **Subject index:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

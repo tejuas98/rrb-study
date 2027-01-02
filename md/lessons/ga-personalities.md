@@ -310,4 +310,4 @@ Sports personality questions ask **who + sport + award or first**. The awards la
 
 ---
 
-**Previous chapter:** [Transport systems from zero](ga-transport.md) · **Next chapter:** [Organisations & institutions from zero](ga-organizations.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Transport systems from zero](ga-transport.md) · **Next chapter:** [Organisations & institutions from zero](ga-organizations.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

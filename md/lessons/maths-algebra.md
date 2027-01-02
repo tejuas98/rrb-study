@@ -287,4 +287,4 @@ An equation is like a balance: whatever you do to the left side, do to the right
 
 ---
 
-**Previous chapter:** [Decimals & fractions from zero](maths-decimals-fractions.md) · **Next chapter:** [Geometry & trigonometry from zero](maths-geometry-trig.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Decimals & fractions from zero](maths-decimals-fractions.md) · **Next chapter:** [Geometry & trigonometry from zero](maths-geometry-trig.md) · **Subject index:** [Mathematics — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

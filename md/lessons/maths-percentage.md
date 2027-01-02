@@ -179,4 +179,4 @@ Let B = 100. If A is 25% more than B, A = 125. Then B is less than A by:
 
 ---
 
-**Previous chapter:** [The 3-pass exam method](exam-strategy.md) · **Next chapter:** [Profit, loss & discount](maths-pld.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [The 3-pass exam method](exam-strategy.md) · **Next chapter:** [Profit, loss & discount](maths-pld.md) · **Subject index:** [Mathematics — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

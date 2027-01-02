@@ -224,4 +224,4 @@ NTPC biology is mostly 'which part does what' and 'which vitamin deficiency caus
 
 ---
 
-**Previous chapter:** [Chemistry: bonds, reactions & everyday chemicals](ga-chemistry.md) · **Next chapter:** [Computer awareness: every one-liner RRB asks](ga-computer.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Chemistry: bonds, reactions & everyday chemicals](ga-chemistry.md) · **Next chapter:** [Computer awareness: every one-liner RRB asks](ga-computer.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

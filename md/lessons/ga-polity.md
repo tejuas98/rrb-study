@@ -225,4 +225,4 @@ Polity is the most predictable part of GA: the same Articles and concepts come b
 
 ---
 
-**Previous chapter:** [History: ancient, medieval & modern India](ga-history.md) · **Next chapter:** [Geography: India & the world in one map](ga-geography.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [History: ancient, medieval & modern India](ga-history.md) · **Next chapter:** [Geography: India & the world in one map](ga-geography.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

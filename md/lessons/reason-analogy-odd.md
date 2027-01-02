@@ -128,4 +128,4 @@ Ask: what do three of these share that the fourth does not? Check categories in 
 
 ---
 
-**Previous chapter:** [Elementary statistics & probability](maths-statistics.md) · **Next chapter:** [Number & letter series](reason-series.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Elementary statistics & probability](maths-statistics.md) · **Next chapter:** [Number & letter series](reason-series.md) · **Subject index:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

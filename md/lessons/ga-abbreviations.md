@@ -467,4 +467,4 @@ An **abbreviation** is a shortened form of a word or phrase (RBI = Reserve Bank 
 
 ---
 
-**Previous chapter:** [World & social–economic geography from zero](ga-world-geography.md) · **Next chapter:** [Transport systems from zero](ga-transport.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [World & social–economic geography from zero](ga-world-geography.md) · **Next chapter:** [Transport systems from zero](ga-transport.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

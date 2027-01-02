@@ -227,4 +227,4 @@ Computer questions are free marks if you memorise the vocabulary. NTPC asks abou
 
 ---
 
-**Previous chapter:** [Biology: the human body, plants & life processes](ga-biology.md) · **Next chapter:** [Static GK + Railways: symbols, awards, days, sports & schemes](ga-static-gk.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Biology: the human body, plants & life processes](ga-biology.md) · **Next chapter:** [Static GK + Railways: symbols, awards, days, sports & schemes](ga-static-gk.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

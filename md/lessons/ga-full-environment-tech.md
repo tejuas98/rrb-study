@@ -138,4 +138,4 @@ Current affairs is where most aspirants waste the most time: ten PDFs, five Tele
 
 ---
 
-**Previous chapter:** [Extended history, polity, economy & railways](ga-full-history-polity.md) · **Next chapter:** [Indian literature from zero](ga-literature.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Extended history, polity, economy & railways](ga-full-history-polity.md) · **Next chapter:** [Indian literature from zero](ga-literature.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

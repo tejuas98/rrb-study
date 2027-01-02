@@ -459,7 +459,7 @@ function chapterNav(l, fromRel) {
   const parts = [];
   if (prev) parts.push('**Previous chapter:** [' + t(prev.title) + '](' + lessonLink(fromRel, prev.id) + ')');
   if (next) parts.push('**Next chapter:** [' + t(next.title) + '](' + lessonLink(fromRel, next.id) + ')');
-  parts.push('**Subject book:** [' + (l.subject === 'GA' ? 'General Awareness' : l.subject) + ' — Zero to Top](' + rel(path.join(OUT, fromRel), path.join(OUT, SUBJECT_BOOK[l.subject])) + ')');
+  parts.push('**Subject index:** [' + compilationTitle(l.subject) + ' — Zero to Top](' + rel(path.join(OUT, fromRel), path.join(OUT, SUBJECT_BOOK[l.subject])) + ')');
   parts.push('[All files & how to use](' + rel(path.join(OUT, fromRel), path.join(ROOT, 'README.md')) + ')');
   return parts.join(' · ');
 }
@@ -483,43 +483,34 @@ function writeLessons() {
   return orderedAll.length;
 }
 
-/* ------------------------------------------------------------ compilations */
+/* -------------------------------------------------------- subject indexes */
 function compilationTitle(subject) {
   if (subject === 'GA') return 'General Awareness';
+  if (subject === 'Maths') return 'Mathematics';
   return subject;
 }
-function writeSubjectCompilation(subject) {
+function writeSubjectIndex(subject) {
   const list = orderedAll.filter((l) => l.subject === subject);
-  const name = 'RRB-NTPC-' + (subject === 'GA' ? 'General-Awareness' : subject) + '-Zero-to-Top.md';
+  const name = SUBJECT_BOOK[subject];
   const label = compilationTitle(subject);
   const totalQ = list.reduce((a, l) => a + chapterQuestions(l.id).length, 0);
-  let out = '# ' + label + ' — Zero to Top (RRB NTPC CBT-1)\n\n';
-  out += '**' + list.length + ' complete chapters**' + (totalQ ? ' · **' + totalQ + ' chapter-practice questions with step-by-step solutions**' : '') + ' · zero-base explanations, worked examples, memory hooks and "Remember this" boxes.\n\n';
-  out += '> **How this book works:** read one chapter slowly (concept → worked examples → "Remember this"), then solve the **Chapter practice** at the end of that chapter, check each **How to solve**, and only then move to the next chapter. Every chapter is included below in full. The chapter links open the same chapter as a single file. A completely optional lecture link sits at the very end of each chapter — use it only if a topic still feels unclear.\n\n';
-  out += '## Chapters in this book\n\n';
+  let out = '# ' + label + ' — Zero to Top\n\n';
+  out += '**' + list.length + ' chapter' + (list.length === 1 ? '' : 's') + (totalQ ? ' · ' + totalQ + ' practice questions with step-by-step solutions' : '') + '**\n\n';
+  out += '> Open a chapter below to study it. Each chapter is a separate page: read the lesson, solve **Chapter practice**, check **How to solve**, then use **Next chapter** at the bottom to keep going.\n\n';
+  out += '## Chapters (' + list.length + ')\n\n';
   list.forEach((l, i) => {
     const n = chapterQuestions(l.id).length;
-    out += (i + 1) + '. [' + t(l.title) + '](lessons/' + l.id + '.md) — ' + t(l.subtitle) + (n ? ' · *' + n + ' practice Qs*' : '') + '\n';
+    out += (i + 1) + '. [' + t(l.title) + '](lessons/' + l.id + '.md) — ' + t(l.subtitle) + ' · *' + l.read + ' min' + (n ? ' · ' + n + ' practice Qs' : '') + '*\n';
   });
   out += '\n---\n\n';
-  list.forEach((l, i) => {
-    out += lessonCore(l, { heading: 'Chapter ' + (i + 1) + ' · ' + l.title, chapterNo: i + 1, chapterTotal: list.length }) + '\n\n';
-    const prac = chapterPracticeMd(l, name);
-    if (prac) out += '---\n\n' + prac + '\n';
-    out += '---\n\n' + lectureBlock(l) + '\n---\n\n';
-    if (i < list.length - 1) {
-      out += '**Up next → Chapter ' + (i + 2) + ': ' + t(list[i + 1].title) + '**\n\n';
-    } else {
-      const nextBook = {
-        Strategy: '[Mathematics — Zero to Top](RRB-NTPC-Maths-Zero-to-Top.md)',
-        Maths: '[Reasoning — Zero to Top](RRB-NTPC-Reasoning-Zero-to-Top.md)',
-        Reasoning: '[General Awareness — Zero to Top](RRB-NTPC-General-Awareness-Zero-to-Top.md)',
-        GA: '[Full Prep Roadmap](RRB-NTPC-Full-Prep-Roadmap.md)'
-      }[subject];
-      out += '**You have finished the ' + label + ' book.** Next book: ' + nextBook + '. For extra mixed practice use the [Question Bank](' + QB_NAME + ') and [Flashcards](' + FC_NAME + ').\n\n';
-    }
-  });
-  out += '**Back to:** [All files & how to use](../README.md)\n';
+  out += '**Start now:** [Chapter 1 — ' + t(list[0].title) + '](lessons/' + list[0].id + '.md)';
+  const nextSubject = { Strategy: 'Maths', Maths: 'Reasoning', Reasoning: 'GA', GA: null }[subject];
+  if (nextSubject) {
+    out += ' · **Next subject:** [' + compilationTitle(nextSubject) + ' — Zero to Top](' + SUBJECT_BOOK[nextSubject] + ')';
+  } else {
+    out += ' · **Next:** [Current Affairs 2026](RRB-NTPC-Current-Affairs-2026.md) · [Full Prep Roadmap](RRB-NTPC-Full-Prep-Roadmap.md)';
+  }
+  out += ' · **Home:** [All subjects](../README.md)\n';
   writeDoc(name, out);
   return name;
 }
@@ -687,51 +678,41 @@ function writeCurrentAffairs() {
       out += '\n**Answer: ' + optLetter(q.answer) + ' — ' + t(q.options[q.answer]) + '**  \n**How to solve:** ' + t(q.explain) + '\n\n';
     });
   }
-  out += '---\n\n**See also:** [General Awareness compilation](RRB-NTPC-General-Awareness-Zero-to-Top.md) · [Question Bank](' + QB_NAME + ') · [All files](../README.md)\n';
+  out += '---\n\n**See also:** [General Awareness — Zero to Top](RRB-NTPC-General-Awareness-Zero-to-Top.md) · [Question Bank](' + QB_NAME + ') · [All files](../README.md)\n';
   writeDoc(caName, out);
   return caName;
 }
 
-function writeReadme(files) {
-  const counts = {
-    lessons: LESSONS.length, quiz: QUIZ.length, cards: CARDS.length,
-    syl: SYLLABUS.reduce((a, s) => a + s.items.length, 0), sources: (RESEARCH.sources || []).length
-  };
+function writeReadme() {
+  const counts = { lessons: LESSONS.length, quiz: QUIZ.length, cards: CARDS.length };
   const subjCount = (sub) => orderedAll.filter((l) => l.subject === sub).length;
   let out = '# Railway Prep — RRB NTPC UG CBT-1 Complete Course\n\n';
-  out += '**CEN 07/2026 · the complete zero-base course: ' + counts.lessons + ' chapters, ' + counts.quiz + ' practice questions and ' + counts.cards + ' flashcards, plus a system to top your attempt.**\n\n';
-  out += 'Every chapter in this folder is a self-contained lesson: zero-base explanation → worked examples → memory tricks → **Remember this** → **Chapter practice** (questions only from that chapter) → **Answer + How to solve** in step-by-step detail → an optional lecture link at the very end → link to the next chapter. You can learn everything from these Markdown files alone.\n\n';
-  out += '## The one path to follow — zero to top (everything in Markdown)\n\n';
-  out += '| Step | Open this | What to do |\n| --- | --- | --- |\n';
-  out += '| 1 | [Strategy & Exam Map](md/RRB-NTPC-Strategy-Zero-to-Top.md) | ' + subjCount('Strategy') + ' short chapters: how the paper works and the 3-pass attempt method. Read these first. |\n';
-  out += '| 2 | [Mathematics — Zero to Top](md/RRB-NTPC-Maths-Zero-to-Top.md) | ' + subjCount('Maths') + ' chapters. Read a chapter → solve its Chapter practice → check How to solve → move to the next chapter. Start with Percentage even if you think you know it. |\n';
-  out += '| 3 | [Reasoning — Zero to Top](md/RRB-NTPC-Reasoning-Zero-to-Top.md) | ' + subjCount('Reasoning') + ' chapters, same flow: concept → worked examples → chapter practice → step-by-step solutions. |\n';
-  out += '| 4 | [General Awareness — Zero to Top](md/RRB-NTPC-General-Awareness-Zero-to-Top.md) + [Current Affairs 2026](md/RRB-NTPC-Current-Affairs-2026.md) | ' + subjCount('GA') + ' GA chapters (19 with chapter practice + 1 extension), plus the verified 2026 current-affairs capsule with 11 flashcards and 32 practice questions with solutions. For future years, keep the 20-minute daily current-affairs habit from the [Topper Playbook](md/RRB-NTPC-Topper-Playbook.md). |\n';
-  out += '| 5 | [Full Prep Roadmap](md/RRB-NTPC-Full-Prep-Roadmap.md) | Put these chapters into the six phases and the weekly timetable. Tick a syllabus item only after you can explain it and have solved its chapter practice. |\n';
-  out += '| 6 | [Question Bank — ' + counts.quiz + ' questions](md/' + QB_NAME + ') · [Flashcards — ' + counts.cards + ' cards](md/' + FC_NAME + ') · [Topper Playbook](md/RRB-NTPC-Topper-Playbook.md) | Mixed practice after chapters, daily active recall, and the research-backed system (13 sources, 10 principles). |\n\n';
-  out += '**New here?** Read the [Strategy book](md/RRB-NTPC-Strategy-Zero-to-Top.md), then open the first Maths chapter: [Percentage from zero](md/lessons/maths-percentage.md).\n\n';
-  out += '### How every chapter works\n\n';
-  out += '1. **Concept from zero** — no prior knowledge assumed; every term is explained.\n2. **Worked examples** — each step shown, not just the final answer.\n3. **Formula boxes, memory hooks and traps** — what to remember and the mistake to avoid.\n4. **Remember this** — the chapter distilled into a few lines for revision.\n5. **Chapter practice** — ' + (QUIZ.length ? 'questions from that chapter only. Attempt each one first, then read **Answer** and **How to solve** (written step by step).' : 'questions with worked solutions.') + '\n6. **Optional lecture (only if stuck)** — at the very end of each chapter there is a YouTube search link for that topic and a subject playlist. It is completely optional: the notes and solutions above are enough on their own. Watch one lecture only if a topic still feels unclear, then redo the practice.\n7. **Navigation** — standalone chapter files end with **Previous chapter · Next chapter · Subject book** so the flow never breaks.\n\n';
-  out += '## Marking and exam strategy\n\n';
-  out += '**Marking:** CBT-1 is 100 questions in 90 minutes — Maths 30, Reasoning 30, General Awareness 40 — with +1 for correct, −1⁄3 for wrong and 0 for skipped. Attempt order: GA → Reasoning → Maths. A blind 1-in-4 guess has zero expected value; eliminate two options first. For the full exam-day method, read [The 3-pass exam method](md/lessons/exam-strategy.md).\n\n';
-  out += '> **Note:** current affairs in this course is a verified 2026 capsule. Keep a 20-minute daily current-affairs habit and verify facts before memorising. Always verify the pattern, dates and CBT-2 rules with the official RRB CEN notice and your admit card. CEN 07/2026 dispensed with the typing skill test (CBTST) for UG posts.\n\n';
-  out += '## All course files\n\n';
-  for (const f of files) out += '- [' + f.title + '](md/' + f.file + ') — ' + f.desc + '\n';
-  out += '\n## All ' + counts.lessons + ' chapters\n\n';
-  for (const sub of ORDER) {
-    const list = orderedAll.filter((l) => l.subject === sub);
-    out += '### ' + subjectLabel(sub) + ' (' + list.length + ')\n\n';
-    for (const l of list) {
-      const n = chapterQuestions(l.id).length;
-      out += '- [' + t(l.title) + '](md/lessons/' + l.id + '.md) — ' + t(l.subtitle) + ' · *' + l.read + ' min' + (n ? ' · ' + n + ' practice Qs' : '') + '*\n';
-    }
-    out += '\n';
-  }
-  out += '## Research sources (short list)\n\n';
-  for (const s of RESEARCH.sources || []) out += '- [' + t(s.title) + '](' + s.url + ') — ' + t(s.type) + ' · ' + t(s.source) + ' · ' + t(s.date) + '\n';
-  out += '\nFull notes, "what they did" and "what to steal" are in the [Topper Playbook](md/RRB-NTPC-Topper-Playbook.md).\n\n';
+  out += '**CEN 07/2026 · ' + counts.lessons + ' chapters · ' + counts.quiz + ' practice questions · ' + counts.cards + ' flashcards**\n\n';
+  out += '> **How to study:** open a subject below → open its first chapter → at the bottom of every chapter tap **Next chapter**. Everything is plain Markdown and works offline in the ReadMe app.\n\n';
+  out += '## Start here — click through in order\n\n';
+  out += '1. **[Strategy & Exam Map](md/RRB-NTPC-Strategy-Zero-to-Top.md)** — ' + subjCount('Strategy') + ' short chapters: how the paper works and the 3-pass attempt method. Read these first.\n';
+  out += '2. **[Mathematics — Zero to Top](md/RRB-NTPC-Maths-Zero-to-Top.md)** — ' + subjCount('Maths') + ' chapters. Start with Percentage even if you think you know it.\n';
+  out += '3. **[Reasoning — Zero to Top](md/RRB-NTPC-Reasoning-Zero-to-Top.md)** — ' + subjCount('Reasoning') + ' chapters.\n';
+  out += '4. **[General Awareness — Zero to Top](md/RRB-NTPC-General-Awareness-Zero-to-Top.md)** — ' + subjCount('GA') + ' chapters (19 with chapter practice + 1 extension).\n';
+  out += '5. **[Current Affairs 2026](md/RRB-NTPC-Current-Affairs-2026.md)** — verified 2026 capsule with 11 flashcards and 32 practice questions.\n\n';
+  out += '**New here?** Open [Strategy & Exam Map](md/RRB-NTPC-Strategy-Zero-to-Top.md), then the first chapter, [Percentage from zero](md/lessons/maths-percentage.md).\n\n';
+  out += '## Tools\n\n';
+  out += '- **[Full Prep Roadmap](md/RRB-NTPC-Full-Prep-Roadmap.md)** — six phases, weekly timetable, bad-day minimum and 46-item syllabus tracker.\n';
+  out += '- **[Question Bank — ' + counts.quiz + ' questions](md/' + QB_NAME + ')** — all questions by subject and topic, with answers and explanations.\n';
+  out += '- **[Flashcards — ' + counts.cards + ' cards](md/' + FC_NAME + ')** — active-recall cards by subject and topic.\n';
+  out += '- **[Topper Playbook](md/RRB-NTPC-Topper-Playbook.md)** — 13 research sources, 10 principles, resources, current-affairs workflow and mock-test system.\n\n';
+  out += '## How every chapter works\n\n';
+  out += '- **Concept from zero → worked examples → traps and memory tricks → Remember this.**\n';
+  out += '- **Chapter practice** — questions from that chapter only. **Answer + How to solve** follows each question in step-by-step detail.\n';
+  out += '- **Optional lecture — only if stuck** — at the very end of the chapter, after all solutions. The notes and solutions are complete without videos.\n';
+  out += '- **Navigation** — every chapter ends with **Previous chapter · Next chapter · Subject index · All files**.\n\n';
+  out += '## Marking and rules\n\n';
+  out += '- **CBT-1:** 100 questions · 90 minutes · +1 correct · −1⁄3 wrong · 0 skipped. Maths 30, Reasoning 30, General Awareness 40.\n';
+  out += '- **Attempt order:** General Awareness → Reasoning → Mathematics. Eliminate two options before a calculated guess; never press an option you cannot justify.\n';
+  out += '- **CBT-2:** 120 questions in 90 minutes — General Awareness 50, Mathematics 35, Reasoning 35. The normalised CBT-1 score is used to shortlist 15 times the community-wise vacancies for CBT-2; the normalised CBT-2 score decides the 1:1 shortlist for Document Verification and final empanelment.\n';
+  out += '- Always verify the pattern, dates and CBT-2 rules in the official RRB CEN notice and your admit card. CEN 07/2026 dispensed with the typing skill test (CBTST) for UG posts.\n\n';
   out += '## Regenerating these Markdown files\n\n';
-  out += 'The lesson content lives in the source files in this repo (`data-*.js`, `lessons-*.js`), and the optional lecture search queries and playlist links live in `scripts/build-md.mjs` (`LECTURE_QUERIES`, `LECTURE_PLAYLISTS`, `CA_PLAYLIST`). Rebuild the `md/` folder from the repo root:\n\n';
+  out += 'The lesson content lives in the source files in this repo (`data-*.js`, `lessons-*.js`), and the optional lecture search queries and playlist links live in `scripts/build-md.mjs`. Rebuild the `md/` folder from the repo root:\n\n';
   out += '```bash\nnode scripts/build-md.mjs\n```\n\n';
   out += 'Everything you need to study is in the `md/` folder.\n';
   writeDoc('../README.md', out);
@@ -740,10 +721,10 @@ function writeReadme(files) {
 /* ------------------------------------------------------------------- build */
 const summary = [];
 const nLessons = writeLessons();
-summary.push({ title: 'Mathematics — Zero to Top', file: writeSubjectCompilation('Maths'), desc: 'All Maths chapters in one file, each followed by chapter practice with step-by-step solutions.' });
-summary.push({ title: 'Reasoning — Zero to Top', file: writeSubjectCompilation('Reasoning'), desc: 'All Reasoning chapters in one file, each followed by chapter practice with step-by-step solutions.' });
-summary.push({ title: 'General Awareness — Zero to Top', file: writeSubjectCompilation('GA'), desc: 'All GA chapters in one file, each followed by chapter practice with step-by-step solutions.' });
-summary.push({ title: 'Strategy & Exam Map', file: writeSubjectCompilation('Strategy'), desc: 'How the exam works and how to attempt it — read first.' });
+summary.push({ title: 'Mathematics — Zero to Top', file: writeSubjectIndex('Maths'), desc: 'Chapter index for Mathematics.' });
+summary.push({ title: 'Reasoning — Zero to Top', file: writeSubjectIndex('Reasoning'), desc: 'Chapter index for Reasoning.' });
+summary.push({ title: 'General Awareness — Zero to Top', file: writeSubjectIndex('GA'), desc: 'Chapter index for General Awareness.' });
+summary.push({ title: 'Strategy & Exam Map', file: writeSubjectIndex('Strategy'), desc: 'Chapter index for Strategy & Exam Map.' });
 summary.push({ title: 'Current Affairs 2026', file: writeCurrentAffairs(), desc: 'Verified 2026 capsule with flashcards and 32 practice questions with solutions.' });
 const qb = writeQuestionBank();
 summary.push({ title: 'Question Bank (' + qb.count + ' questions)', file: qb.name, desc: 'All questions grouped by subject and topic with answers and explanations — for mixed practice after chapter practice.' });
@@ -764,7 +745,7 @@ for (const f of fs.readdirSync(OUT)) {
     console.log('Removed stale doc:', f);
   }
 }
-writeReadme(summary);
+writeReadme();
 /* The course index now lives at the repo root (README.md); remove the old copy inside md/. */
 const oldMdReadme = path.join(OUT, 'README.md');
 if (fs.existsSync(oldMdReadme)) {

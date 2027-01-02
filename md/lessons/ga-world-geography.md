@@ -295,4 +295,4 @@ The Earth is slightly flattened at the poles and bulging at the equator. Its **e
 
 ---
 
-**Previous chapter:** [Monuments & places from zero](ga-monuments.md) · **Next chapter:** [Abbreviations & full forms from zero](ga-abbreviations.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Monuments & places from zero](ga-monuments.md) · **Next chapter:** [Abbreviations & full forms from zero](ga-abbreviations.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

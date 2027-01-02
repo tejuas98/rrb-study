@@ -230,4 +230,4 @@ Some statement–conclusion questions use categorical sentences (all, some, no).
 
 ---
 
-**Previous chapter:** [Data sufficiency from zero](reason-data-sufficiency.md) · **Next chapter:** [Statement & courses of action](reason-courses-action.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Data sufficiency from zero](reason-data-sufficiency.md) · **Next chapter:** [Statement & courses of action](reason-courses-action.md) · **Subject index:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

@@ -164,4 +164,4 @@ You may get a string like `7 R # 4 A M 2 @ K 9` and a condition such as "number 
 
 ---
 
-**Previous chapter:** [Ranking & mathematical operations](reason-ranking-ops.md) · **Next chapter:** [Seating arrangement & puzzles](reason-puzzles.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Ranking & mathematical operations](reason-ranking-ops.md) · **Next chapter:** [Seating arrangement & puzzles](reason-puzzles.md) · **Subject index:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

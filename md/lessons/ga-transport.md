@@ -290,4 +290,4 @@ Transport is a core General Awareness area for a railway exam. Questions come fr
 
 ---
 
-**Previous chapter:** [Abbreviations & full forms from zero](ga-abbreviations.md) · **Next chapter:** [Great personalities & awards from zero](ga-personalities.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Abbreviations & full forms from zero](ga-abbreviations.md) · **Next chapter:** [Great personalities & awards from zero](ga-personalities.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

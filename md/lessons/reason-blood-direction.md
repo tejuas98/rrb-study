@@ -148,4 +148,4 @@ Fix North = up (+y), South = down (−y), East = right (+x), West = left (−x).
 
 ---
 
-**Previous chapter:** [Coding–decoding](reason-coding.md) · **Next chapter:** [Ranking & mathematical operations](reason-ranking-ops.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Coding–decoding](reason-coding.md) · **Next chapter:** [Ranking & mathematical operations](reason-ranking-ops.md) · **Subject index:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

@@ -302,4 +302,4 @@ The three basic ratios are remembered by **SOH CAH TOA**:
 
 ---
 
-**Previous chapter:** [Elementary algebra from zero](maths-algebra.md) · **Next chapter:** [Elementary statistics & probability](maths-statistics.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Elementary algebra from zero](maths-algebra.md) · **Next chapter:** [Elementary statistics & probability](maths-statistics.md) · **Subject index:** [Mathematics — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

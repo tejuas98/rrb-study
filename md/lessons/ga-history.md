@@ -216,4 +216,4 @@ History looks huge, but NTPC tests a small set of high-frequency facts: IVC site
 
 ---
 
-**Previous chapter:** [Art & culture: the easiest GA marks](ga-art-culture.md) · **Next chapter:** [Indian polity & Constitution](ga-polity.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Art & culture: the easiest GA marks](ga-art-culture.md) · **Next chapter:** [Indian polity & Constitution](ga-polity.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

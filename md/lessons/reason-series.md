@@ -144,4 +144,4 @@ You may see a mixed string like `5 R T 7 # A 9 & K 2` followed by "How many numb
 
 ---
 
-**Previous chapter:** [Analogy & odd one out](reason-analogy-odd.md) · **Next chapter:** [Coding–decoding](reason-coding.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Analogy & odd one out](reason-analogy-odd.md) · **Next chapter:** [Coding–decoding](reason-coding.md) · **Subject index:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

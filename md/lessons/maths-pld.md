@@ -139,4 +139,4 @@ CP₁ = 990/1.1 = 900; CP₂ = 990/0.9 = 1100; total CP = 2000; total SP = 1980 
 
 ---
 
-**Previous chapter:** [Percentage from zero](maths-percentage.md) · **Next chapter:** [Simple & compound interest](maths-interest.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Percentage from zero](maths-percentage.md) · **Next chapter:** [Simple & compound interest](maths-interest.md) · **Subject index:** [Mathematics — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

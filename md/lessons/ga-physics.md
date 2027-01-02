@@ -178,4 +178,4 @@ RRB science is not a physics degree. It asks definitions, units, formulas and ev
 
 ---
 
-**Previous chapter:** [Economy: money, banks, budget & taxes](ga-economy.md) · **Next chapter:** [Chemistry: bonds, reactions & everyday chemicals](ga-chemistry.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Economy: money, banks, budget & taxes](ga-economy.md) · **Next chapter:** [Chemistry: bonds, reactions & everyday chemicals](ga-chemistry.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

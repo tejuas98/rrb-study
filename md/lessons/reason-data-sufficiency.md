@@ -262,4 +262,4 @@ These two options confuse students most. Compare:
 
 ---
 
-**Previous chapter:** [Jumbling: words, sentences & paragraphs](reason-jumbling.md) · **Next chapter:** [Statement & conclusion from zero](reason-statement-conclusion.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Jumbling: words, sentences & paragraphs](reason-jumbling.md) · **Next chapter:** [Statement & conclusion from zero](reason-statement-conclusion.md) · **Subject index:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

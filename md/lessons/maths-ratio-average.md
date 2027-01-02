@@ -173,4 +173,4 @@ Never average the two averages directly unless the group sizes are equal.
 
 ---
 
-**Previous chapter:** [Simple & compound interest](maths-interest.md) · **Next chapter:** [Time & work, pipes & cisterns](maths-time-work.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Simple & compound interest](maths-interest.md) · **Next chapter:** [Time & work, pipes & cisterns](maths-time-work.md) · **Subject index:** [Mathematics — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

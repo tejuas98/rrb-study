@@ -131,4 +131,4 @@ Let boat speed in still water = u, stream speed = v.
 
 ---
 
-**Previous chapter:** [Time & work, pipes & cisterns](maths-time-work.md) · **Next chapter:** [Number system, BODMAS & simplification](maths-number-bodmas.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Time & work, pipes & cisterns](maths-time-work.md) · **Next chapter:** [Number system, BODMAS & simplification](maths-number-bodmas.md) · **Subject index:** [Mathematics — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

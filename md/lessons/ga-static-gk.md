@@ -369,4 +369,4 @@ Static GK has no single syllabus, so NTPC repeats a familiar set: national symbo
 
 ---
 
-**Previous chapter:** [Computer awareness: every one-liner RRB asks](ga-computer.md) · **Next chapter:** [Current Affairs 2026: the verified capsule](ga-current-affairs.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Computer awareness: every one-liner RRB asks](ga-computer.md) · **Next chapter:** [Current Affairs 2026: the verified capsule](ga-current-affairs.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

@@ -141,4 +141,4 @@ If a value is wrongly recorded, use: correct mean = old mean + (correct value �
 
 ---
 
-**Previous chapter:** [Number system, BODMAS & simplification](maths-number-bodmas.md) · **Next chapter:** [Algebra, geometry, trigonometry & probability](maths-full-extra.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Number system, BODMAS & simplification](maths-number-bodmas.md) · **Next chapter:** [Algebra, geometry, trigonometry & probability](maths-full-extra.md) · **Subject index:** [Mathematics — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

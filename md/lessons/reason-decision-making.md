@@ -210,4 +210,4 @@ Among the remaining serious options, choose the one that is most immediate, lawf
 
 ---
 
-**Previous chapter:** [Statement & courses of action](reason-courses-action.md) · **Next chapter:** [Maps: directions, scale & routes](reason-maps.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Statement & courses of action](reason-courses-action.md) · **Next chapter:** [Maps: directions, scale & routes](reason-maps.md) · **Subject index:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

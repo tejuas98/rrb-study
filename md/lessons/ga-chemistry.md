@@ -179,4 +179,4 @@ Chemistry questions in NTPC usually test one clear fact: which bond is formed, w
 
 ---
 
-**Previous chapter:** [Physics one-liners that actually get asked](ga-physics.md) · **Next chapter:** [Biology: the human body, plants & life processes](ga-biology.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Physics one-liners that actually get asked](ga-physics.md) · **Next chapter:** [Biology: the human body, plants & life processes](ga-biology.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

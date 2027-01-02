@@ -445,4 +445,4 @@ Read this list aloud on the morning of the exam and again in your final revision
 
 ---
 
-**Previous chapter:** [Static GK + Railways: symbols, awards, days, sports & schemes](ga-static-gk.md) · **Next chapter:** [Extended history, polity, economy & railways](ga-full-history-polity.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Static GK + Railways: symbols, awards, days, sports & schemes](ga-static-gk.md) · **Next chapter:** [Extended history, polity, economy & railways](ga-full-history-polity.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

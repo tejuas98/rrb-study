@@ -135,4 +135,4 @@ Other facts: hands coincide 11 times in 12 hours; the minute hand gains 55 minut
 
 ---
 
-**Previous chapter:** [Seating arrangement & puzzles](reason-puzzles.md) · **Next chapter:** [Analytical reasoning from zero](reason-analytical.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Seating arrangement & puzzles](reason-puzzles.md) · **Next chapter:** [Analytical reasoning from zero](reason-analytical.md) · **Subject index:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

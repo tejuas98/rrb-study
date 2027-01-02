@@ -129,4 +129,4 @@ Sometimes letters are coded as their position numbers, or as sums/products of po
 
 ---
 
-**Previous chapter:** [Number & letter series](reason-series.md) · **Next chapter:** [Blood relations & direction sense](reason-blood-direction.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Number & letter series](reason-series.md) · **Next chapter:** [Blood relations & direction sense](reason-blood-direction.md) · **Subject index:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

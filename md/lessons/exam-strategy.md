@@ -88,4 +88,4 @@ In the long run, the difference between 40 and 48 marks is often not knowledge �
 
 ---
 
-**Previous chapter:** [Know the battlefield](exam-map.md) · **Next chapter:** [Percentage from zero](maths-percentage.md) · **Subject book:** [Strategy — Zero to Top](../RRB-NTPC-Strategy-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Know the battlefield](exam-map.md) · **Next chapter:** [Percentage from zero](maths-percentage.md) · **Subject index:** [Strategy — Zero to Top](../RRB-NTPC-Strategy-Zero-to-Top.md) · [All files & how to use](../../README.md)

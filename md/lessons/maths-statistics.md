@@ -247,4 +247,4 @@ The **mean** is the sum of all observations divided by the number of observation
 
 ---
 
-**Previous chapter:** [Geometry & trigonometry from zero](maths-geometry-trig.md) · **Next chapter:** [Analogy & odd one out](reason-analogy-odd.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Geometry & trigonometry from zero](maths-geometry-trig.md) · **Next chapter:** [Analogy & odd one out](reason-analogy-odd.md) · **Subject index:** [Mathematics — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

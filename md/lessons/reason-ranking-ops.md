@@ -135,4 +135,4 @@ These questions give an equation with a wrong sign and ask which interchange mak
 
 ---
 
-**Previous chapter:** [Blood relations & direction sense](reason-blood-direction.md) · **Next chapter:** [Syllogism, alphabet & word formation](reason-syllogism-alphabet.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Blood relations & direction sense](reason-blood-direction.md) · **Next chapter:** [Syllogism, alphabet & word formation](reason-syllogism-alphabet.md) · **Subject index:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

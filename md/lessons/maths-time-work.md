@@ -122,4 +122,4 @@ A filling pipe has positive work; a leaking/emptying pipe has negative work.
 
 ---
 
-**Previous chapter:** [Ratio, average & ages](maths-ratio-average.md) · **Next chapter:** [Speed, time, distance — trains & boats](maths-speed.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Ratio, average & ages](maths-ratio-average.md) · **Next chapter:** [Speed, time, distance — trains & boats](maths-speed.md) · **Subject index:** [Mathematics — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

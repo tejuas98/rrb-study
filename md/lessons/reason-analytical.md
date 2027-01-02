@@ -213,4 +213,4 @@ Some puzzles give people who always speak the truth or always lie. Do not guess 
 
 ---
 
-**Previous chapter:** [Calendar, clock, Venn & non-verbal](reason-full-extra.md) · **Next chapter:** [Jumbling: words, sentences & paragraphs](reason-jumbling.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Calendar, clock, Venn & non-verbal](reason-full-extra.md) · **Next chapter:** [Jumbling: words, sentences & paragraphs](reason-jumbling.md) · **Subject index:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

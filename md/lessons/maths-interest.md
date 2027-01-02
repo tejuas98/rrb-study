@@ -144,4 +144,4 @@ When a question says "compounded half-yearly" at R% per annum for n years, never
 
 ---
 
-**Previous chapter:** [Profit, loss & discount](maths-pld.md) · **Next chapter:** [Ratio, average & ages](maths-ratio-average.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Profit, loss & discount](maths-pld.md) · **Next chapter:** [Ratio, average & ages](maths-ratio-average.md) · **Subject index:** [Mathematics — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

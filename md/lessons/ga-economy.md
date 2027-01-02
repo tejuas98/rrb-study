@@ -243,4 +243,4 @@ Economy questions in NTPC are usually definition-based or "who does what": Who i
 
 ---
 
-**Previous chapter:** [Geography: India & the world in one map](ga-geography.md) · **Next chapter:** [Physics one-liners that actually get asked](ga-physics.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
+**Previous chapter:** [Geography: India & the world in one map](ga-geography.md) · **Next chapter:** [Physics one-liners that actually get asked](ga-physics.md) · **Subject index:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)
