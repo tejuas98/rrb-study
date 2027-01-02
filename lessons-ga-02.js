@@ -2,9 +2,7 @@
 (window.NTPC.lessons = window.NTPC.lessons || []).push(
   {
     id: "ga-history",
-    track: "both",
     subject: "GA",
-    mustSprint: true,
     title: "History: ancient, medieval & modern India",
     subtitle: "The names, dates and 'who did what' that RRB actually asks.",
     read: 12,

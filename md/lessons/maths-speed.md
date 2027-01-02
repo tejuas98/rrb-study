@@ -2,7 +2,7 @@
 
 > One formula, careful units, and relative speed.
 
-**Subject:** Maths · **Chapter 6 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
+**Subject:** Maths · **Chapter 6 of 13** · **Read time:** 8 min
 
 Speed = Distance / Time. That is the whole chapter. The only extra ideas are unit conversion (km/h to m/s), relative speed for trains, and upstream/downstream for boats.
 
@@ -122,4 +122,13 @@ Let boat speed in still water = u, stream speed = v.
 
 ---
 
-**Previous chapter:** [Time & work, pipes & cisterns](maths-time-work.md) · **Next chapter:** [Number system, BODMAS & simplification](maths-number-bodmas.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+speed+time+distance+trains+boats)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
+**Previous chapter:** [Time & work, pipes & cisterns](maths-time-work.md) · **Next chapter:** [Number system, BODMAS & simplification](maths-number-bodmas.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

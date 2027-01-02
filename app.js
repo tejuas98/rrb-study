@@ -10,14 +10,13 @@
   const LESSONS = N.lessons || [];
   const QUIZ = N.quiz || [];
   const CARDS = N.cards || [];
-  const SPRINT = (N.plan && N.plan.sprint) || { days: [], examDay: null };
   const FULL = (N.plan && N.plan.full) || {};
   const SYLLABUS = N.syllabus || [];
   const RESEARCH = N.research || { intro: '', caveat: '', sources: [], synthesis: [] };
   const RESOURCES = N.resources || [];
   const DAILY_FACTS = N.dailyFacts || [];
-  const TRACKS = N.tracks || {};
 
+  const optLetter = (i) => String.fromCharCode(65 + Number(i || 0));
   const byId = (arr) => arr.reduce((m, x) => (m[x.id] = x, m), {});
   const LESSON_MAP = byId(LESSONS);
   const QUIZ_MAP = byId(QUIZ);
@@ -145,7 +144,6 @@
   function defaultState() {
     return {
       v: 1,
-      track: 'sprint',
       theme: 'system',
       fontScale: 1,
       doneLessons: {},
@@ -170,7 +168,6 @@
       if (!s[k] || typeof s[k] !== 'object' || Array.isArray(s[k])) s[k] = {};
     });
     ['history', 'errors'].forEach((k) => { if (!Array.isArray(s[k])) s[k] = []; });
-    if (['sprint', 'full'].indexOf(s.track) < 0) s.track = 'sprint';
     if (['system', 'light', 'dark'].indexOf(s.theme) < 0) s.theme = 'system';
     s.fontScale = Number(s.fontScale);
     if ([0.92, 1, 1.12].indexOf(s.fontScale) < 0) s.fontScale = 1;
@@ -197,9 +194,7 @@
     }
   }
   const ui = {
-    planTab: { sprint: 'schedule', full: 'roadmap' },
-    openDays: null,
-    sprintDay: null,
+    planTab: 'roadmap',
     learnSubject: 'All',
     errorFilter: 'open',
     cardSubject: 'All',
@@ -278,26 +273,9 @@
   }
   if (mq && mq.addEventListener) mq.addEventListener('change', () => { if (state.theme === 'system') applyPrefs(); });
 
-  /* ------------------------------------------------------- track utilities */
-  function orderedLessons(track) {
-    const t = track || state.track;
-    const pool = t === 'sprint' ? LESSONS.filter((l) => l.mustSprint) : LESSONS;
-    return TRACK_SUBJECTS.reduce((acc, sub) => acc.concat(pool.filter((l) => l.subject === sub)), []);
-  }
-  function sprintDays() { return SPRINT.days || []; }
-  function sprintIdx() {
-    const days = sprintDays();
-    if (!days.length) return 0;
-    if (ui.sprintDay !== null && ui.sprintDay >= 0 && ui.sprintDay < days.length) return ui.sprintDay;
-    let idx = days.findIndex((d) => d.tasks.some((t) => !state.tasks[t.id]));
-    if (idx < 0) idx = days.length - 1;
-    return idx;
-  }
-  function dayDone(day) { return day.tasks.filter((t) => state.tasks[t.id]).length; }
-  function ensureOpenDays() {
-    if (!ui.openDays) ui.openDays = {};
-    const cur = sprintDays()[sprintIdx()];
-    if (cur && Object.keys(ui.openDays).length === 0) ui.openDays[cur.id] = true;
+  /* ------------------------------------------------------- lesson order */
+  function orderedLessons() {
+    return TRACK_SUBJECTS.reduce((acc, sub) => acc.concat(LESSONS.filter((l) => l.subject === sub)), []);
   }
   function activeFullPhaseIdx() {
     const phases = FULL.phases || [];
@@ -458,13 +436,6 @@
   }
 
   /* ------------------------------------------------------- shared components */
-  function trackSegHTML() {
-    return '<div class="seg" role="tablist" aria-label="Study track">' +
-      ['sprint', 'full'].map((id) => {
-        const t = TRACKS[id] || { label: id, short: id };
-        return '<button class="seg-btn ' + (state.track === id ? 'active' : '') + '" role="tab" aria-selected="' + (state.track === id) + '" data-act="set-track" data-track="' + id + '">' + esc(t.label) + '</button>';
-      }).join('') + '</div>';
-  }
   function streakStripHTML() {
     const today = startOfDay(new Date());
     let out = '<div class="streak-strip" aria-label="Last 7 days of activity">';
@@ -482,8 +453,7 @@
     const pct = Math.max(0, Math.min(100, o.ringPct || 0));
     const off = C * (1 - pct / 100);
     return '<section class="hero">' +
-      (o.seg ? trackSegHTML() : '') +
-      '<div class="hero-kicker" style="margin-top:' + (o.seg ? '14px' : '0') + '">' + esc(o.kicker) + '</div>' +
+      '<div class="hero-kicker">' + esc(o.kicker) + '</div>' +
       '<h1 class="hero-title">' + o.title + '</h1>' +
       '<p class="hero-sub">' + o.sub + '</p>' +
       '<div class="hero-row">' +
@@ -518,9 +488,7 @@
     return '<div class="lesson-card ' + l.subject + '" role="link" tabindex="0" data-go="#/lesson/' + l.id + '" aria-label="Open lesson: ' + esc(l.title) + '">' +
       '<div class="lc-ico">' + subjectIcon(l.subject) + '</div>' +
       '<div class="lc-body">' +
-      '<div class="lc-meta"><span class="tag ' + l.subject + '">' + esc(l.subject) + '</span>' +
-      (l.mustSprint && state.track === 'full' ? '<span class="tag hot">Sprint must-do</span>' : '') +
-      (!l.mustSprint ? '<span class="tag">Full Prep</span>' : '') + '</div>' +
+      '<div class="lc-meta"><span class="tag ' + l.subject + '">' + esc(l.subject) + '</span></div>' +
       '<div class="lc-title">' + esc(l.title) + '</div>' +
       '<div class="lc-sub">' + esc(l.subtitle) + '</div>' +
       '<div class="lc-foot"><span>' + icon('clock') + l.read + ' min</span>' + (done ? '<span class="done-tick">' + icon('check', 2.8) + 'Completed</span>' : '') + '</div>' +
@@ -556,58 +524,12 @@
   function renderToday() {
     const top = topbarHTML({
       brand: true,
-      kicker: state.track === 'sprint' ? 'Sprint · 4-day plan' : 'Full Prep · Next attempt',
+      kicker: 'Full Prep · Complete course',
       title: META.appName || 'Railway Prep',
       actions: TOP_ACTIONS
     });
-    const body = state.track === 'sprint' ? todaySprint() : todayFull();
+    const body = todayFull();
     return { top: top, view: '<div class="page">' + body + '</div>' };
-  }
-  function todaySprint() {
-    const days = sprintDays();
-    if (!days.length) return '<div class="empty">No sprint plan found.</div>';
-    const idx = sprintIdx();
-    const day = days[idx];
-    const done = dayDone(day);
-    const total = day.tasks.length;
-    const pct = total ? Math.round(done / total * 100) : 0;
-    const kicker = day.label;
-    const head = day.title.split(':')[0];
-    const title = day.id === 'day1' && idx === 0 ? greet() + '. ' + head + '.' : 'Day ' + (idx + 1) + ': ' + head + '.';
-    const sub = day.focus;
-    let html = heroHTML({
-      seg: true,
-      kicker: kicker,
-      title: title,
-      sub: esc(sub),
-      ringPct: pct,
-      stats: [
-        { v: done + '/' + total, l: 'tasks today' },
-        { v: 'Day ' + (idx + 1) + ' of ' + days.length, l: '4-day plan' }
-      ]
-    });
-    html += '<div class="chips mt16" aria-label="Jump to sprint day">' +
-      days.map((d, i) => '<button class="chip ' + (i === idx ? 'active' : '') + '" data-act="pick-day" data-i="' + i + '">' + esc(d.short || ('Day ' + (i + 1))) + ' <span class="count">' + dayDone(d) + '/' + d.tasks.length + '</span></button>').join('') +
-      '</div>';
-    html += '<div class="section-head"><div class="h2">Today\u2019s mission</div><span class="small muted">' + done + ' of ' + total + ' done</span></div>';
-    html += '<div class="stack">' + day.tasks.map((t) => taskHTML(t, !!state.tasks[t.id])).join('') + '</div>';
-    if (day.id === 'day4') {
-      html += '<div class="note-box mt12"><strong>No new topics today.</strong> Revise your notes, look only at your error log and formula sheets, pack your documents, and sleep early. Trust what you already know.</div>';
-    }
-    html += '<div class="section-head"><div class="h2">Quick actions</div></div>' + quickGridHTML();
-    const openErr = openErrors().length;
-    if (openErr > 0) {
-      html += '<button class="card tap mt12" style="display:flex;align-items:center;gap:12px;width:100%;text-align:left;border-left:4px solid var(--red)" data-go="#/errors">' +
-        '<span class="fact-ico" style="background:var(--red-soft);color:var(--red-ink)">' + icon('flag') + '</span>' +
-        '<span class="grow"><span class="h3" style="display:block">' + openErr + ' open mistake' + (openErr === 1 ? '' : 's') + '</span><span class="small muted">Fix them now \u2014 they are your easiest marks.</span></span>' +
-        '<span class="mode-chev">' + icon('right') + '</span></button>';
-    }
-    html += factCardHTML();
-    html += '<button class="mode-card amber mt16" data-act="open-exam-tab">' +
-      '<span class="mode-ico">' + icon('timer') + '</span>' +
-      '<span class="grow"><span class="mode-title" style="display:block">Exam-day battle plan</span><span class="mode-desc" style="display:block">90-minute order, attempt targets and documents</span></span>' +
-      '<span class="mode-chev">' + icon('right') + '</span></button>';
-    return html;
   }
   function todayFull() {
     const f = FULL;
@@ -621,7 +543,6 @@
     const minPct = min.length ? Math.round(minDone / min.length * 100) : 0;
     const doneLessons = LESSONS.filter((l) => state.doneLessons[l.id]).length;
     let html = heroHTML({
-      seg: true,
       kicker: 'Full Prep · Zero to Top',
       title: greet() + '. Build the streak.',
       sub: esc(phase.when ? phase.when + ' \u2014 ' + phase.goal : (f.intro || '')),
@@ -642,7 +563,7 @@
     html += '<div class="card"><div class="phase-when">' + esc(phase.when || '') + '</div><div class="phase-name">' + esc(phase.name || '') + '</div><div class="phase-goal">' + esc(phase.goal || '') + '</div>' +
       '<ul class="phase-focus">' + (phase.focus || []).slice(0, 3).map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>' +
       '<button class="btn small soft mt8" data-act="open-roadmap">' + icon('map') + ' Open full roadmap</button></div>';
-    const nextLesson = orderedLessons('full').find((l) => !state.doneLessons[l.id]);
+    const nextLesson = orderedLessons().find((l) => !state.doneLessons[l.id]);
     html += '<div class="section-head"><div class="h2">' + (doneLessons ? 'Continue learning' : 'Start here') + '</div><button class="link-btn" data-go="#/learn">All lessons</button></div>';
     if (nextLesson) {
       html += lessonCardHTML(nextLesson);
@@ -657,11 +578,11 @@
   /* ------------------------------------------------------------------ learn */
   function renderLearn() {
     const top = topbarHTML({
-      kicker: state.track === 'sprint' ? 'Sprint · 4-day plan' : 'Full Prep · Next attempt',
+      kicker: 'Full Prep · Complete course',
       title: 'Learn',
       actions: TOP_ACTIONS
     });
-    const pool = orderedLessons(state.track);
+    const pool = orderedLessons();
     const counts = { All: pool.length, Strategy: 0, Maths: 0, Reasoning: 0, GA: 0, Bookmarked: 0 };
     pool.forEach((l) => {
       counts[l.subject] = (counts[l.subject] || 0) + 1;
@@ -690,29 +611,22 @@
       });
       if (!any) html += '<div class="empty"><b>No lessons in this filter.</b></div>';
     }
-    if (state.track === 'sprint') {
-      const extra = LESSONS.length - pool.length;
-      html += '<div class="note-box mt24"><strong>Sprint track shows ' + pool.length + ' must-do lessons.</strong> The other ' + extra + ' advanced lessons are part of Full Prep for the next attempt. ' +
-        '<button class="link-btn" data-act="set-track" data-track="full">Switch to Full Prep</button></div>';
-    } else {
-      html += '<div class="note-box mt24"><strong>Full Prep shows all ' + pool.length + ' lessons.</strong> Lessons marked <em>Sprint must-do</em> are the fastest route to your first 30\u201340 marks. Read one lesson, then practise 10\u201320 questions on it.</div>';
-    }
+    html += '<div class="note-box mt24"><strong>All ' + pool.length + ' lessons \u2014 the complete course.</strong> Read one lesson, then practise its chapter questions. Mixed practice and full mocks are in the Practice tab.</div>';
     return { top: top, view: '<div class="page">' + html + '</div>' };
   }
 
   /* ----------------------------------------------------------------- lesson */
   function renderLesson(r) {
     const l = LESSON_MAP[r.id];
-    let list = orderedLessons(state.track);
-    let idx = list.findIndex((x) => x.id === l.id);
-    if (idx < 0) { list = orderedLessons('full'); idx = list.findIndex((x) => x.id === l.id); }
+    const list = orderedLessons();
+    const idx = list.findIndex((x) => x.id === l.id);
     const prev = idx > 0 ? list[idx - 1] : null;
     const next = idx >= 0 && idx < list.length - 1 ? list[idx + 1] : null;
     const done = !!state.doneLessons[l.id];
     const bm = !!state.bookmarks[l.id];
     const top = topbarHTML({
       back: '#/learn',
-      kicker: (l.subject === 'GA' ? 'General Awareness' : l.subject) + (l.mustSprint ? ' · Sprint must-do' : ' · Full Prep'),
+      kicker: l.subject === 'GA' ? 'General Awareness' : l.subject,
       title: l.title,
       actions: '<button class="bookmark-btn tb-bm ' + (bm ? 'on' : '') + '" data-act="bookmark-lesson" data-id="' + l.id + '" aria-label="' + (bm ? 'Remove bookmark' : 'Bookmark lesson') + '" aria-pressed="' + bm + '">' + icon('bookmark') + '</button>'
     });
@@ -727,11 +641,7 @@
       '<h1 class="lesson-title">' + esc(l.title) + '</h1>' +
       '<p class="lesson-sub">' + esc(l.subtitle) + '</p>' +
       '<div class="lesson-meta"><span class="pill">' + icon('clock') + ' ' + l.read + ' min read</span>' +
-      (l.mustSprint ? '<span class="pill primary">Sprint must-do</span>' : '<span class="pill">Full Prep</span>') +
       (done ? '<span class="pill green">' + icon('check', 2.6) + ' Completed</span>' : '') + '</div></div>';
-    if (l.track === 'full' && state.track === 'sprint') {
-      html += '<div class="note-box mt12"><strong>Full Prep lesson.</strong> This chapter goes deeper than the sprint essentials and is part of the complete course \u2014 come back to it whenever you are ready to go deeper.</div>';
-    }
     html += '<div class="reader-tools"><div class="font-toggle" role="group" aria-label="Lesson text size">' + fontBtns + '</div>' +
       '<span class="small muted">' + (idx + 1) + ' of ' + list.length + '</span></div>';
     html += '<div class="lesson-intro">' + l.intro + '</div>';
@@ -748,7 +658,7 @@
         '</div>';
     } else if (l.subject !== 'Strategy') {
       const chapLabel = practiseSubject === 'GA' ? 'General Awareness' : practiseSubject;
-      html += '<div class="note-box"><strong>No dedicated bank questions for this full-prep extension yet.</strong> Practise the core chapters first, or try mixed ' + chapLabel + ' practice.</div>' +
+      html += '<div class="note-box"><strong>No dedicated bank questions for this chapter yet.</strong> Practise the core chapters first, or try mixed ' + chapLabel + ' practice.</div>' +
         '<button class="btn soft block" data-act="quick-subject" data-subject="' + practiseSubject + '">' + icon('edit') + ' Practise ' + chapLabel + ' questions</button>';
     }
     html += '</div>';
@@ -836,7 +746,7 @@
   }
   function openChapterSheet() {
     if (guardResume()) return;
-    const list = orderedLessons(state.track).filter((l) => chapterQuestions(l.id).length > 0);
+    const list = orderedLessons().filter((l) => chapterQuestions(l.id).length > 0);
     if (!list.length) { toast('No chapter practice available.'); return; }
     const SUB_ICON = { Strategy: 'map', Maths: 'edit', Reasoning: 'bulb', GA: 'book' };
     const SUB_CLS = { Strategy: '', Maths: '', Reasoning: 'violet', GA: 'amber' };
@@ -849,7 +759,7 @@
         rows += '<button class="mode-card ' + SUB_CLS[sub] + '" style="padding:11px 12px" data-act="start-chapter" data-lesson="' + l.id + '">' +
           '<span class="mode-ico" style="width:38px;height:38px">' + icon(SUB_ICON[sub] || 'book', 2) + '</span>' +
           '<span class="grow"><span class="mode-title" style="display:block;font-size:14.5px">' + esc(l.title) + '</span>' +
-          '<span class="mode-desc" style="display:block">' + (n > 10 ? '10 of ' + n : n) + ' question' + (n === 1 ? '' : 's') + (l.mustSprint ? '' : ' \u00b7 Full Prep') + '</span></span>' +
+          '<span class="mode-desc" style="display:block">' + (n > 10 ? '10 of ' + n : n) + ' question' + (n === 1 ? '' : 's') + '</span></span>' +
           '<span class="mode-chev">' + icon('right') + '</span></button>';
       });
       rows += '</div>';
@@ -1039,13 +949,13 @@
           cls = 'selected';
         }
         return '<button class="opt ' + cls + '" role="radio" aria-checked="' + (chosen === idx) + '" data-act="choose-opt" data-i="' + idx + '">' +
-          '<span class="opt-key">' + 'ABCD'.charAt(idx) + '</span><span class="opt-text">' + esc(opt) + '</span></button>';
+          '<span class="opt-key">' + optLetter(idx) + '</span><span class="opt-text">' + esc(opt) + '</span></button>';
       }).join('') +
       '</div>';
     if (aq.instant && has) {
       const ok = chosen === q.answer;
       html += '<div class="explain ' + (ok ? 'good' : 'bad') + '"><b>' + (ok ? 'Correct' : 'Not quite') + '</b>' +
-        (ok ? '' : '<div class="strong" style="margin-bottom:5px">Correct answer: ' + 'ABCD'.charAt(q.answer) + '. ' + esc(q.options[q.answer]) + '</div>') +
+        (ok ? '' : '<div class="strong" style="margin-bottom:5px">Correct answer: ' + optLetter(q.answer) + '. ' + esc(q.options[q.answer]) + '</div>') +
         esc(q.explain) + '</div>';
     }
     html += '<div class="row mt12" style="justify-content:space-between">' +
@@ -1258,8 +1168,8 @@
         const pill = st === 'correct' ? '<span class="pill green">Correct</span>' : st === 'wrong' ? '<span class="pill red">Wrong</span>' : '<span class="pill">Skipped</span>';
         let ans = '';
         if (st === 'skipped') ans = '<span class="muted">You skipped this question.</span>';
-        else ans = '<span class="' + (st === 'correct' ? 'good' : 'bad') + '">Your answer: ' + 'ABCD'.charAt(item.chosen) + '. ' + esc(item.options[item.chosen]) + '</span>';
-        if (st !== 'correct') ans += '<span class="good">Correct answer: ' + 'ABCD'.charAt(item.answer) + '. ' + esc(item.options[item.answer]) + '</span>';
+        else ans = '<span class="' + (st === 'correct' ? 'good' : 'bad') + '">Your answer: ' + optLetter(item.chosen) + '. ' + esc(item.options[item.chosen]) + '</span>';
+        if (st !== 'correct') ans += '<span class="good">Correct answer: ' + optLetter(item.answer) + '. ' + esc(item.options[item.answer]) + '</span>';
         return '<div class="card review-item">' +
           '<div class="ri-head"><span class="ri-num">Q' + item.n + '</span><span class="tag ' + tagClass(item.subject) + '">' + esc(subjectLabel(item.subject)) + '</span><span class="pill">' + esc(item.topic) + '</span>' + pill + '</div>' +
           '<div class="ri-q">' + esc(item.q) + '</div>' +
@@ -1390,7 +1300,7 @@
           '<div class="ri-head"><span class="tag ' + tagClass(e.manual ? e.subject : e.subject) + '">' + esc(errorSubjectLabel(e)) + '</span><span class="pill">' + esc(e.topic || 'General') + '</span>' +
           (e.resolved ? '<span class="pill green">' + icon('check', 2.6) + ' Resolved</span>' : '<span class="pill amber">Open' + (e.misses > 1 ? ' \u00b7 missed ' + e.misses + 'x' : '') + '</span>') + '</div>' +
           '<div class="ri-q mt8">' + esc(q ? q.q : (e.note || '')) + '</div>' +
-          (q && e.chosen !== null && e.chosen !== undefined && !e.resolved ? '<div class="small muted mt4">Last wrong choice: ' + 'ABCD'.charAt(e.chosen) + '. ' + esc(q.options[e.chosen]) + '</div>' : '') +
+          (q && e.chosen !== null && e.chosen !== undefined && !e.resolved ? '<div class="small muted mt4">Last wrong choice: ' + optLetter(e.chosen) + '. ' + esc(q.options[e.chosen]) + '</div>' : '') +
           '<div class="tiny muted mt8">' + (e.source ? esc(e.source) + ' \u00b7 ' : (e.manual ? 'Added manually \u00b7 ' : '')) + fmtShortDate(when) + '</div>' +
           '<div class="row wrap mt12" style="gap:8px">' +
           (q && !e.resolved ? '<button class="btn small primary" data-act="practice-error-q" data-qid="' + q.id + '">' + icon('edit') + ' Practise</button>' : '') +
@@ -1436,7 +1346,7 @@
       let cls = '';
       if (i === q.answer) cls = 'correct';
       else if (chosen === i) cls = 'wrong';
-      return '<div class="opt ' + cls + ' locked" style="margin-top:8px"><span class="opt-key">' + 'ABCD'.charAt(i) + '</span><span class="opt-text">' + esc(o) + '</span></div>';
+      return '<div class="opt ' + cls + ' locked" style="margin-top:8px"><span class="opt-key">' + optLetter(i) + '</span><span class="opt-text">' + esc(o) + '</span></div>';
     }).join('');
     openSheet('<div class="sheet-handle"></div>' +
       '<div class="sheet-head"><div class="sheet-title">Review mistake</div><button class="icon-btn" data-act="close-sheet" aria-label="Close">' + icon('x') + '</button></div>' +
@@ -1511,7 +1421,7 @@
         '<span class="deck-counts">' + (ds.dueAll ? '<b>' + ds.dueAll + '</b> ready' : (ds.known === ds.total ? 'All learned' : '\u2014')) + '<br>' + ds.known + '/' + ds.total + ' learned</span>' +
         '</button>';
     }).join('');
-    html += '<div class="note-box mt16"><strong>How it works:</strong> tap a card to reveal the answer, then grade yourself. <em>Again</em> brings it back in 10 minutes, <em>Good</em> in 1 day, <em>Easy</em> in 3 days. New cards are always ready. In the Sprint track, study the <em>Sprint</em>-friendly topics: formulas, art &amp; culture, polity, geography, economy, science, static GK and current affairs.</div>';
+    html += '<div class="note-box mt16"><strong>How it works:</strong> tap a card to reveal the answer, then grade yourself. <em>Again</em> brings it back in 10 minutes, <em>Good</em> in 1 day, <em>Easy</em> in 3 days. New cards are always ready. Study a little every day and let the schedule bring missed cards back.</div>';
     html += '</div>';
     return { top: top, view: html };
   }
@@ -1609,67 +1519,18 @@
   /* ------------------------------------------------------------------ plan */
   function renderPlan() {
     const top = topbarHTML({
-      kicker: state.track === 'sprint' ? 'Sprint · 4-day plan' : 'Full Prep · Next attempt',
+      kicker: 'Full Prep · Complete course',
       title: 'Plan',
       actions: TOP_ACTIONS
     });
-    const tabs = state.track === 'sprint'
-      ? [['schedule', '4-day schedule'], ['exam', 'Exam-day plan']]
-      : [['roadmap', 'Roadmap'], ['syllabus', 'Syllabus'], ['mocks', 'Mocks'], ['library', 'Library'], ['research', 'Topper research']];
-    if (!ui.planTab[state.track] || !tabs.some((t) => t[0] === ui.planTab[state.track])) ui.planTab[state.track] = tabs[0][0];
-    const tab = ui.planTab[state.track];
+    const tabs = [['roadmap', 'Roadmap'], ['syllabus', 'Syllabus'], ['mocks', 'Mocks'], ['library', 'Library'], ['research', 'Topper research']];
+    if (!ui.planTab || !tabs.some((t) => t[0] === ui.planTab)) ui.planTab = tabs[0][0];
+    const tab = ui.planTab;
     const chips = '<div class="chips" aria-label="Plan sections">' + tabs.map((t) =>
       '<button class="chip ' + (tab === t[0] ? 'active' : '') + '" data-act="plan-tab" data-tab="' + t[0] + '">' + t[1] + '</button>'
     ).join('') + '</div>';
-    let body = '';
-    if (state.track === 'sprint') body = tab === 'exam' ? planExamDay() : planSprintSchedule();
-    else body = tab === 'roadmap' ? planFullRoadmap() : tab === 'syllabus' ? planFullSyllabus() : tab === 'mocks' ? planFullMocks() : tab === 'library' ? planFullLibrary() : planFullResearch();
+    const body = tab === 'roadmap' ? planFullRoadmap() : tab === 'syllabus' ? planFullSyllabus() : tab === 'mocks' ? planFullMocks() : tab === 'library' ? planFullLibrary() : planFullResearch();
     return { top: top, view: '<div class="page">' + chips + body + '</div>' };
-  }
-  function planSprintSchedule() {
-    const days = sprintDays();
-    ensureOpenDays();
-    let total = 0, done = 0;
-    days.forEach((d) => { total += d.tasks.length; done += dayDone(d); });
-    const pct = total ? Math.round(done / total * 100) : 0;
-    const t = TRACKS.sprint || {};
-    let html = '<div class="card mt12"><div class="eyebrow">Four days \u00b7 zero to marks</div><div class="h2 mt4">' + esc(t.title || '4-Day Sprint') + '</div>' +
-      '<p class="small muted mt8" style="line-height:1.55">' + esc(t.description || '') + '</p>' +
-      '<div class="between mt16 small strong"><span>' + done + ' of ' + total + ' tasks done</span><span>' + pct + '%</span></div>' +
-      '<div class="progress mt8"><i style="width:' + pct + '%"></i></div></div>';
-    html += '<div class="note-box mt12"><strong>Honest reality check:</strong> four days cannot cover the whole syllabus and this plan cannot guarantee selection. It targets roughly 32\u201342 marks from 48\u201368 accurate attempts \u2014 enough to give you a real shot, not a promise. Cutoffs depend on vacancies, competition and normalisation. Full Prep is your long game for the next attempt.</div>';
-    html += '<div class="section-head"><div class="h2">Day-by-day schedule</div><span class="small muted">Tap a day</span></div>';
-    html += '<div class="stack-12">' + days.map((d, i) => {
-      const open = !!ui.openDays[d.id];
-      const dn = dayDone(d);
-      const parts = d.label.split(' \u00b7 ');
-      return '<div class="acc card ' + (open ? 'open' : '') + '">' +
-        '<button class="acc-head" data-act="toggle-day" data-id="' + d.id + '" aria-expanded="' + open + '">' +
-        '<span class="acc-day"><small>DAY</small><b>' + (i + 1) + '</b></span>' +
-        '<span class="grow"><span class="acc-title" style="display:block">' + esc(d.title) + '</span><span class="acc-sub" style="display:block">' + esc(parts[1] || '') + ' \u00b7 ' + dn + '/' + d.tasks.length + ' done</span></span>' +
-        '<span class="acc-chev">' + icon('down') + '</span></button>' +
-        '<div class="acc-body">' + (d.focus ? '<p class="small muted" style="padding:0 4px 10px;line-height:1.5">' + esc(d.focus) + '</p>' : '') +
-        d.tasks.map((tk) => taskHTML(tk, !!state.tasks[tk.id])).join('') + '</div></div>';
-    }).join('') + '</div>';
-    html += '<div class="btn-row mt16"><button class="btn soft" data-act="plan-tab" data-tab="exam">' + icon('timer') + ' Exam-day battle plan</button></div>';
-    return html;
-  }
-  function planExamDay() {
-    const e = SPRINT.examDay;
-    if (!e) return '<div class="note-box mt12">No exam-day plan found.</div>';
-    let html = '<div class="card mt12"><div class="eyebrow">Exam day \u00b7 100 questions, 90 minutes</div><div class="h2 mt4">' + esc(e.title) + '</div>' +
-      '<p class="small muted mt8" style="line-height:1.55">' + esc(e.intro) + '</p></div>';
-    html += '<div class="card mt12"><div class="eyebrow">The 90-minute order</div><div class="mt8">' + (e.blocks || []).map((b) =>
-      '<div class="exam-block"><div class="exam-window">' + esc(b.window) + '</div><div><div class="exam-sec">' + esc(b.section) + '</div><div class="exam-plan">' + esc(b.plan) + '</div></div></div>'
-    ).join('') + '</div></div>';
-    html += '<div class="card mt12"><div class="eyebrow">Attempt targets</div><div class="mt8">' + (e.targets || []).map((t) =>
-      '<div class="between" style="padding:9px 0;border-bottom:1px dashed var(--line);align-items:flex-start"><span class="pill primary" style="flex:none">' + esc(t.label) + '</span><span class="small" style="text-align:right;line-height:1.45">' + esc(t.value) + '</span></div>'
-    ).join('') + '<p class="tiny muted" style="margin-top:10px">Targets are guides for pacing, not guarantees. Accuracy matters more than attempts.</p></div></div>';
-    html += '<div class="card mt12"><div class="eyebrow">Rules that protect your marks</div><ul class="rule-list">' + (e.rules || []).map((r) => '<li>' + esc(r) + '</li>').join('') + '</ul></div>';
-    html += '<div class="card mt12"><div class="eyebrow">Carry with you</div><ul class="rule-list">' + (e.documents || []).map((r) => '<li>' + esc(r) + '</li>').join('') + '</ul>' +
-      '<p class="tiny muted" style="margin-top:10px">Follow the official admit card and CEN instructions for your centre. Carry originals, reach early, and keep everything in one transparent folder.</p></div>';
-    html += '<div class="note-box mt12"><strong>After the exam:</strong> rest for 2\u20133 days, then switch to Full Prep. Log your honest attempt and mistakes while they are fresh.</div>';
-    return html;
   }
   function planFullRoadmap() {
     const f = FULL;
@@ -1740,7 +1601,7 @@
     html += '<div class="btn-row mt12"><button class="btn primary" data-act="open-mock-confirm">' + icon('timer') + ' Take full mock</button><button class="btn" data-act="open-mocklog-sheet">' + icon('plus') + ' Log a mock</button></div>';
     html += '<div class="section-head"><div class="h2">Mock history</div><button class="link-btn" data-go="#/history">All attempts</button></div>';
     if (!st.count) {
-      html += '<div class="empty"><div class="empty-ico">' + icon('target') + '</div><b>No full mocks yet</b><p>Start with a sectional test this week, then take one full mock every Sunday at the real exam time.</p></div>';
+      html += '<div class="empty"><div class="empty-ico">' + icon('target') + '</div><b>No full mocks yet</b><p>Start with a sectional test, then take one full mock every Sunday at the real exam time.</p></div>';
     } else {
       html += '<div>' + st.mocks.map((h) => historyRowHTML(h, !!h.manual)).join('') + '</div>';
     }
@@ -1928,7 +1789,7 @@
     if (!q) { toast('Question not found.'); return; }
     const opts = q.options.map((o, i) => {
       const ok = i === q.answer;
-      return '<div class="opt ' + (ok ? 'correct locked' : 'locked') + '"><span class="opt-key">' + 'ABCD'.charAt(i) + '</span><span class="opt-text">' + esc(o) + '</span></div>';
+      return '<div class="opt ' + (ok ? 'correct locked' : 'locked') + '"><span class="opt-key">' + optLetter(i) + '</span><span class="opt-text">' + esc(o) + '</span></div>';
     }).join('');
     openSheet('<div class="sheet-handle"></div>' +
       '<div class="sheet-head"><div class="sheet-title">Question bank</div><button class="icon-btn" data-act="close-sheet" aria-label="Close">' + icon('x') + '</button></div>' +
@@ -2040,7 +1901,7 @@
     state = normalizeState(st);
     save();
     applyPrefs();
-    ui.sprintDay = null; ui.openDays = null; ui.cardSession = null;
+    ui.cardSession = null;
     ui.learnSubject = 'All'; ui.cardSubject = 'All'; ui.errorFilter = 'open';
     ui.searchQuery = '';
     bypassGuard = true;
@@ -2063,7 +1924,7 @@
       danger: true,
       onConfirm: function () {
         state = defaultState();
-        ui.sprintDay = null; ui.openDays = null; ui.cardSession = null;
+        ui.cardSession = null;
         ui.learnSubject = 'All'; ui.cardSubject = 'All'; ui.errorFilter = 'open';
         save();
         applyPrefs();
@@ -2146,13 +2007,6 @@
       case 'ask-reset':
         askReset();
         break;
-      case 'set-track':
-        if (data.track === 'sprint' || data.track === 'full') {
-          state.track = data.track;
-          save();
-          render();
-        }
-        break;
       case 'search-back':
         go(ui.searchReturn || '#/today');
         break;
@@ -2178,10 +2032,6 @@
         if (currentRoute && currentRoute.name === 'learn') refresh(); else updateBookmarkButtons(id);
         break;
       }
-      case 'pick-day':
-        ui.sprintDay = Number(data.i);
-        render();
-        break;
       case 'quick-mixed':
         startPractice('Mixed');
         break;
@@ -2399,11 +2249,6 @@
         refresh();
         break;
       }
-      case 'toggle-day':
-        if (!ui.openDays) ui.openDays = {};
-        ui.openDays[data.id] = !ui.openDays[data.id];
-        refresh();
-        break;
       case 'toggle-milestone': {
         const id = data.id;
         if (state.milestones[id]) delete state.milestones[id];
@@ -2421,15 +2266,11 @@
         break;
       }
       case 'plan-tab':
-        ui.planTab[state.track] = data.tab;
+        ui.planTab = data.tab;
         render();
         break;
-      case 'open-exam-tab':
-        ui.planTab[state.track] = 'exam';
-        go('#/plan');
-        break;
       case 'open-roadmap':
-        ui.planTab.full = 'roadmap';
+        ui.planTab = 'roadmap';
         go('#/plan');
         break;
       case 'card-subject':

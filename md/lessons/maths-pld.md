@@ -2,7 +2,7 @@
 
 > Cost price, selling price, marked price — and which one is the base.
 
-**Subject:** Maths · **Chapter 2 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
+**Subject:** Maths · **Chapter 2 of 13** · **Read time:** 8 min
 
 Profit and discount questions are formula questions once you identify the base. Profit/loss is calculated on cost price; discount is calculated on marked price. If you mix those two up, every answer goes wrong.
 
@@ -62,7 +62,7 @@ Two discounts of a% and b% give a net discount of:
 
 **Shortcut:** if an item has two successive discounts of 20% and 10%, it is not 30% off. It is 28% off. The second discount acts on the already-reduced price.
 
-## 5 · Profit/loss on equal articles (full-prep extension)
+## 5 · Profit/loss on equal articles (extension)
 
 If two articles are sold at the same SP — one at a gain of g% and one at a loss of l% — take the CP of each separately and add. Do not average the two percentages.
 
@@ -70,7 +70,7 @@ Total SP = 2S; total CP = S×100/(100+g) + S×100/(100−l). Compare total SP wi
 
 CP₁ = 990/1.1 = 900; CP₂ = 990/0.9 = 1100; total CP = 2000; total SP = 1980 → loss ₹20 → **1% loss**. When the profit% and loss% are equal (r%) and the selling prices are equal, there is always a net loss of `r²/100 %`. For 10%, loss = 1%.
 
-> 💡 **Sprint advice:** skip this extension if it confuses you. The basic formulas above are enough for direct exam questions.
+> 💡 **Exam advice:** if this extension confuses you, return to it after the basic formulas above. They are enough for direct exam questions.
 
 ## Remember this
 
@@ -130,4 +130,13 @@ CP₁ = 990/1.1 = 900; CP₂ = 990/0.9 = 1100; total CP = 2000; total SP = 1980 
 
 ---
 
-**Previous chapter:** [Percentage from zero](maths-percentage.md) · **Next chapter:** [Simple & compound interest](maths-interest.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+profit+loss+discount)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
+**Previous chapter:** [Percentage from zero](maths-percentage.md) · **Next chapter:** [Simple & compound interest](maths-interest.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

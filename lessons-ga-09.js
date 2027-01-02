@@ -2,9 +2,7 @@
 (window.NTPC.lessons = window.NTPC.lessons || []).push(
   {
     id: "ga-computer",
-    track: "both",
     subject: "GA",
-    mustSprint: true,
     title: "Computer awareness: every one-liner RRB asks",
     subtitle: "Hardware, memory, shortcuts, internet, MS Office and the channel's exact list.",
     read: 10,
@@ -121,7 +119,7 @@
 <li><strong>Email:</strong> electronic mail; parts of an email — To, Cc (carbon copy — visible to all), Bcc (blind carbon copy — hidden recipients), Subject, Body, Attachment. <strong>Spam</strong> = unwanted bulk email; <strong>phishing</strong> = fake emails/sites that steal passwords/bank details; <strong>malware</strong> = malicious software (virus, worm, trojan, ransomware, spyware); <strong>firewall</strong> = filters network traffic; <strong>antivirus</strong> = detects/removes malware; <strong>encryption</strong> = converting readable data into coded form; <strong>OTP</strong> = one-time password; <strong>2FA</strong> = two-factor authentication.</li>
 <li><strong>AI &amp; emerging terms (useful for 2026–27 GA):</strong> <strong>Artificial Intelligence</strong> — machines performing tasks that need human intelligence; <strong>Machine Learning</strong> — systems learn from data; <strong>Generative AI</strong> — creates text/images/code (ChatGPT, Gemini, etc.); <strong>LLM</strong> — large language model; <strong>cloud computing</strong>, <strong>IoT</strong> (Internet of Things — smart devices connected to the internet), <strong>blockchain</strong> (distributed ledger behind cryptocurrencies), <strong>5G/6G</strong> mobile networks, <strong>quantum computing</strong> (qubits), <strong>edge computing</strong>.</li>
 </ul>
-<div class="callout"><strong>Sprint revision for computers:</strong> <strong>1 byte = 8 bits; RAM volatile, ROM non-volatile; virtual memory = disk as RAM extension; many tabs = RAM/CPU load.</strong> Input: keyboard, mouse, scanner, MICR (cheques), OMR (answer sheets), OCR (text), joystick, mic, webcam, card reader. Output: VDU/monitor, printer, plotter (maps/blueprints), speaker, projector. Both: touchscreen. Shortcuts: Ctrl+T new tab, Ctrl+Tab next tab, Ctrl+S save, Ctrl+F find, Ctrl+C/V/X, Ctrl+Z/Y. Mouse = Douglas Engelbart. VDU = Visual Display Unit, VGA = Video Graphics Array. Impact printers = daisy wheel + dot-matrix. WWW = Tim Berners-Lee.</div>`
+<div class="callout"><strong>Quick revision for computers:</strong> <strong>1 byte = 8 bits; RAM volatile, ROM non-volatile; virtual memory = disk as RAM extension; many tabs = RAM/CPU load.</strong> Input: keyboard, mouse, scanner, MICR (cheques), OMR (answer sheets), OCR (text), joystick, mic, webcam, card reader. Output: VDU/monitor, printer, plotter (maps/blueprints), speaker, projector. Both: touchscreen. Shortcuts: Ctrl+T new tab, Ctrl+Tab next tab, Ctrl+S save, Ctrl+F find, Ctrl+C/V/X, Ctrl+Z/Y. Mouse = Douglas Engelbart. VDU = Visual Display Unit, VGA = Video Graphics Array. Impact printers = daisy wheel + dot-matrix. WWW = Tim Berners-Lee.</div>`
       }
     ],
     takeaways: [

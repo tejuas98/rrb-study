@@ -2,7 +2,7 @@
 
 > The LCM method makes most of these one-minute questions.
 
-**Subject:** Maths · **Chapter 5 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 7 min
+**Subject:** Maths · **Chapter 5 of 13** · **Read time:** 7 min
 
 Never add days to find how long two people take together — add their one-day work. The LCM method turns fractions into whole units and is far easier to calculate under exam pressure.
 
@@ -113,4 +113,13 @@ A filling pipe has positive work; a leaking/emptying pipe has negative work.
 
 ---
 
-**Previous chapter:** [Ratio, average & ages](maths-ratio-average.md) · **Next chapter:** [Speed, time, distance — trains & boats](maths-speed.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+time+and+work+pipes+cisterns)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
+**Previous chapter:** [Ratio, average & ages](maths-ratio-average.md) · **Next chapter:** [Speed, time, distance — trains & boats](maths-speed.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

@@ -1,10 +1,10 @@
-# Full Prep: calendar, clock, Venn & non-verbal
+# Calendar, clock, Venn & non-verbal
 
-> The remaining Reasoning chapters — formulas, rules and a practice plan.
+> Formulas, rules and a practice plan for the remaining Reasoning chapters.
 
-**Subject:** Reasoning · **Chapter 8 of 16** · **Full Prep** · **Read time:** 10 min
+**Subject:** Reasoning · **Chapter 8 of 16** · **Read time:** 10 min
 
-These topics appear in NTPC reasoning at basic-to-moderate level. They are not worth cramming; learn them one at a time in Full Prep after your core arithmetic and one-line reasoning are strong.
+These topics appear in NTPC reasoning at basic-to-moderate level. They are not worth cramming; learn them one at a time after your core arithmetic and one-line reasoning are strong.
 
 ## 1 · Calendar
 
@@ -56,7 +56,7 @@ Other facts: hands coincide 11 times in 12 hours; the minute hand gains 55 minut
 - **Figure counting:** count smallest triangles/squares, then size-2, size-3 combinations systematically; do not just guess.
 - **Embedded figure:** find the exact outline hidden inside the complex figure; rotate mentally if needed.
 
-> 💡 **Full Prep plan:** one topic per week, 20–30 questions per topic, then a mixed reasoning sectional. Start with mirror/water images (quick marks) before complex paper folding.
+> 💡 **Study plan:** one topic per week, 20–30 questions per topic, then a mixed reasoning sectional. Start with mirror/water images (quick marks) before complex paper folding.
 
 ## Remember this
 
@@ -66,7 +66,7 @@ Other facts: hands coincide 11 times in 12 hours; the minute hand gains 55 minut
 - Angle = |30H − 5.5M|; take the smaller angle if >180°.
 - n(A∪B) = n(A) + n(B) − n(A∩B); neither = total − union.
 - Mirror swaps left-right; water swaps top-bottom.
-- Full Prep: topic-wise practice + PYQs; learn steadily rather than cramming.
+- Extensions: topic-wise practice + PYQs; learn steadily rather than cramming.
 
 ---
 
@@ -126,4 +126,13 @@ Other facts: hands coincide 11 times in 12 hours; the minute hand gains 55 minut
 
 ---
 
-**Previous chapter:** [Seating arrangement & puzzles](reason-puzzles.md) · **Next chapter:** [Analytical reasoning from zero](reason-analytical.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+reasoning+calendar+clock+venn+non+verbal)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
+**Previous chapter:** [Seating arrangement & puzzles](reason-puzzles.md) · **Next chapter:** [Analytical reasoning from zero](reason-analytical.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

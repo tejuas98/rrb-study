@@ -2,7 +2,7 @@
 
 > Find the relationship first; then apply the same relationship.
 
-**Subject:** Reasoning · **Chapter 1 of 16** · **Sprint must-do (also in Full Prep)** · **Read time:** 7 min
+**Subject:** Reasoning · **Chapter 1 of 16** · **Read time:** 7 min
 
 Analogy asks: A is related to B in the same way C is related to what? Odd one out asks: which item does not belong to the group? Both are pattern-recognition questions, and both can be solved in under 30 seconds once you know what to look for.
 
@@ -119,4 +119,13 @@ Ask: what do three of these share that the fourth does not? Check categories in 
 
 ---
 
-**Previous chapter:** [Elementary statistics & probability](maths-statistics.md) · **Next chapter:** [Number & letter series](reason-series.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+reasoning+analogy+odd+one+out)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
+**Previous chapter:** [Elementary statistics & probability](maths-statistics.md) · **Next chapter:** [Number & letter series](reason-series.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

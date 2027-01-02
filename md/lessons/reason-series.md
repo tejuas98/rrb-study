@@ -2,7 +2,7 @@
 
 > Check differences first; then ratios, squares and alternating patterns.
 
-**Subject:** Reasoning · **Chapter 2 of 16** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
+**Subject:** Reasoning · **Chapter 2 of 16** · **Read time:** 8 min
 
 A series is a sequence with a hidden rule. Most NTPC series use only five rules: add a changing number, multiply, squares/cubes, primes, or alternate between two series. If you check in the right order, you will not waste 60 seconds guessing.
 
@@ -135,4 +135,13 @@ You may see a mixed string like `5 R T 7 # A 9 & K 2` followed by "How many numb
 
 ---
 
-**Previous chapter:** [Analogy & odd one out](reason-analogy-odd.md) · **Next chapter:** [Coding–decoding](reason-coding.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+reasoning+number+letter+series)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
+**Previous chapter:** [Analogy & odd one out](reason-analogy-odd.md) · **Next chapter:** [Coding–decoding](reason-coding.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

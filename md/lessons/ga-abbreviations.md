@@ -2,7 +2,7 @@
 
 > Government, banking, railway, defence, international organisations, science, computer and everyday abbreviations in organised tables.
 
-**Subject:** General Awareness · **Chapter 17 of 20** · **Full Prep** · **Read time:** 12 min
+**Subject:** General Awareness · **Chapter 17 of 20** · **Read time:** 12 min
 
 Abbreviation questions are guaranteed easy marks: if you know the full form, you get the mark in five seconds. The syllabus asks for 'Abbreviations' in General Awareness, and NTPC also uses them in Computer and Railway questions. The trick is not to memorise a random list but to group them by field — finance, railways, defence, international organisations, science and computers — and revise each group as a table. This chapter does exactly that.
 
@@ -458,4 +458,13 @@ An **abbreviation** is a shortened form of a word or phrase (RBI = Reserve Bank 
 
 ---
 
-**Previous chapter:** [World & social–economic geography from zero](ga-world-geography.md) · **Next chapter:** [Transport systems from zero](ga-transport.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=important+abbreviations+and+full+forms+GK)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
+**Previous chapter:** [World & social–economic geography from zero](ga-world-geography.md) · **Next chapter:** [Transport systems from zero](ga-transport.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

@@ -2,7 +2,7 @@
 
 > Classical languages, ancient epics, Bhakti & Sufi poets, modern authors, regional writers and literary awards.
 
-**Subject:** General Awareness · **Chapter 14 of 20** · **Full Prep** · **Read time:** 12 min
+**Subject:** General Awareness · **Chapter 14 of 20** · **Read time:** 12 min
 
 Indian literature questions in RRB NTPC are mostly direct pairs: who wrote a famous book, which language is classical, which award is the highest literary honour, or which author won the Nobel or Jnanpith. This chapter builds the full picture from the beginning — ancient Sanskrit and Tamil works, medieval Bhakti and Sufi poetry, modern Indian writing in English and regional languages, and the awards and institutions — with tables and memory tricks so the pairs stay in your head.
 
@@ -238,4 +238,13 @@ Modern Indian writing covers the 19th and 20th centuries: the national awakening
 
 ---
 
-**Previous chapter:** [Full Prep: environment, science–tech & the current-affairs system](ga-full-environment-tech.md) · **Next chapter:** [Monuments & places from zero](ga-monuments.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=Indian+literature+GK+for+competitive+exams)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
+**Previous chapter:** [Environment, science–tech & the current-affairs system](ga-full-environment-tech.md) · **Next chapter:** [Monuments & places from zero](ga-monuments.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

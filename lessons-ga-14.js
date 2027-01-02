@@ -1,10 +1,8 @@
-/* General Awareness Full Prep extra 3 — literature, monuments & places, world geography, abbreviations, transport, personalities & organisations */
+/* General Awareness extension 3 — literature, monuments & places, world geography, abbreviations, transport, personalities & organisations */
 (window.NTPC.lessons = window.NTPC.lessons || []).push(
 {
     id: "ga-literature",
-    track: "full",
     subject: "GA",
-    mustSprint: false,
     title: "Indian literature from zero",
     subtitle: "Classical languages, ancient epics, Bhakti & Sufi poets, modern authors, regional writers and literary awards.",
     read: 12,
@@ -172,9 +170,7 @@
 
   {
     id: "ga-monuments",
-    track: "full",
     subject: "GA",
-    mustSprint: false,
     title: "Monuments & places from zero",
     subtitle: "UNESCO World Heritage Sites, famous monuments and their builders, natural landmarks, dams and city nicknames.",
     read: 12,
@@ -402,9 +398,7 @@
 
   {
     id: "ga-world-geography",
-    track: "full",
     subject: "GA",
-    mustSprint: false,
     title: "World & social–economic geography from zero",
     subtitle: "Earth basics, continents and oceans, world rivers and mountains, capitals and currencies, and human/economic geography.",
     read: 12,
@@ -595,9 +589,7 @@ Earth turns 360° in 24 hours = 15° per hour. 90° ÷ 15° = 6 hours ahead.</di
 
 {
     id: "ga-abbreviations",
-    track: "full",
     subject: "GA",
-    mustSprint: false,
     title: "Abbreviations & full forms from zero",
     subtitle: "Government, banking, railway, defence, international organisations, science, computer and everyday abbreviations in organised tables.",
     read: 12,
@@ -1002,9 +994,7 @@ Earth turns 360° in 24 hours = 15° per hour. 90° ÷ 15° = 6 hours ahead.</di
 
   {
     id: "ga-transport",
-    track: "full",
     subject: "GA",
-    mustSprint: false,
     title: "Transport systems from zero",
     subtitle: "Indian Railways, roads, aviation, waterways, ports, pipelines, freight corridors and multimodal logistics — facts NTPC loves.",
     read: 12,
@@ -1226,9 +1216,7 @@ Earth turns 360° in 24 hours = 15° per hour. 90° ÷ 15° = 6 hours ahead.</di
 
 {
     id: "ga-personalities",
-    track: "full",
     subject: "GA",
-    mustSprint: false,
     title: "Great personalities & awards from zero",
     subtitle: "National awards, Bharat Ratna, freedom fighters, scientists, artists, sportspersons and the famous titles attached to them.",
     read: 12,
@@ -1459,9 +1447,7 @@ Earth turns 360° in 24 hours = 15° per hour. 90° ÷ 15° = 6 hours ahead.</di
 
   {
     id: "ga-organizations",
-    track: "full",
     subject: "GA",
-    mustSprint: false,
     title: "Organisations & institutions from zero",
     subtitle: "United Nations system, world financial and trade bodies, regional groupings, and India's constitutional, regulatory, research and railway organisations with headquarters.",
     read: 12,

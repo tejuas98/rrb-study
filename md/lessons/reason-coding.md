@@ -2,7 +2,7 @@
 
 > Letter shifts, reverse alphabet, digit codes and substitutions.
 
-**Subject:** Reasoning · **Chapter 3 of 16** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
+**Subject:** Reasoning · **Chapter 3 of 16** · **Read time:** 8 min
 
 Coding–decoding looks scary because it is a jumble of letters. Underneath, there are only a few patterns. Write the letters with their positions and test each pattern one by one.
 
@@ -120,4 +120,13 @@ Sometimes letters are coded as their position numbers, or as sums/products of po
 
 ---
 
-**Previous chapter:** [Number & letter series](reason-series.md) · **Next chapter:** [Blood relations & direction sense](reason-blood-direction.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+reasoning+coding+decoding)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
+**Previous chapter:** [Number & letter series](reason-series.md) · **Next chapter:** [Blood relations & direction sense](reason-blood-direction.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

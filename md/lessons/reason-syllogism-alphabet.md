@@ -2,7 +2,7 @@
 
 > Venn diagrams for logic; careful filtering for letter–symbol questions.
 
-**Subject:** Reasoning · **Chapter 6 of 16** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
+**Subject:** Reasoning · **Chapter 6 of 16** · **Read time:** 8 min
 
 Syllogism is about what must be true in every possible case, not what is likely. Alphabet and word-formation questions are punctuation marks: easy if you slow down and follow the exact instruction.
 
@@ -155,4 +155,13 @@ You may get a string like `7 R # 4 A M 2 @ K 9` and a condition such as "number 
 
 ---
 
-**Previous chapter:** [Ranking & mathematical operations](reason-ranking-ops.md) · **Next chapter:** [Seating arrangement & puzzles](reason-puzzles.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+reasoning+syllogism+alphabet+word+formation)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
+**Previous chapter:** [Ranking & mathematical operations](reason-ranking-ops.md) · **Next chapter:** [Seating arrangement & puzzles](reason-puzzles.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

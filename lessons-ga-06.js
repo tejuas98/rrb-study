@@ -2,9 +2,7 @@
 (window.NTPC.lessons = window.NTPC.lessons || []).push(
   {
     id: "ga-physics",
-    track: "both",
     subject: "GA",
-    mustSprint: true,
     title: "Physics one-liners that actually get asked",
     subtitle: "Units, motion, light, electricity and the channel's exact science facts.",
     read: 11,

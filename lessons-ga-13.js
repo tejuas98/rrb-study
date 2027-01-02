@@ -1,14 +1,12 @@
-/* General Awareness Full Prep extra 2 — environment, science & technology, current-affairs system */
+/* General Awareness extension 2 — environment, science & technology, current-affairs system */
 (window.NTPC.lessons = window.NTPC.lessons || []).push(
   {
     id: "ga-full-environment-tech",
-    track: "full",
     subject: "GA",
-    mustSprint: false,
-    title: "Full Prep: environment, science–tech & the current-affairs system",
+    title: "Environment, science–tech & the current-affairs system",
     subtitle: "Climate conventions, space and defence, biotech, computers and a repeatable monthly CA method.",
     read: 15,
-    intro: "This is the Full Prep layer for the science-and-technology and environment questions that go beyond one-liners, plus a concrete system for collecting current affairs for the next attempt. You cannot 'finish' current affairs — you can only build a habit that keeps converting news into exam facts. Read this once in Phase 1, then use the workflow section every week.",
+    intro: "This chapter goes deeper into the science-and-technology and environment questions that go beyond one-liners, plus a concrete system for collecting current affairs for your exam. You cannot 'finish' current affairs — you can only build a habit that keeps converting news into exam facts. Read this once in Phase 1, then use the workflow section every week.",
     sections: [
       {
         h: "1 · Ecology & environment — the concepts behind the news",
@@ -33,7 +31,7 @@
 <div class="callout"><strong>How to study science &amp; tech for NTPC:</strong> NTPC rarely asks deep technical details. It asks <strong>names, firsts, locations and full forms</strong> — Chandrayaan-3 landing date (23 August 2023), Aditya-L1 (L1), Apsara (1956), BrahMos (India–Russia), Agni-V (ICBM class), National Quantum Mission (2023), India Semiconductor Mission, IndiaAI Mission (2024), DPDP Act 2023, Vikram-S (first private rocket, 2022). Make a one-page table of <em>Mission/Project → Year → Ministry/Agency → One-line purpose</em> and revise it monthly.</div>`
       },
       {
-        h: "3 · The current-affairs system for the next attempt",
+        h: "3 · The current-affairs system for your preparation",
         body: `<p>Current affairs is where most aspirants waste the most time: ten PDFs, five Telegram channels, zero recall. The fix is a small system, run daily, with a fixed source list and a revision cycle. You can start this system straight away.</p>
 <ol>
 <li><strong>Choose one daily source (20–30 minutes).</strong> A newspaper's national/editorial page plus a monthly compilation is enough. Add one monthly magazine/capsule (any standard one) and one official PIB press-release scan for schemes and appointments. Do not add a second daily source unless the first is consistently finished.</li>

@@ -2,7 +2,7 @@
 
 > Units, motion, light, electricity and the channel's exact science facts.
 
-**Subject:** General Awareness · **Chapter 6 of 20** · **Sprint must-do (also in Full Prep)** · **Read time:** 11 min
+**Subject:** General Awareness · **Chapter 6 of 20** · **Read time:** 11 min
 
 RRB science is not a physics degree. It asks definitions, units, formulas and everyday 'why' questions. This lesson gives you the minimum you must know, explains each formula in plain words, and ends with the channel-flagged facts (mirage, Ohm's law, R = ρL/A, Apsara) that are most likely to appear.
 
@@ -169,4 +169,13 @@ RRB science is not a physics degree. It asks definitions, units, formulas and ev
 
 ---
 
-**Previous chapter:** [Economy: money, banks, budget & taxes](ga-economy.md) · **Next chapter:** [Chemistry: bonds, reactions & everyday chemicals](ga-chemistry.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+physics+GK+science)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
+**Previous chapter:** [Economy: money, banks, budget & taxes](ga-economy.md) · **Next chapter:** [Chemistry: bonds, reactions & everyday chemicals](ga-chemistry.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

@@ -1,6 +1,6 @@
 /* Railway Prep service worker — offline-first, versioned cache.
    Bump VERSION whenever any app file changes so clients get the new build. */
-const VERSION = 'railway-prep-v4';
+const VERSION = 'railway-prep-v5';
 const CACHE = VERSION;
 const ASSETS = [
   './',

@@ -2,7 +2,7 @@
 
 > Decide which conclusions logically follow from a statement — using strict logic, not opinion.
 
-**Subject:** Reasoning · **Chapter 12 of 16** · **Full Prep** · **Read time:** 11 min
+**Subject:** Reasoning · **Chapter 12 of 16** · **Read time:** 11 min
 
 A statement–conclusion question gives a short statement (a fact, report or announcement) and two or more conclusions. You must decide which conclusion follows from the statement alone. 'Follows' has a strict meaning: if the statement is true, the conclusion must also be true. Your personal opinion, general knowledge or likely consequences do not count unless the statement logically forces them. This chapter builds that strict habit with clear rules and worked examples.
 
@@ -221,4 +221,13 @@ Some statement–conclusion questions use categorical sentences (all, some, no).
 
 ---
 
-**Previous chapter:** [Data sufficiency from zero](reason-data-sufficiency.md) · **Next chapter:** [Statement & courses of action](reason-courses-action.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=statement+and+conclusion+reasoning+for+competitive+exams)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
+**Previous chapter:** [Data sufficiency from zero](reason-data-sufficiency.md) · **Next chapter:** [Statement & courses of action](reason-courses-action.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

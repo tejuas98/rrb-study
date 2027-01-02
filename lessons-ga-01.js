@@ -2,9 +2,7 @@
 (window.NTPC.lessons = window.NTPC.lessons || []).push(
   {
     id: "ga-art-culture",
-    track: "both",
     subject: "GA",
-    mustSprint: true,
     title: "Art & culture: the easiest GA marks",
     subtitle: "Classical dances, folk arts, UNESCO tags and academies — learn the pairs.",
     read: 9,

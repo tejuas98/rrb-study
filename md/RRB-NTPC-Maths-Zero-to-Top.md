@@ -2,23 +2,23 @@
 
 **13 complete chapters** · **78 chapter-practice questions with step-by-step solutions** · zero-base explanations, worked examples, memory hooks and "Remember this" boxes.
 
-> **How this book works:** read one chapter slowly (concept → worked examples → "Remember this"), then solve the **Chapter practice** at the end of that chapter, check each **How to solve**, and only then move to the next chapter. Every chapter is included below in full. The chapter links open the same chapter as a single file with the practice and next-chapter link at the end.
+> **How this book works:** read one chapter slowly (concept → worked examples → "Remember this"), then solve the **Chapter practice** at the end of that chapter, check each **How to solve**, and only then move to the next chapter. Every chapter is included below in full. The chapter links open the same chapter as a single file. A completely optional lecture link sits at the very end of each chapter — use it only if a topic still feels unclear.
 
 ## Chapters in this book
 
-1. [Percentage from zero](lessons/maths-percentage.md) — The parent of profit–loss, interest, discount and data interpretation. · *7 practice Qs* **(Sprint must-do)**
-2. [Profit, loss & discount](lessons/maths-pld.md) — Cost price, selling price, marked price — and which one is the base. · *4 practice Qs* **(Sprint must-do)**
-3. [Simple & compound interest](lessons/maths-interest.md) — Two formulas, a few variations, and free marks if you read carefully. · *5 practice Qs* **(Sprint must-do)**
-4. [Ratio, average & ages](lessons/maths-ratio-average.md) — Turn words into a single 'unit' and solve most questions without algebra. · *8 practice Qs* **(Sprint must-do)**
-5. [Time & work, pipes & cisterns](lessons/maths-time-work.md) — The LCM method makes most of these one-minute questions. · *4 practice Qs* **(Sprint must-do)**
-6. [Speed, time, distance — trains & boats](lessons/maths-speed.md) — One formula, careful units, and relative speed. · *4 practice Qs* **(Sprint must-do)**
-7. [Number system, BODMAS & simplification](lessons/maths-number-bodmas.md) — The order of operations, divisibility shortcuts and calculation basics. · *10 practice Qs* **(Sprint must-do)**
-8. [Mensuration, mean & easy DI](lessons/maths-mensuration.md) — Formula recall + one careful look at units = direct marks. · *4 practice Qs* **(Sprint must-do)**
-9. [Full Prep: algebra, geometry, trigonometry & probability](lessons/maths-full-extra.md) — The extra chapters to master in Full Prep — with the formulas you will reuse. *(Full Prep)*
-10. [Decimals & fractions from zero](lessons/maths-decimals-fractions.md) — Place value, decimal operations, fraction types and comparison — the base of every calculation. · *8 practice Qs* *(Full Prep)*
-11. [Elementary algebra from zero](lessons/maths-algebra.md) — Variables, expressions, identities, linear equations, word problems and quadratic basics. · *8 practice Qs* *(Full Prep)*
-12. [Geometry & trigonometry from zero](lessons/maths-geometry-trig.md) — Angles, triangles, circles, polygons, coordinate basics and right-triangle trigonometry with heights & distances. · *8 practice Qs* *(Full Prep)*
-13. [Elementary statistics & probability](lessons/maths-statistics.md) — Mean, median, mode, range, frequency tables, chart reading and basic probability — step by step. · *8 practice Qs* *(Full Prep)*
+1. [Percentage from zero](lessons/maths-percentage.md) — The parent of profit–loss, interest, discount and data interpretation. · *7 practice Qs*
+2. [Profit, loss & discount](lessons/maths-pld.md) — Cost price, selling price, marked price — and which one is the base. · *4 practice Qs*
+3. [Simple & compound interest](lessons/maths-interest.md) — Two formulas, a few variations, and free marks if you read carefully. · *5 practice Qs*
+4. [Ratio, average & ages](lessons/maths-ratio-average.md) — Turn words into a single 'unit' and solve most questions without algebra. · *8 practice Qs*
+5. [Time & work, pipes & cisterns](lessons/maths-time-work.md) — The LCM method makes most of these one-minute questions. · *4 practice Qs*
+6. [Speed, time, distance — trains & boats](lessons/maths-speed.md) — One formula, careful units, and relative speed. · *4 practice Qs*
+7. [Number system, BODMAS & simplification](lessons/maths-number-bodmas.md) — The order of operations, divisibility shortcuts and calculation basics. · *10 practice Qs*
+8. [Mensuration, mean & easy DI](lessons/maths-mensuration.md) — Formula recall + one careful look at units = direct marks. · *4 practice Qs*
+9. [Algebra, geometry, trigonometry & probability](lessons/maths-full-extra.md) — The extension chapters — with the formulas you will reuse.
+10. [Decimals & fractions from zero](lessons/maths-decimals-fractions.md) — Place value, decimal operations, fraction types and comparison — the base of every calculation. · *8 practice Qs*
+11. [Elementary algebra from zero](lessons/maths-algebra.md) — Variables, expressions, identities, linear equations, word problems and quadratic basics. · *8 practice Qs*
+12. [Geometry & trigonometry from zero](lessons/maths-geometry-trig.md) — Angles, triangles, circles, polygons, coordinate basics and right-triangle trigonometry with heights & distances. · *8 practice Qs*
+13. [Elementary statistics & probability](lessons/maths-statistics.md) — Mean, median, mode, range, frequency tables, chart reading and basic probability — step by step. · *8 practice Qs*
 
 ---
 
@@ -26,7 +26,7 @@
 
 > The parent of profit–loss, interest, discount and data interpretation.
 
-**Subject:** Maths · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 8 min · **Chapter 1 of 13**
+**Subject:** Maths · **Read time:** 8 min · **Chapter 1 of 13**
 
 Percentage simply means 'out of 100'. If you can understand fractions and multiply, you can do percentage. Almost every other arithmetic chapter uses it, so learn this slowly and do not move on until the examples make sense.
 
@@ -194,13 +194,22 @@ Let B = 100. If A is 25% more than B, A = 125. Then B is less than A by:
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+percentage+full+concept)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
 **Up next → Chapter 2: Profit, loss & discount**
 
 # Chapter 2 · Profit, loss & discount
 
 > Cost price, selling price, marked price — and which one is the base.
 
-**Subject:** Maths · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 8 min · **Chapter 2 of 13**
+**Subject:** Maths · **Read time:** 8 min · **Chapter 2 of 13**
 
 Profit and discount questions are formula questions once you identify the base. Profit/loss is calculated on cost price; discount is calculated on marked price. If you mix those two up, every answer goes wrong.
 
@@ -260,7 +269,7 @@ Two discounts of a% and b% give a net discount of:
 
 **Shortcut:** if an item has two successive discounts of 20% and 10%, it is not 30% off. It is 28% off. The second discount acts on the already-reduced price.
 
-## 5 · Profit/loss on equal articles (full-prep extension)
+## 5 · Profit/loss on equal articles (extension)
 
 If two articles are sold at the same SP — one at a gain of g% and one at a loss of l% — take the CP of each separately and add. Do not average the two percentages.
 
@@ -268,7 +277,7 @@ Total SP = 2S; total CP = S×100/(100+g) + S×100/(100−l). Compare total SP wi
 
 CP₁ = 990/1.1 = 900; CP₂ = 990/0.9 = 1100; total CP = 2000; total SP = 1980 → loss ₹20 → **1% loss**. When the profit% and loss% are equal (r%) and the selling prices are equal, there is always a net loss of `r²/100 %`. For 10%, loss = 1%.
 
-> 💡 **Sprint advice:** skip this extension if it confuses you. The basic formulas above are enough for direct exam questions.
+> 💡 **Exam advice:** if this extension confuses you, return to it after the basic formulas above. They are enough for direct exam questions.
 
 ## Remember this
 
@@ -328,13 +337,22 @@ CP₁ = 990/1.1 = 900; CP₂ = 990/0.9 = 1100; total CP = 2000; total SP = 1980 
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+profit+loss+discount)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
 **Up next → Chapter 3: Simple & compound interest**
 
 # Chapter 3 · Simple & compound interest
 
 > Two formulas, a few variations, and free marks if you read carefully.
 
-**Subject:** Maths · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 7 min · **Chapter 3 of 13**
+**Subject:** Maths · **Read time:** 7 min · **Chapter 3 of 13**
 
 Simple interest (SI) is calculated only on the original principal. Compound interest (CI) is calculated on principal plus the interest already added. Exam questions are usually direct if you keep rate and time in the same units.
 
@@ -467,13 +485,22 @@ When a question says "compounded half-yearly" at R% per annum for n years, never
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+simple+interest+compound+interest)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
 **Up next → Chapter 4: Ratio, average & ages**
 
 # Chapter 4 · Ratio, average & ages
 
 > Turn words into a single 'unit' and solve most questions without algebra.
 
-**Subject:** Maths · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 8 min · **Chapter 4 of 13**
+**Subject:** Maths · **Read time:** 8 min · **Chapter 4 of 13**
 
 Ratio questions become easy when you think in 'parts'. Average questions become easy when you remember Sum = Average × Number. Ages are just ratio/average questions with 'years ago' or 'years hence' tagged on.
 
@@ -635,13 +662,22 @@ Never average the two averages directly unless the group sizes are equal.
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+ratio+average+ages)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
 **Up next → Chapter 5: Time & work, pipes & cisterns**
 
 # Chapter 5 · Time & work, pipes & cisterns
 
 > The LCM method makes most of these one-minute questions.
 
-**Subject:** Maths · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 7 min · **Chapter 5 of 13**
+**Subject:** Maths · **Read time:** 7 min · **Chapter 5 of 13**
 
 Never add days to find how long two people take together — add their one-day work. The LCM method turns fractions into whole units and is far easier to calculate under exam pressure.
 
@@ -752,13 +788,22 @@ A filling pipe has positive work; a leaking/emptying pipe has negative work.
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+time+and+work+pipes+cisterns)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
 **Up next → Chapter 6: Speed, time, distance — trains & boats**
 
 # Chapter 6 · Speed, time, distance — trains & boats
 
 > One formula, careful units, and relative speed.
 
-**Subject:** Maths · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 8 min · **Chapter 6 of 13**
+**Subject:** Maths · **Read time:** 8 min · **Chapter 6 of 13**
 
 Speed = Distance / Time. That is the whole chapter. The only extra ideas are unit conversion (km/h to m/s), relative speed for trains, and upstream/downstream for boats.
 
@@ -878,13 +923,22 @@ Let boat speed in still water = u, stream speed = v.
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+speed+time+distance+trains+boats)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
 **Up next → Chapter 7: Number system, BODMAS & simplification**
 
 # Chapter 7 · Number system, BODMAS & simplification
 
 > The order of operations, divisibility shortcuts and calculation basics.
 
-**Subject:** Maths · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 8 min · **Chapter 7 of 13**
+**Subject:** Maths · **Read time:** 8 min · **Chapter 7 of 13**
 
 You do not need advanced number theory. You need the order of operations, the divisibility tests, HCF/LCM, squares/cubes and a few identities. These make simplification questions quick and safe.
 
@@ -934,10 +988,18 @@ You do not need advanced number theory. You need the order of operations, the di
 
 ## 4 · Squares, cubes and identities
 
-| n | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| n² | 1 | 4 | 9 | 16 | 25 | 36 | 49 | 64 | 81 | 100 |
-| n³ | 1 | 8 | 27 | 64 | 125 | 216 | 343 | 512 | 729 | 1000 |
+| n | n² | n³ |
+| --- | --- | --- |
+| 1 | 1 | 1 |
+| 2 | 4 | 8 |
+| 3 | 9 | 27 |
+| 4 | 16 | 64 |
+| 5 | 25 | 125 |
+| 6 | 36 | 216 |
+| 7 | 49 | 343 |
+| 8 | 64 | 512 |
+| 9 | 81 | 729 |
+| 10 | 100 | 1000 |
 
 Also learn 11²=121, 12²=144, 13²=169, 14²=196, 15²=225, 16²=256, 17²=289, 18²=324, 19²=361, 20²=400, 25²=625.
 
@@ -1078,13 +1140,22 @@ Also learn 11²=121, 12²=144, 13²=169, 14²=196, 15²=225, 16²=256, 17²=289,
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+number+system+BODMAS+simplification)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
 **Up next → Chapter 8: Mensuration, mean & easy DI**
 
 # Chapter 8 · Mensuration, mean & easy DI
 
 > Formula recall + one careful look at units = direct marks.
 
-**Subject:** Maths · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 9 min · **Chapter 8 of 13**
+**Subject:** Maths · **Read time:** 9 min · **Chapter 8 of 13**
 
 Mensuration questions rarely hide the formula — they test whether you remember it and whether you convert units. Learn the formulas below, do one example per shape, and do not spend time on proofs while practising.
 
@@ -1154,7 +1225,7 @@ If a value is wrongly recorded, use: correct mean = old mean + (correct value �
 > **Example 10.** A pie chart shows 360° = ₹72,000. What does a 90° sector represent?
 > 90/360 × 72,000 = ¼ × 72,000 = **₹18,000**.
 
-> 💡 **Sprint strategy:** In the exam, attempt only the direct formula question or the single-step DI question. A five-question DI set with percentages and ratios can eat 8 minutes — leave it for Pass 2 or skip.
+> 💡 **Exam strategy:** In the exam, attempt only the direct formula question or the single-step DI question first. A five-question DI set with percentages and ratios can eat 8 minutes — leave it for Pass 2 or skip.
 
 ## Remember this
 
@@ -1214,15 +1285,24 @@ If a value is wrongly recorded, use: correct mean = old mean + (correct value �
 
 ---
 
-**Up next → Chapter 9: Full Prep: algebra, geometry, trigonometry & probability**
+## Optional lecture — only if stuck
 
-# Chapter 9 · Full Prep: algebra, geometry, trigonometry & probability
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
 
-> The extra chapters to master in Full Prep — with the formulas you will reuse.
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+mensuration+mean+data+interpretation)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
 
-**Subject:** Maths · **Track:** Full Prep · **Read time:** 11 min · **Chapter 9 of 13**
+---
 
-This lesson maps the extra chapters that appear in NTPC Maths but are easy to skip when time is short. Learn each one slowly in Full Prep Phase 1–2 — no cramming.
+**Up next → Chapter 9: Algebra, geometry, trigonometry & probability**
+
+# Chapter 9 · Algebra, geometry, trigonometry & probability
+
+> The extension chapters — with the formulas you will reuse.
+
+**Subject:** Maths · **Read time:** 11 min · **Chapter 9 of 13**
+
+This lesson maps the extension chapters that appear in NTPC Maths. Learn each one slowly in Phase 1–2 of the roadmap — no cramming.
 
 ## 1 · Algebra
 
@@ -1254,11 +1334,13 @@ This lesson maps the extra chapters that appear in NTPC Maths but are easy to sk
 
 ## 3 · Trigonometry
 
-| θ | 0° | 30° | 45° | 60° | 90° |
-| --- | --- | --- | --- | --- | --- |
-| sin θ | 0 | 1/2 | 1/√2 | √3/2 | 1 |
-| cos θ | 1 | √3/2 | 1/√2 | 1/2 | 0 |
-| tan θ | 0 | 1/√3 | 1 | √3 | not defined |
+| θ | sin θ | cos θ | tan θ |
+| --- | --- | --- | --- |
+| 0° | 0 | 1 | 0 |
+| 30° | 1/2 | √3/2 | 1/√3 |
+| 45° | 1/√2 | 1/√2 | 1 |
+| 60° | √3/2 | 1/2 | √3 |
+| 90° | 1 | 0 | not defined |
 
 > 🧮 **Formula**
 > sin²θ + cos²θ = 1 · 1 + tan²θ = sec²θ · 1 + cot²θ = cosec²θ
@@ -1293,7 +1375,7 @@ This lesson maps the extra chapters that appear in NTPC Maths but are easy to sk
 
 **Advanced DI:** practise reading tables with percentages, ratios and "difference between two years" questions under a timer. Learn to approximate: if the question asks "approximately what percent", round numbers before dividing.
 
-> 💡 **How to study this lesson in Full Prep:** one chapter per week, 30–40 solved examples per chapter, then topic-wise PYQs. Do not read this lesson once and assume you know it — Maths is built by solving on paper.
+> 💡 **How to study this lesson:** one chapter per week, 30–40 solved examples per chapter, then topic-wise PYQs. Do not read this lesson once and assume you know it — Maths is built by solving on paper.
 
 ## Remember this
 
@@ -1302,11 +1384,20 @@ This lesson maps the extra chapters that appear in NTPC Maths but are easy to sk
 - sin 30° = 1/2, cos 60° = 1/2, tan 45° = 1. sin²θ + cos²θ = 1.
 - Probability = favourable/total. nCr for selection, nPr for arrangement.
 - Alligation ratio = (q − m) : (m − p).
-- Full Prep: one chapter per week + 30–40 questions + PYQs. Do not just read.
+- Extensions: one chapter per week + 30–40 questions + PYQs. Do not just read.
 
 ---
 
-> **Chapter practice:** this full-prep extension has no dedicated bank questions yet. Finish the core chapters first, then use the [Question Bank](RRB-NTPC-Question-Bank-312.md) for mixed practice.
+> **Chapter practice:** this chapter has no dedicated bank questions yet. Use the [Question Bank](RRB-NTPC-Question-Bank-312.md) for mixed practice after the other chapters.
+
+---
+
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson above is enough on its own. If one topic still feels unclear, watch one lecture, then return and revise the chapter. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+algebra+geometry+trigonometry+probability)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
 
 ---
 
@@ -1316,7 +1407,7 @@ This lesson maps the extra chapters that appear in NTPC Maths but are easy to sk
 
 > Place value, decimal operations, fraction types and comparison — the base of every calculation.
 
-**Subject:** Maths · **Track:** Full Prep · **Read time:** 11 min · **Chapter 10 of 13**
+**Subject:** Maths · **Read time:** 11 min · **Chapter 10 of 13**
 
 Decimals and fractions are two ways of writing the same idea: parts of a whole. A decimal uses place value (0.5 means five tenths); a fraction uses a numerator and denominator (1/2 means one part out of two equal parts). If you can line up decimal points, convert between decimals and fractions, and compare fractions correctly, chapters like percentage, profit & loss, ratio, interest and mensuration become much easier. Work through every example with a pen — do not just read.
 
@@ -1324,9 +1415,16 @@ Decimals and fractions are two ways of writing the same idea: parts of a whole. 
 
 A decimal point separates the whole part from the fractional part. Each place to the right of the point is one-tenth of the place before it:
 
-| Place | Thousands | Hundreds | Tens | Ones | . | Tenths | Hundredths | Thousandths |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Value | 1000 | 100 | 10 | 1 | . | 1/10 = 0.1 | 1/100 = 0.01 | 1/1000 = 0.001 |
+| Place | Value |
+| --- | --- |
+| Thousands | 1000 |
+| Hundreds | 100 |
+| Tens | 10 |
+| Ones | 1 |
+| . | . |
+| Tenths | 1/10 = 0.1 |
+| Hundredths | 1/100 = 0.01 |
+| Thousandths | 1/1000 = 0.001 |
 
 So **47.285** means 40 + 7 + 2/10 + 8/100 + 5/1000. The digit 2 is in the tenths place, 8 in the hundredths place, and 5 in the thousandths place.
 
@@ -1571,13 +1669,22 @@ In an exam question, the same quantity may be given as a fraction in one line an
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=decimals+and+fractions+basic+maths+for+competitive+exams)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
 **Up next → Chapter 11: Elementary algebra from zero**
 
 # Chapter 11 · Elementary algebra from zero
 
 > Variables, expressions, identities, linear equations, word problems and quadratic basics.
 
-**Subject:** Maths · **Track:** Full Prep · **Read time:** 12 min · **Chapter 11 of 13**
+**Subject:** Maths · **Read time:** 12 min · **Chapter 11 of 13**
 
 Algebra simply uses letters for unknown numbers so that we can write a rule once and apply it to many numbers. You already do algebra mentally when you say "the number plus 5 is 12". This chapter turns that instinct into a reliable method: form expressions, simplify them, solve equations step by step, and translate word problems into equations. Everything is explained from the meaning of a variable, so no previous algebra is assumed.
 
@@ -1853,13 +1960,22 @@ An equation is like a balance: whatever you do to the left side, do to the right
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=elementary+algebra+for+competitive+exams)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
 **Up next → Chapter 12: Geometry & trigonometry from zero**
 
 # Chapter 12 · Geometry & trigonometry from zero
 
 > Angles, triangles, circles, polygons, coordinate basics and right-triangle trigonometry with heights & distances.
 
-**Subject:** Maths · **Track:** Full Prep · **Read time:** 13 min · **Chapter 12 of 13**
+**Subject:** Maths · **Read time:** 13 min · **Chapter 12 of 13**
 
 Geometry is the study of shapes, sizes and positions. Trigonometry uses the sides of a right-angled triangle to connect angles with lengths. NTPC questions are usually direct: use an angle property, apply Pythagoras, find a circle's area, or use sin/cos/tan in a height-and-distance figure. This chapter explains every term from the beginning and shows the exact step-by-step method for each question type. Draw a rough diagram for every example — geometry is learned with the hand, not only the eyes.
 
@@ -1995,11 +2111,13 @@ The three basic ratios are remembered by **SOH CAH TOA**:
 
 **Standard values (memorise the table):**
 
-| Angle θ | 0° | 30° | 45° | 60° | 90° |
-| --- | --- | --- | --- | --- | --- |
-| sin θ | 0 | 1/2 | 1/√2 | √3/2 | 1 |
-| cos θ | 1 | √3/2 | 1/√2 | 1/2 | 0 |
-| tan θ | 0 | 1/√3 | 1 | √3 | not defined |
+| Angle θ | sin θ | cos θ | tan θ |
+| --- | --- | --- | --- |
+| 0° | 0 | 1 | 0 |
+| 30° | 1/2 | √3/2 | 1/√3 |
+| 45° | 1/√2 | 1/√2 | 1 |
+| 60° | √3/2 | 1/2 | √3 |
+| 90° | 1 | 0 | not defined |
 
 **Useful identities:** sin²θ + cos²θ = 1; tan θ = sin θ / cos θ; sin(90° − θ) = cos θ; cos(90° − θ) = sin θ. Remember √3 ≈ 1.732 and √2 ≈ 1.414.
 
@@ -2148,13 +2266,22 @@ The three basic ratios are remembered by **SOH CAH TOA**:
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=geometry+and+trigonometry+for+competitive+exams)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
 **Up next → Chapter 13: Elementary statistics & probability**
 
 # Chapter 13 · Elementary statistics & probability
 
 > Mean, median, mode, range, frequency tables, chart reading and basic probability — step by step.
 
-**Subject:** Maths · **Track:** Full Prep · **Read time:** 11 min · **Chapter 13 of 13**
+**Subject:** Maths · **Read time:** 11 min · **Chapter 13 of 13**
 
 Statistics collects, organises and summarises data. The three most important averages are the mean, median and mode; the simplest measure of spread is the range. Probability measures how likely an event is, as a number from 0 to 1. Both topics are easy marks once you learn the exact definitions and the order of steps. Every formula here is explained with an example you can copy on paper.
 
@@ -2390,6 +2517,15 @@ The **mean** is the sum of all observations divided by the number of observation
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=statistics+and+probability+for+competitive+exams)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
 **You have finished the Maths book.** Next book: [Reasoning — Zero to Top](RRB-NTPC-Reasoning-Zero-to-Top.md). For extra mixed practice use the [Question Bank](RRB-NTPC-Question-Bank-312.md) and [Flashcards](RRB-NTPC-Flashcards-195.md).
 
-**Back to:** [All files & how to use](README.md)
+**Back to:** [All files & how to use](../README.md)

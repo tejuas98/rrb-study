@@ -1,10 +1,8 @@
-/* Reasoning lessons — zero base, sprint core + full-prep extras */
+/* Reasoning lessons — zero base, core chapters + extensions */
 (window.NTPC.lessons = window.NTPC.lessons || []).push(
   {
     id: "reason-analogy-odd",
-    track: "both",
     subject: "Reasoning",
-    mustSprint: true,
     title: "Analogy & odd one out",
     subtitle: "Find the relationship first; then apply the same relationship.",
     read: 7,
@@ -69,9 +67,7 @@
 
   {
     id: "reason-series",
-    track: "both",
     subject: "Reasoning",
-    mustSprint: true,
     title: "Number & letter series",
     subtitle: "Check differences first; then ratios, squares and alternating patterns.",
     read: 8,
@@ -137,9 +133,7 @@ First letter +1: A, B, C, D. Second letter −1: Z, Y, X, W → <strong>DW</stro
 
   {
     id: "reason-coding",
-    track: "both",
     subject: "Reasoning",
-    mustSprint: true,
     title: "Coding–decoding",
     subtitle: "Letter shifts, reverse alphabet, digit codes and substitutions.",
     read: 8,
@@ -199,9 +193,7 @@ We drink milk → milk is called tea → answer <strong>tea</strong>.</div>`
 
   {
     id: "reason-blood-direction",
-    track: "both",
     subject: "Reasoning",
-    mustSprint: true,
     title: "Blood relations & direction sense",
     subtitle: "Draw a family tree. Draw an axis. Never solve these in your head.",
     read: 9,
@@ -272,9 +264,7 @@ South → clockwise (right) = West → 180° = East → anticlockwise 90° = Nor
 
   {
     id: "reason-ranking-ops",
-    track: "both",
     subject: "Reasoning",
-    mustSprint: true,
     title: "Ranking & mathematical operations",
     subtitle: "Two formulas for ranks; strict BODMAS after symbol substitution.",
     read: 7,
@@ -320,7 +310,7 @@ BODMAS: 2 − 6 + 4 = <strong>0</strong>.</div>
 <div class="example"><strong>Example 6.</strong> Which two signs should be interchanged to make 8 × 4 + 2 − 6 ÷ 3 = 13 correct?<br>
 Original: 8 × 4 + 2 − 6 ÷ 3 = 32 + 2 − 2 = 32, not 13.<br>
 Test interchanging + and ÷: 8 × 4 ÷ 2 − 6 + 3 = 16 − 6 + 3 = <strong>13</strong> ✓. So the answer is <strong>+ and ÷</strong>.</div>
-<div class="callout"><strong>Sprint strategy:</strong> symbol-substitution questions are usually quick marks. "Which two signs" questions can be time-consuming if the numbers do not work out; give them 45 seconds, then mark and move.</div>`
+<div class="callout"><strong>Exam strategy:</strong> symbol-substitution questions are usually quick marks. "Which two signs" questions can be time-consuming if the numbers do not work out; give them 45 seconds, then mark and move.</div>`
       }
     ],
     takeaways: [
@@ -336,9 +326,7 @@ Test interchanging + and ÷: 8 × 4 ÷ 2 − 6 + 3 = 16 − 6 + 3 = <strong>13</
 
   {
     id: "reason-syllogism-alphabet",
-    track: "both",
     subject: "Reasoning",
-    mustSprint: true,
     title: "Syllogism, alphabet & word formation",
     subtitle: "Venn diagrams for logic; careful filtering for letter–symbol questions.",
     read: 8,
@@ -411,13 +399,11 @@ NATION = N, A, T, I, O, N (two Ns are available in GENERATION) → yes. GARDEN n
 
   {
     id: "reason-puzzles",
-    track: "both",
     subject: "Reasoning",
-    mustSprint: false,
     title: "Seating arrangement & puzzles",
-    subtitle: "For Full Prep: draw slots, use definite clues first, eliminate.",
+    subtitle: "Draw slots, use definite clues first, eliminate.",
     read: 9,
-    intro: "When time is short, long puzzles are a time trap: one 5-person puzzle can eat 5–8 minutes and give one mark. For Full Prep, though, puzzles are learnable and can become reliable marks. This lesson gives you the basic framework; build speed with daily practice later.",
+    intro: "Long puzzles can be a time trap in the exam: one 5-person puzzle can eat 5–8 minutes and give one mark. With the right method, though, puzzles are learnable and can become reliable marks. This lesson gives you the basic framework; build speed with daily practice.",
     sections: [
       {
         h: "1 · Linear seating",
@@ -453,7 +439,7 @@ A = Wed, B = Thu, C = Mon. Remaining days Tue and Fri for D and E. D is not Frid
 <li><strong>Bad set:</strong> many "either/or" possibilities. Skip; do one-line reasoning instead.</li>
 <li><strong>Rule:</strong> spend 45 seconds reading the clues. If you cannot place at least two items definitely, skip the set.</li>
 </ul>
-<div class="callout"><strong>Sprint plan:</strong> skip this lesson if you have not finished the core reasoning lessons. <strong>Full Prep plan:</strong> from Phase 1–2, solve 2 easy puzzles per day, then 1 moderate set under a timer; always review the clue that cracked it.</div>`
+<div class="callout"><strong>Study plan:</strong> finish the core reasoning lessons first. From Phase 1–2, solve 2 easy puzzles per day, then 1 moderate set under a timer; always review the clue that cracked it.</div>`
       }
     ],
     takeaways: [
@@ -462,19 +448,17 @@ A = Wed, B = Thu, C = Mon. Remaining days Tue and Fri for D and E. D is not Frid
       "Scheduling: grid with rows/columns; use ticks and crosses.",
       "Immediately before/after = adjacent. Two between = one slot between.",
       "45-second set test: if two items cannot be placed, skip the set.",
-      "Full Prep: 2 easy puzzles daily; puzzles become reliable marks with steady practice."
+      "Puzzles: 2 easy puzzles daily; they become reliable marks with steady practice."
     ]
   },
 
   {
     id: "reason-full-extra",
-    track: "full",
     subject: "Reasoning",
-    mustSprint: false,
-    title: "Full Prep: calendar, clock, Venn & non-verbal",
-    subtitle: "The remaining Reasoning chapters — formulas, rules and a practice plan.",
+    title: "Calendar, clock, Venn & non-verbal",
+    subtitle: "Formulas, rules and a practice plan for the remaining Reasoning chapters.",
     read: 10,
-    intro: "These topics appear in NTPC reasoning at basic-to-moderate level. They are not worth cramming; learn them one at a time in Full Prep after your core arithmetic and one-line reasoning are strong.",
+    intro: "These topics appear in NTPC reasoning at basic-to-moderate level. They are not worth cramming; learn them one at a time after your core arithmetic and one-line reasoning are strong.",
     sections: [
       {
         h: "1 · Calendar",
@@ -515,7 +499,7 @@ At least one = 18 + 15 − 8 = 25; neither = 30 − 25 = <strong>5</strong>. Onl
 <li><strong>Figure counting:</strong> count smallest triangles/squares, then size-2, size-3 combinations systematically; do not just guess.</li>
 <li><strong>Embedded figure:</strong> find the exact outline hidden inside the complex figure; rotate mentally if needed.</li>
 </ul>
-<div class="callout"><strong>Full Prep plan:</strong> one topic per week, 20–30 questions per topic, then a mixed reasoning sectional. Start with mirror/water images (quick marks) before complex paper folding.</div>`
+<div class="callout"><strong>Study plan:</strong> one topic per week, 20–30 questions per topic, then a mixed reasoning sectional. Start with mirror/water images (quick marks) before complex paper folding.</div>`
       }
     ],
     takeaways: [
@@ -525,16 +509,14 @@ At least one = 18 + 15 − 8 = 25; neither = 30 − 25 = <strong>5</strong>. Onl
       "Angle = |30H − 5.5M|; take the smaller angle if >180°.",
       "n(A∪B) = n(A) + n(B) − n(A∩B); neither = total − union.",
       "Mirror swaps left-right; water swaps top-bottom.",
-      "Full Prep: topic-wise practice + PYQs; learn steadily rather than cramming."
+      "Extensions: topic-wise practice + PYQs; learn steadily rather than cramming."
     ]
   }
 ,
 
   {
     id: "reason-analytical",
-    track: "full",
     subject: "Reasoning",
-    mustSprint: false,
     title: "Analytical reasoning from zero",
     subtitle: "Ordering, grouping, matching and truth-teller puzzles solved with tables and elimination — no guesswork.",
     read: 12,
@@ -652,9 +634,7 @@ Pick from the box labelled <strong>"Mixed"</strong>, because its label is wrong,
 
   {
     id: "reason-jumbling",
-    track: "full",
     subject: "Reasoning",
-    mustSprint: false,
     title: "Jumbling: words, sentences & paragraphs",
     subtitle: "Unscramble letter groups into words, jumbled sentence parts into a sentence, and paragraphs into a logical order.",
     read: 11,
@@ -800,9 +780,7 @@ Because "Therefore" needs a reason before it. A result word cannot open a paragr
 
   {
     id: "reason-data-sufficiency",
-    track: "full",
     subject: "Reasoning",
-    mustSprint: false,
     title: "Data sufficiency from zero",
     subtitle: "Decide whether the given statements are enough to answer the question — without fully solving it.",
     read: 11,
@@ -956,9 +934,7 @@ A number ending in 5 is never a multiple of 10 → definite "No" → Statement I
 
   {
     id: "reason-statement-conclusion",
-    track: "full",
     subject: "Reasoning",
-    mustSprint: false,
     title: "Statement & conclusion from zero",
     subtitle: "Decide which conclusions logically follow from a statement — using strict logic, not opinion.",
     read: 11,
@@ -1097,9 +1073,7 @@ Conclusions: I. The price of onions is higher than it was a month ago. II. Onion
 
   {
     id: "reason-courses-action",
-    track: "full",
     subject: "Reasoning",
-    mustSprint: false,
     title: "Statement & courses of action",
     subtitle: "Choose actions that are practical, relevant and proportionate — reject extreme or unrelated ones.",
     read: 10,
@@ -1222,9 +1196,7 @@ I is practical and addresses suffering → follows. II is extreme and would crea
 
   {
     id: "reason-decision-making",
-    track: "full",
     subject: "Reasoning",
-    mustSprint: false,
     title: "Decision making from zero",
     subtitle: "Pick the most appropriate response to a real-life situation — lawful, practical, timely and people-first.",
     read: 10,
@@ -1337,9 +1309,7 @@ Options: A) Politely direct the person to the end of the queue and ensure orderl
 
   {
     id: "reason-maps",
-    track: "full",
     subject: "Reasoning",
-    mustSprint: false,
     title: "Maps: directions, scale & routes",
     subtitle: "Read map symbols and scale, find relative directions, trace routes and calculate real distances.",
     read: 10,
@@ -1472,9 +1442,7 @@ Map distance = 2.5 + 1.5 = 4 cm → real distance = 4 × 8 = <strong>32 km</stro
 
   {
     id: "reason-graphs-di",
-    track: "full",
     subject: "Reasoning",
-    mustSprint: false,
     title: "Interpretation of graphs & data",
     subtitle: "Read tables, bar graphs, line graphs and pie charts; compute average, percentage, ratio and difference quickly.",
     read: 11,

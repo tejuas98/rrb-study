@@ -1,8 +1,8 @@
 # RRB NTPC CBT-1 — Flashcards (195 cards)
 
-Active-recall cards from the app, grouped by subject and topic. **Maths 42 · Reasoning 22 · General Awareness 131.**
+Active-recall cards, grouped by subject and topic. **Maths 42 · Reasoning 22 · General Awareness 131.**
 
-> **How to use:** cover the answer, say it out loud (or write it), then check. In the app, tap a card to flip it and grade yourself — *Again* brings it back in 10 minutes, *Good* tomorrow, *Easy* in 3 days.
+> **How to use:** cover the answer, say it out loud (or write it), then check. If you miss a card, revise it again the same day, tomorrow, and again after 3 days.
 
 ## Maths
 
@@ -671,4 +671,4 @@ Active-recall cards from the app, grouped by subject and topic. **Maths 42 · Re
 
 ---
 
-**See also:** [Question Bank](RRB-NTPC-Question-Bank-312.md) · [Last 24 Hours Revision](RRB-NTPC-Last-24-Hours-Revision.md) · [All files](README.md)
+**See also:** [Question Bank](RRB-NTPC-Question-Bank-312.md) · [All files](../README.md)

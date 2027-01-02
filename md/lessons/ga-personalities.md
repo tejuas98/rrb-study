@@ -2,7 +2,7 @@
 
 > National awards, Bharat Ratna, freedom fighters, scientists, artists, sportspersons and the famous titles attached to them.
 
-**Subject:** General Awareness · **Chapter 19 of 20** · **Full Prep** · **Read time:** 12 min
+**Subject:** General Awareness · **Chapter 19 of 20** · **Read time:** 12 min
 
 Personalities questions come in two shapes: a title or award is given and you name the person (or the reverse), or a list of firsts is asked. The syllabus covers 'awards and honours' and 'important personalities' across the social–economic and general awareness areas. The reliable way to learn this is to group people by field — national leaders, scientists, artists, sportspersons — and for each person remember a three-part card: what they are known for, their famous title, and one award or first linked to them. This chapter builds those cards and drills the traps.
 
@@ -301,4 +301,13 @@ Sports personality questions ask **who + sport + award or first**. The awards la
 
 ---
 
-**Previous chapter:** [Transport systems from zero](ga-transport.md) · **Next chapter:** [Organisations & institutions from zero](ga-organizations.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=great+personalities+and+awards+GK)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
+**Previous chapter:** [Transport systems from zero](ga-transport.md) · **Next chapter:** [Organisations & institutions from zero](ga-organizations.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

@@ -1,10 +1,10 @@
 # Seating arrangement & puzzles
 
-> For Full Prep: draw slots, use definite clues first, eliminate.
+> Draw slots, use definite clues first, eliminate.
 
-**Subject:** Reasoning · **Chapter 7 of 16** · **Full Prep** · **Read time:** 9 min
+**Subject:** Reasoning · **Chapter 7 of 16** · **Read time:** 9 min
 
-When time is short, long puzzles are a time trap: one 5-person puzzle can eat 5–8 minutes and give one mark. For Full Prep, though, puzzles are learnable and can become reliable marks. This lesson gives you the basic framework; build speed with daily practice later.
+Long puzzles can be a time trap in the exam: one 5-person puzzle can eat 5–8 minutes and give one mark. With the right method, though, puzzles are learnable and can become reliable marks. This lesson gives you the basic framework; build speed with daily practice.
 
 ## 1 · Linear seating
 
@@ -47,7 +47,7 @@ In a 90-minute paper, a 5-question puzzle set can be gold or a grave:
 - **Bad set:** many "either/or" possibilities. Skip; do one-line reasoning instead.
 - **Rule:** spend 45 seconds reading the clues. If you cannot place at least two items definitely, skip the set.
 
-> 💡 **Sprint plan:** skip this lesson if you have not finished the core reasoning lessons. **Full Prep plan:** from Phase 1–2, solve 2 easy puzzles per day, then 1 moderate set under a timer; always review the clue that cracked it.
+> 💡 **Study plan:** finish the core reasoning lessons first. From Phase 1–2, solve 2 easy puzzles per day, then 1 moderate set under a timer; always review the clue that cracked it.
 
 ## Remember this
 
@@ -56,7 +56,7 @@ In a 90-minute paper, a 5-question puzzle set can be gold or a grave:
 - Scheduling: grid with rows/columns; use ticks and crosses.
 - Immediately before/after = adjacent. Two between = one slot between.
 - 45-second set test: if two items cannot be placed, skip the set.
-- Full Prep: 2 easy puzzles daily; puzzles become reliable marks with steady practice.
+- Puzzles: 2 easy puzzles daily; they become reliable marks with steady practice.
 
 ---
 
@@ -96,4 +96,13 @@ In a 90-minute paper, a 5-question puzzle set can be gold or a grave:
 
 ---
 
-**Previous chapter:** [Syllogism, alphabet & word formation](reason-syllogism-alphabet.md) · **Next chapter:** [Full Prep: calendar, clock, Venn & non-verbal](reason-full-extra.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+reasoning+seating+arrangement+puzzles)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
+**Previous chapter:** [Syllogism, alphabet & word formation](reason-syllogism-alphabet.md) · **Next chapter:** [Calendar, clock, Venn & non-verbal](reason-full-extra.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

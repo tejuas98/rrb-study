@@ -2,7 +2,7 @@
 
 > Place value, decimal operations, fraction types and comparison — the base of every calculation.
 
-**Subject:** Maths · **Chapter 10 of 13** · **Full Prep** · **Read time:** 11 min
+**Subject:** Maths · **Chapter 10 of 13** · **Read time:** 11 min
 
 Decimals and fractions are two ways of writing the same idea: parts of a whole. A decimal uses place value (0.5 means five tenths); a fraction uses a numerator and denominator (1/2 means one part out of two equal parts). If you can line up decimal points, convert between decimals and fractions, and compare fractions correctly, chapters like percentage, profit & loss, ratio, interest and mensuration become much easier. Work through every example with a pen — do not just read.
 
@@ -10,9 +10,16 @@ Decimals and fractions are two ways of writing the same idea: parts of a whole. 
 
 A decimal point separates the whole part from the fractional part. Each place to the right of the point is one-tenth of the place before it:
 
-| Place | Thousands | Hundreds | Tens | Ones | . | Tenths | Hundredths | Thousandths |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Value | 1000 | 100 | 10 | 1 | . | 1/10 = 0.1 | 1/100 = 0.01 | 1/1000 = 0.001 |
+| Place | Value |
+| --- | --- |
+| Thousands | 1000 |
+| Hundreds | 100 |
+| Tens | 10 |
+| Ones | 1 |
+| . | . |
+| Tenths | 1/10 = 0.1 |
+| Hundredths | 1/100 = 0.01 |
+| Thousandths | 1/1000 = 0.001 |
 
 So **47.285** means 40 + 7 + 2/10 + 8/100 + 5/1000. The digit 2 is in the tenths place, 8 in the hundredths place, and 5 in the thousandths place.
 
@@ -257,4 +264,13 @@ In an exam question, the same quantity may be given as a fraction in one line an
 
 ---
 
-**Previous chapter:** [Full Prep: algebra, geometry, trigonometry & probability](maths-full-extra.md) · **Next chapter:** [Elementary algebra from zero](maths-algebra.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=decimals+and+fractions+basic+maths+for+competitive+exams)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
+**Previous chapter:** [Algebra, geometry, trigonometry & probability](maths-full-extra.md) · **Next chapter:** [Elementary algebra from zero](maths-algebra.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

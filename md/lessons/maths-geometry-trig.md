@@ -2,7 +2,7 @@
 
 > Angles, triangles, circles, polygons, coordinate basics and right-triangle trigonometry with heights & distances.
 
-**Subject:** Maths · **Chapter 12 of 13** · **Full Prep** · **Read time:** 13 min
+**Subject:** Maths · **Chapter 12 of 13** · **Read time:** 13 min
 
 Geometry is the study of shapes, sizes and positions. Trigonometry uses the sides of a right-angled triangle to connect angles with lengths. NTPC questions are usually direct: use an angle property, apply Pythagoras, find a circle's area, or use sin/cos/tan in a height-and-distance figure. This chapter explains every term from the beginning and shows the exact step-by-step method for each question type. Draw a rough diagram for every example — geometry is learned with the hand, not only the eyes.
 
@@ -138,11 +138,13 @@ The three basic ratios are remembered by **SOH CAH TOA**:
 
 **Standard values (memorise the table):**
 
-| Angle θ | 0° | 30° | 45° | 60° | 90° |
-| --- | --- | --- | --- | --- | --- |
-| sin θ | 0 | 1/2 | 1/√2 | √3/2 | 1 |
-| cos θ | 1 | √3/2 | 1/√2 | 1/2 | 0 |
-| tan θ | 0 | 1/√3 | 1 | √3 | not defined |
+| Angle θ | sin θ | cos θ | tan θ |
+| --- | --- | --- | --- |
+| 0° | 0 | 1 | 0 |
+| 30° | 1/2 | √3/2 | 1/√3 |
+| 45° | 1/√2 | 1/√2 | 1 |
+| 60° | √3/2 | 1/2 | √3 |
+| 90° | 1 | 0 | not defined |
 
 **Useful identities:** sin²θ + cos²θ = 1; tan θ = sin θ / cos θ; sin(90° − θ) = cos θ; cos(90° − θ) = sin θ. Remember √3 ≈ 1.732 and √2 ≈ 1.414.
 
@@ -291,4 +293,13 @@ The three basic ratios are remembered by **SOH CAH TOA**:
 
 ---
 
-**Previous chapter:** [Elementary algebra from zero](maths-algebra.md) · **Next chapter:** [Elementary statistics & probability](maths-statistics.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=geometry+and+trigonometry+for+competitive+exams)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
+**Previous chapter:** [Elementary algebra from zero](maths-algebra.md) · **Next chapter:** [Elementary statistics & probability](maths-statistics.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

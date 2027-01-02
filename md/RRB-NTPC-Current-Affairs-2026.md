@@ -6,7 +6,7 @@
 
 > Nobel, awards, sports, summits, defence, films and the channel's high-probability list — all checked.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 14 min
+**Subject:** General Awareness · **Read time:** 14 min
 
 Current affairs is the most unpredictable part of GA, but the 2026 cycle has a clear set of big events: Nobel Prizes, major awards, sports championships, summits, military exercises and the channel's flagged 'probable topics'. Everything in the main tables below was cross-checked against Wikipedia or the channel's verified sheet on 1 January 2027. Read this lesson once, then revise the key tables the next morning.
 
@@ -479,4 +479,13 @@ Read this list aloud on the morning of the exam and again in your final revision
 
 ---
 
-**See also:** [General Awareness compilation](RRB-NTPC-General-Awareness-Zero-to-Top.md) · [Question Bank](RRB-NTPC-Question-Bank-312.md) · [All files](README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+current+affairs+2026)
+- [RBE — monthly current affairs](https://www.youtube.com/results?search_query=RBE+monthly+current+affairs)
+
+---
+
+**See also:** [General Awareness compilation](RRB-NTPC-General-Awareness-Zero-to-Top.md) · [Question Bank](RRB-NTPC-Question-Bank-312.md) · [All files](../README.md)

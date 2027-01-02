@@ -2,7 +2,7 @@
 
 > Choose actions that are practical, relevant and proportionate — reject extreme or unrelated ones.
 
-**Subject:** Reasoning · **Chapter 13 of 16** · **Full Prep** · **Read time:** 10 min
+**Subject:** Reasoning · **Chapter 13 of 16** · **Read time:** 10 min
 
 A courses-of-action question gives a statement describing a problem or situation, followed by two suggested actions. You must decide which action logically follows — meaning it is a practical, relevant and proportionate step to deal with the situation. This is not about what you would personally like to do; it is about which action actually addresses the problem. Learn the tests, and the answer usually becomes obvious in one reading.
 
@@ -200,4 +200,13 @@ For each proposed action, ask:
 
 ---
 
-**Previous chapter:** [Statement & conclusion from zero](reason-statement-conclusion.md) · **Next chapter:** [Decision making from zero](reason-decision-making.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=statement+and+course+of+action+reasoning)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
+**Previous chapter:** [Statement & conclusion from zero](reason-statement-conclusion.md) · **Next chapter:** [Decision making from zero](reason-decision-making.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

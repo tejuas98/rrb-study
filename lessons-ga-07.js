@@ -2,9 +2,7 @@
 (window.NTPC.lessons = window.NTPC.lessons || []).push(
   {
     id: "ga-chemistry",
-    track: "both",
     subject: "GA",
-    mustSprint: true,
     title: "Chemistry: bonds, reactions & everyday chemicals",
     subtitle: "Atomic structure, periodic table, acids–bases, metals and the channel's flagged laws.",
     read: 11,

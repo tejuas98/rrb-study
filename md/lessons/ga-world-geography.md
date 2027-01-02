@@ -2,7 +2,7 @@
 
 > Earth basics, continents and oceans, world rivers and mountains, capitals and currencies, and human/economic geography.
 
-**Subject:** General Awareness · **Chapter 16 of 20** · **Full Prep** · **Read time:** 12 min
+**Subject:** General Awareness · **Chapter 16 of 20** · **Read time:** 12 min
 
 World geography looks vast, but RRB NTPC asks a fixed set of high-frequency facts: largest/longest/highest, capitals and currencies, straits and canals, deserts and rivers, and a few world landmarks. Social and economic geography adds terms like population density, census, urbanisation and trade groupings. This chapter builds the basics first and then drills the tables.
 
@@ -97,32 +97,59 @@ The Earth is slightly flattened at the poles and bulging at the equator. Its **e
 
 ## 4 · Countries, capitals and currencies (high-frequency table)
 
-| Country | Capital | Currency | Country | Capital | Currency |
-| --- | --- | --- | --- | --- | --- |
-| USA | Washington, D.C. | US Dollar | United Kingdom | London | Pound Sterling |
-| France | Paris | Euro | Germany | Berlin | Euro |
-| Italy | Rome | Euro | Spain | Madrid | Euro |
-| Switzerland | Bern | Swiss Franc | Sweden | Stockholm | Krona |
-| Norway | Oslo | Krone | Denmark | Copenhagen | Krone |
-| Russia | Moscow | Rouble | China | Beijing | Yuan (Renminbi) |
-| Japan | Tokyo | Yen | South Korea | Seoul | Won |
-| North Korea | Pyongyang | Won | Australia | Canberra | Australian Dollar |
-| Canada | Ottawa | Canadian Dollar | Brazil | Brasília | Real |
-| Argentina | Buenos Aires | Peso | Mexico | Mexico City | Peso |
-| South Africa | Pretoria (administrative), Cape Town (legislative), Bloemfontein (judicial) | Rand | Egypt | Cairo | Egyptian Pound |
-| Saudi Arabia | Riyadh | Riyal | UAE | Abu Dhabi | Dirham |
-| Qatar | Doha | Qatari Riyal | Israel | Jerusalem | Shekel |
-| Turkey (Türkiye) | Ankara | Lira | Iran | Tehran | Iranian Rial |
-| Pakistan | Islamabad | Pakistani Rupee | Bangladesh | Dhaka | Taka |
-| Nepal | Kathmandu | Nepalese Rupee | Bhutan | Thimphu | Ngultrum |
-| Sri Lanka | Colombo (commercial) / Sri Jayawardenepura Kotte (official) | Sri Lankan Rupee | Myanmar | Naypyidaw | Kyat |
-| Thailand | Bangkok | Baht | Malaysia | Kuala Lumpur | Ringgit |
-| Singapore | Singapore | Singapore Dollar | Indonesia | Jakarta | Rupiah |
-| Maldives | Malé | Rufiyaa | Mauritius | Port Louis | Mauritian Rupee |
-| Afghanistan | Kabul | Afghani | Kenya | Nairobi | Shilling |
-| Nigeria | Abuja | Naira | Ethiopia | Addis Ababa | Birr |
-| New Zealand | Wellington | New Zealand Dollar | Peru | Lima | Sol |
-| Chile | Santiago | Peso | Colombia | Bogotá | Peso |
+| Country | Capital | Currency |
+| --- | --- | --- |
+| USA | Washington, D.C. | US Dollar |
+| France | Paris | Euro |
+| Italy | Rome | Euro |
+| Switzerland | Bern | Swiss Franc |
+| Norway | Oslo | Krone |
+| Russia | Moscow | Rouble |
+| Japan | Tokyo | Yen |
+| North Korea | Pyongyang | Won |
+| Canada | Ottawa | Canadian Dollar |
+| Argentina | Buenos Aires | Peso |
+| South Africa | Pretoria (administrative), Cape Town (legislative), Bloemfontein (judicial) | Rand |
+| Saudi Arabia | Riyadh | Riyal |
+| Qatar | Doha | Qatari Riyal |
+| Turkey (Türkiye) | Ankara | Lira |
+| Pakistan | Islamabad | Pakistani Rupee |
+| Nepal | Kathmandu | Nepalese Rupee |
+| Sri Lanka | Colombo (commercial) / Sri Jayawardenepura Kotte (official) | Sri Lankan Rupee |
+| Thailand | Bangkok | Baht |
+| Singapore | Singapore | Singapore Dollar |
+| Maldives | Malé | Rufiyaa |
+| Afghanistan | Kabul | Afghani |
+| Nigeria | Abuja | Naira |
+| New Zealand | Wellington | New Zealand Dollar |
+| Chile | Santiago | Peso |
+
+| Country | Capital | Currency |
+| --- | --- | --- |
+| United Kingdom | London | Pound Sterling |
+| Germany | Berlin | Euro |
+| Spain | Madrid | Euro |
+| Sweden | Stockholm | Krona |
+| Denmark | Copenhagen | Krone |
+| China | Beijing | Yuan (Renminbi) |
+| South Korea | Seoul | Won |
+| Australia | Canberra | Australian Dollar |
+| Brazil | Brasília | Real |
+| Mexico | Mexico City | Peso |
+| Egypt | Cairo | Egyptian Pound |
+| UAE | Abu Dhabi | Dirham |
+| Israel | Jerusalem | Shekel |
+| Iran | Tehran | Iranian Rial |
+| Bangladesh | Dhaka | Taka |
+| Bhutan | Thimphu | Ngultrum |
+| Myanmar | Naypyidaw | Kyat |
+| Malaysia | Kuala Lumpur | Ringgit |
+| Indonesia | Jakarta | Rupiah |
+| Mauritius | Port Louis | Mauritian Rupee |
+| Kenya | Nairobi | Shilling |
+| Ethiopia | Addis Ababa | Birr |
+| Peru | Lima | Sol |
+| Colombia | Bogotá | Peso |
 
 **World landmarks quick list:** Great Wall of China (China), Petra (Jordan), Colosseum (Rome, Italy), Chichen Itza (Mexico), Machu Picchu (Peru), Christ the Redeemer (Rio de Janeiro, Brazil), Pyramids of Giza (Egypt), Statue of Liberty (New York, USA), Eiffel Tower (Paris, France), Big Ben (London, UK), Sydney Opera House (Australia), Burj Khalifa (Dubai, UAE — world's tallest building), Leaning Tower of Pisa (Italy), Great Barrier Reef (Australia), Victoria Falls (Zambia–Zimbabwe), Niagara Falls (USA–Canada).
 
@@ -259,4 +286,13 @@ The Earth is slightly flattened at the poles and bulging at the equator. Its **e
 
 ---
 
-**Previous chapter:** [Monuments & places from zero](ga-monuments.md) · **Next chapter:** [Abbreviations & full forms from zero](ga-abbreviations.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=world+geography+and+social+economic+geography+GK)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
+**Previous chapter:** [Monuments & places from zero](ga-monuments.md) · **Next chapter:** [Abbreviations & full forms from zero](ga-abbreviations.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

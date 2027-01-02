@@ -2,7 +2,7 @@
 
 > Turn words into a single 'unit' and solve most questions without algebra.
 
-**Subject:** Maths · **Chapter 4 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
+**Subject:** Maths · **Chapter 4 of 13** · **Read time:** 8 min
 
 Ratio questions become easy when you think in 'parts'. Average questions become easy when you remember Sum = Average × Number. Ages are just ratio/average questions with 'years ago' or 'years hence' tagged on.
 
@@ -164,4 +164,13 @@ Never average the two averages directly unless the group sizes are equal.
 
 ---
 
-**Previous chapter:** [Simple & compound interest](maths-interest.md) · **Next chapter:** [Time & work, pipes & cisterns](maths-time-work.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+ratio+average+ages)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
+**Previous chapter:** [Simple & compound interest](maths-interest.md) · **Next chapter:** [Time & work, pipes & cisterns](maths-time-work.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

@@ -2,7 +2,7 @@
 
 > Pick the most appropriate response to a real-life situation — lawful, practical, timely and people-first.
 
-**Subject:** Reasoning · **Chapter 14 of 16** · **Full Prep** · **Read time:** 10 min
+**Subject:** Reasoning · **Chapter 14 of 16** · **Read time:** 10 min
 
 Decision making questions give you a situation and a few possible responses. You must choose the best and most appropriate course of action — the one a sensible, honest and responsible person in that position would take. There is usually one option that is lawful, practical, timely and protects people, while the others are careless, extreme, selfish or dishonest. This chapter gives a clear priority order, railway-flavoured examples, and the traps that make a wrong option look attractive.
 
@@ -201,4 +201,13 @@ Among the remaining serious options, choose the one that is most immediate, lawf
 
 ---
 
-**Previous chapter:** [Statement & courses of action](reason-courses-action.md) · **Next chapter:** [Maps: directions, scale & routes](reason-maps.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=decision+making+reasoning+for+competitive+exams)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
+**Previous chapter:** [Statement & courses of action](reason-courses-action.md) · **Next chapter:** [Maps: directions, scale & routes](reason-maps.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

@@ -2,7 +2,7 @@
 
 > The parent of profit–loss, interest, discount and data interpretation.
 
-**Subject:** Maths · **Chapter 1 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
+**Subject:** Maths · **Chapter 1 of 13** · **Read time:** 8 min
 
 Percentage simply means 'out of 100'. If you can understand fractions and multiply, you can do percentage. Almost every other arithmetic chapter uses it, so learn this slowly and do not move on until the examples make sense.
 
@@ -170,4 +170,13 @@ Let B = 100. If A is 25% more than B, A = 125. Then B is less than A by:
 
 ---
 
-**Previous chapter:** [The 3-pass exam method](exam-strategy.md) · **Next chapter:** [Profit, loss & discount](maths-pld.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+percentage+full+concept)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
+**Previous chapter:** [The 3-pass exam method](exam-strategy.md) · **Next chapter:** [Profit, loss & discount](maths-pld.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

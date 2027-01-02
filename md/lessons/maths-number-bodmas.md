@@ -2,7 +2,7 @@
 
 > The order of operations, divisibility shortcuts and calculation basics.
 
-**Subject:** Maths · **Chapter 7 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 8 min
+**Subject:** Maths · **Chapter 7 of 13** · **Read time:** 8 min
 
 You do not need advanced number theory. You need the order of operations, the divisibility tests, HCF/LCM, squares/cubes and a few identities. These make simplification questions quick and safe.
 
@@ -52,10 +52,18 @@ You do not need advanced number theory. You need the order of operations, the di
 
 ## 4 · Squares, cubes and identities
 
-| n | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| n² | 1 | 4 | 9 | 16 | 25 | 36 | 49 | 64 | 81 | 100 |
-| n³ | 1 | 8 | 27 | 64 | 125 | 216 | 343 | 512 | 729 | 1000 |
+| n | n² | n³ |
+| --- | --- | --- |
+| 1 | 1 | 1 |
+| 2 | 4 | 8 |
+| 3 | 9 | 27 |
+| 4 | 16 | 64 |
+| 5 | 25 | 125 |
+| 6 | 36 | 216 |
+| 7 | 49 | 343 |
+| 8 | 64 | 512 |
+| 9 | 81 | 729 |
+| 10 | 100 | 1000 |
 
 Also learn 11²=121, 12²=144, 13²=169, 14²=196, 15²=225, 16²=256, 17²=289, 18²=324, 19²=361, 20²=400, 25²=625.
 
@@ -196,4 +204,13 @@ Also learn 11²=121, 12²=144, 13²=169, 14²=196, 15²=225, 16²=256, 17²=289,
 
 ---
 
-**Previous chapter:** [Speed, time, distance — trains & boats](maths-speed.md) · **Next chapter:** [Mensuration, mean & easy DI](maths-mensuration.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+number+system+BODMAS+simplification)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
+**Previous chapter:** [Speed, time, distance — trains & boats](maths-speed.md) · **Next chapter:** [Mensuration, mean & easy DI](maths-mensuration.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

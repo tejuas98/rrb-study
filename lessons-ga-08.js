@@ -2,9 +2,7 @@
 (window.NTPC.lessons = window.NTPC.lessons || []).push(
   {
     id: "ga-biology",
-    track: "both",
     subject: "GA",
-    mustSprint: true,
     title: "Biology: the human body, plants & life processes",
     subtitle: "Cell, tissues, digestion, circulation, genetics, vitamins and the channel's reproduction facts.",
     read: 13,

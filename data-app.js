@@ -4,136 +4,13 @@ window.NTPC = {
     appName: "Railway Prep",
     tagline: "Zero to selected.",
     examName: "RRB NTPC UG CBT-1",
-    examDate: "2027-01-05T00:00:00+05:30",
     examDateLabel: "CBT-1 · CEN 07/2026",
     version: "1.0",
     built: "1 January 2027"
   },
 
-  tracks: {
-    sprint: {
-      id: "sprint",
-      label: "Sprint",
-      short: "Sprint",
-      title: "4-Day Sprint",
-      subtitle: "Maximise sure marks with a ruthless four-day plan.",
-      description: "A ruthless zero-base plan: high-yield only, no blind guesses, and enough revision loops to make the easy 50–60% of the paper stick."
-    },
-    full: {
-      id: "full",
-      label: "Full Prep",
-      short: "Full Prep",
-      title: "Full Prep: Zero to Top",
-      subtitle: "The complete system for the next NTPC UG attempt.",
-      description: "Learn concepts from zero, finish the full syllabus, build speed with PYQs and mocks, and track every mistake until the next exam."
-    }
-  },
-
   /* ---------- PLANS ---------- */
   plan: {
-    sprint: {
-      days: [
-        {
-          id: "day1",
-          label: "Day 1 · Start here",
-          short: "Day 1",
-          title: "Foundations: Percentage + Reasoning basics",
-          focus: "Start where marks are cheapest: percentage, one-line reasoning and art & culture.",
-          tasks: [
-            { id: "d1-1", time: "Now–1:00 pm", tag: "Strategy", title: "Read the game plan + Art & Culture", detail: "Open the Playbook lesson, then read the Art & Culture lesson. Put the rule on a sticky note: no blind guesses.", lesson: "exam-map" },
-            { id: "d1-2", time: "1:00–2:30 pm", tag: "Maths", title: "Percentage from zero", detail: "Read the Percentage lesson; do every solved example on paper; then solve 15–20 very easy questions.", lesson: "maths-percentage" },
-            { id: "d1-3", time: "2:40–4:10 pm", tag: "Reasoning", title: "Analogy, odd one out & series", detail: "Learn the three step-by-step methods. Do 25 questions slowly; write the reason for every answer.", lesson: "reason-analogy-odd" },
-            { id: "d1-4", time: "4:30–6:00 pm", tag: "GA", title: "Art, History & Polity sprint", detail: "Read the Art & Culture, History and Polity lessons once. Highlight names you have never heard before.", lesson: "ga-polity" },
-            { id: "d1-5", time: "7:00–8:30 pm", tag: "Maths", title: "BODMAS, simplification & average", detail: "Read the Number System/BODMAS lesson and the Average section of Ratio & Average. Solve 20 easy questions.", lesson: "maths-number-bodmas" },
-            { id: "d1-6", time: "8:45–10:00 pm", tag: "Reasoning", title: "Number series + coding basics", detail: "Read the Series and Coding–Decoding lessons. Do 20 questions with a full written method.", lesson: "reason-series" },
-            { id: "d1-7", time: "10:00–10:45 pm", tag: "Revision", title: "Close the day with active recall", detail: "Cover the answers and recall 10 formulas + 15 GA facts aloud. Check off what you completed.", lesson: null }
-          ]
-        },
-        {
-          id: "day2",
-          label: "Day 2 · Build",
-          short: "Day 2",
-          title: "Arithmetic marks + diagram reasoning",
-          focus: "Profit–loss, interest, blood relations, directions and ranking are repeatable marks.",
-          tasks: [
-            { id: "d2-1", time: "7:00–7:45 am", tag: "Revision", title: "Recall yesterday's formulas + GA facts", detail: "No notes first. Write 10 formulas and 15 facts from memory, then check.", lesson: null },
-            { id: "d2-2", time: "8:00–10:00 am", tag: "Maths", title: "Ratio, average, ages, SI & CI", detail: "Read the Ratio/Average and SI/CI lessons. Do 30 easy questions.", lesson: "maths-ratio-average" },
-            { id: "d2-3", time: "10:15 am–12:15 pm", tag: "Reasoning", title: "Blood relations, directions, ranking, operations", detail: "Draw a diagram for every question. Two lessons + 35 questions.", lesson: "reason-blood-direction" },
-            { id: "d2-4", time: "1:00–2:30 pm", tag: "Maths", title: "Time & Work + Speed basics", detail: "Read both lessons; learn the LCM/efficiency method and unit conversion. Do 25 questions.", lesson: "maths-time-work" },
-            { id: "d2-5", time: "2:45–4:15 pm", tag: "Reasoning", title: "Reasoning sectional: 30 Qs in 25 min", detail: "Use the Practice tab. Review every wrong and every lucky guess. Log the question type.", lesson: null },
-            { id: "d2-6", time: "4:30–6:00 pm", tag: "GA", title: "Polity, Geography, Economy + self-test 1–15", detail: "Revise those lessons and answer the first 15 self-test questions from memory.", lesson: "ga-economy" },
-            { id: "d2-7", time: "7:00–8:30 pm", tag: "GA", title: "Physics, Chemistry, Biology, Computer", detail: "Read the science and computer lessons. Focus on the one-liners and common traps, not deep theory.", lesson: "ga-physics" },
-            { id: "d2-8", time: "8:45–9:45 pm", tag: "Revision", title: "Redo today's wrong Maths/Reasoning", detail: "Only the easy mistakes. If a question still feels hard after 10 minutes, mark it to skip in the exam.", lesson: null }
-          ]
-        },
-        {
-          id: "day3",
-          label: "Day 3 · Mock #1",
-          short: "Day 3",
-          title: "Mock #1: find your 45 sure marks",
-          focus: "Mixed practice, mensuration formulas, remaining GA and a full 90-minute mock.",
-          tasks: [
-            { id: "d3-1", time: "7:00–8:00 am", tag: "Revision", title: "Flashcards + formula recall", detail: "Flip through 20 cards. Say the answer before flipping.", lesson: null },
-            { id: "d3-2", time: "8:00–9:30 am", tag: "Maths", title: "Mensuration + mixed easy maths", detail: "Read the Mensuration lesson. Memorise 2D/3D formulas and do 25 mixed easy questions.", lesson: "maths-mensuration" },
-            { id: "d3-3", time: "9:45–11:15 am", tag: "Reasoning", title: "Syllogism, alphabet counting, word formation", detail: "Read the lesson, then do a mixed Reasoning set. Skip long puzzles.", lesson: "reason-syllogism-alphabet" },
-            { id: "d3-4", time: "11:30 am–1:00 pm", tag: "GA", title: "2026 Current Affairs + Static GK", detail: "Read the verified CA and Static GK lessons. Do self-test questions 16–30.", lesson: "ga-current-affairs" },
-            { id: "d3-5", time: "2:00–3:30 pm", tag: "Mock", title: "FULL MOCK #1 — 100 Qs, 90 min", detail: "No phone, no notes, no pause. Use the school/hall method: GA → Reasoning → Maths. Attempt only sure questions.", lesson: null },
-            { id: "d3-6", time: "3:45–5:15 pm", tag: "Mock", title: "Mock analysis: count the four buckets", detail: "Sure-correct, guessed-correct, wrong, skipped. Review only easy mistakes; write the question type in your error log.", lesson: null },
-            { id: "d3-7", time: "5:15–6:30 pm", tag: "GA", title: "Revise Art, History, Polity + CA", detail: "Re-read the highlighted names and the final revision list. Write 20 facts from memory.", lesson: "ga-art-culture" },
-            { id: "d3-8", time: "7:00–9:00 pm", tag: "Revision", title: "Repair 2–3 weak-but-easy topics", detail: "Use the lesson for the topic that cost you easy marks in the mock. Then revise the formula sheet.", lesson: null }
-          ]
-        },
-        {
-          id: "day4",
-          label: "Day 4 · Revision + Mock #2",
-          short: "Day 4",
-          title: "No new topics — revision + Mock #2",
-          focus: "Convert what you know into marks. Protect your sleep and your confidence.",
-          tasks: [
-            { id: "d4-1", time: "7:00–8:30 am", tag: "GA", title: "Final GA revision + 30-Q self-test", detail: "Read the 30-minute final revision list in the CA lesson. Do the full 30-Q self-test in Practice.", lesson: "ga-current-affairs" },
-            { id: "d4-2", time: "8:30–10:30 am", tag: "Mock", title: "FULL MOCK #2 at exam time", detail: "If a full mock is not possible, do a 50-Q mini: 20 GA + 15 Reasoning + 15 Maths. Same rules.", lesson: null },
-            { id: "d4-3", time: "10:45 am–12:00 pm", tag: "Mock", title: "Analyse Mock #2", detail: "Update your error log. Decide which question types you will skip tomorrow.", lesson: null },
-            { id: "d4-4", time: "1:00–3:00 pm", tag: "Revision", title: "Formula sheet + reasoning cheat sheet", detail: "Use the last page of each lesson ('Key takeaways') and redo yesterday's wrong questions.", lesson: null },
-            { id: "d4-5", time: "3:15–5:00 pm", tag: "GA", title: "One-liner sweep", detail: "Read the Key takeaways of all GA lessons: art, history, polity, geography, economy, science, computer, static GK.", lesson: null },
-            { id: "d4-6", time: "5:00–6:00 pm", tag: "Revision", title: "Only the cards you missed", detail: "In Cards, choose 'Needs work'. Say every answer aloud.", lesson: null },
-            { id: "d4-7", time: "6:00–7:00 pm", tag: "Admin", title: "Pack documents + check centre route", detail: "Admit card, original photo ID, passport photos, transparent pen/water bottle if allowed. Check reporting time and travel.", lesson: null },
-            { id: "d4-8", time: "9:30–10:00 pm", tag: "Sleep", title: "Sleep early. No late-night cramming.", detail: "Your brain needs sleep to recall what you studied. Revise nothing after 9:30 pm.", lesson: null }
-          ]
-        }
-      ],
-      examDay: {
-        title: "Exam-day battle plan — 90 minutes",
-        intro: "Order: GA → Reasoning → Maths. GA needs no calculation, and Maths gets your freshest remaining time for direct formula questions.",
-        blocks: [
-          { window: "0:00–0:22", section: "General Awareness · 40 Qs", plan: "Answer only what you know or can narrow to 2 options. Mark the rest. No question gets more than 35 seconds on the first pass." },
-          { window: "0:22–0:52", section: "Reasoning · 30 Qs", plan: "Do one-line reasoning first: series, coding, analogy, blood relation, direction, ranking, operations. Leave seating and long puzzles for the end." },
-          { window: "0:52–1:25", section: "Maths · 30 Qs", plan: "Pick direct formula questions: simplification, percentage, P&L, SI/CI, average, basic mensuration. Skip long calculations and multi-step puzzles." },
-          { window: "1:25–1:30", section: "Review", plan: "Only change an answer if you find a definite mistake. No blind guesses in the last minute." }
-        ],
-        targets: [
-          { label: "GA", value: "20–28 attempts → aim 14–20 correct" },
-          { label: "Reasoning", value: "18–24 attempts → aim 11–15 correct" },
-          { label: "Maths", value: "10–16 attempts → aim 7–10 correct" },
-          { label: "Total", value: "~48–68 attempts · 70–75% accuracy → roughly 32–42 marks" }
-        ],
-        rules: [
-          "A blind 1-in-4 guess has expected value zero and adds variance. Skip it.",
-          "If you can eliminate 2 options, a calculated guess becomes positive — but only then.",
-          "Never spend more than 90 seconds on one question. Mark, move, return.",
-          "If Reasoning looks easier than Maths on the day, swap those two blocks. Keep GA first.",
-          "Qualifying is not selection. Every blind guess moves you away from both.",
-          "Breathe. One hard question does not decide the paper. Pause for 5 seconds and move to the next sure mark."
-        ],
-        documents: [
-          "Admit card (printed, clear copy)",
-          "Original photo ID (Aadhaar / PAN / Driving Licence, etc. as allowed)",
-          "Passport-size photographs (as instructed in the notice)",
-          "Transparent water bottle if permitted; follow centre rules",
-          "Check reporting time, gate closing time and centre route in advance"
-        ]
-      }
-    },
-
     full: {
       intro: "For your next NTPC UG attempt. The exact exam month is unknown, so this roadmap is built in flexible phases; stretch or compress them to suit your own start date and the official CEN when it is released. The goal is not 'finish books' — it is score, speed and accuracy on a full-length exam.",
       principles: [
@@ -246,7 +123,7 @@ window.NTPC = {
     }
   },
 
-  /* ---------- FULL-PREP SYLLABUS TRACKER ---------- */
+  /* ---------- SYLLABUS TRACKER ---------- */
   syllabus: [
     { subject: "Maths", items: [
       { id: "sy-m1", name: "Number system, divisibility, LCM/HCF, simplification & BODMAS" },
@@ -256,7 +133,7 @@ window.NTPC = {
       { id: "sy-m5", name: "Ratio, proportion, partnership, average & ages" },
       { id: "sy-m6", name: "Time & work, efficiency, pipes & cisterns" },
       { id: "sy-m7", name: "Speed–time–distance, trains, boats & streams" },
-      { id: "sy-m8", name: "Mixture & alligation (full prep)" },
+      { id: "sy-m8", name: "Mixture & alligation" },
       { id: "sy-m9", name: "Algebra: linear/quadratic equations, identities, surds" },
       { id: "sy-m10", name: "Geometry: lines, angles, triangles, circles, polygons" },
       { id: "sy-m11", name: "Mensuration 2D (triangle, rectangle, circle, etc.)" },
@@ -403,7 +280,7 @@ window.NTPC = {
           "Take mocks regularly and analyse them; focus more on high-weight and weak-but-fixable areas.",
           "Balance speed with accuracy and keep current affairs running alongside static subjects."
         ],
-        steal: "Follow the Full Prep phases in this app — they turn this advice into a weekly routine."
+        steal: "Follow the roadmap phases in this app — they turn this advice into a weekly routine."
       },
       {
         id: "gh-railprep", type: "GitHub · study planner", source: "jit8899/railprep-ntpc", date: "2026", url: "https://github.com/jit8899/railprep-ntpc",
@@ -448,7 +325,7 @@ window.NTPC = {
           "The repo says it is no longer updated and points to a Google Sheets database.",
           "Treat it as a starting point for PYQ practice; always cross-check answers and current patterns."
         ],
-        steal: "For Full Prep, schedule PYQs chapter-wise — not as a one-time PDF download."
+        steal: "Schedule PYQs chapter-wise — not as a one-time PDF download."
       },
       {
         id: "gh-ai-planner", type: "GitHub · planner app", source: "klg-real/RRB-NTPC-PLANNER", date: "2026", url: "https://github.com/klg-real/RRB-NTPC-PLANNER",
@@ -459,7 +336,7 @@ window.NTPC = {
           "Third-party app; features and accuracy are not verified by RRB.",
           "The useful habit is simple: know exactly what is done, what is weak and when you last revised it."
         ],
-        steal: "Check off syllabus items in Plan → Full prep, and use a 45/10 focus cycle: 45 minutes study, 10 minutes walk/no phone."
+        steal: "Check off syllabus items in Plan → Roadmap → Syllabus tracker, and use a 45/10 focus cycle: 45 minutes study, 10 minutes walk/no phone."
       }
     ],
     synthesis: [
@@ -472,7 +349,7 @@ window.NTPC = {
       { title: "Error log", body: "Track question type, reason and the one-line correct method. Re-solve the log every 10 days until repeats disappear." },
       { title: "Exam temperament", body: "Breathe, pause, skip. One hard question early can make you rush the rest; one 5-second pause can save the paper." },
       { title: "Short notes for the final week", body: "Formulas, tricky question types, GA one-pagers and current-affairs facts. The last 7 days are for revision, not new books." },
-      { title: "Daily non-negotiable minimum", body: "On bad days, do the 2-hour minimum in Full Prep. Consistency protects the score more than occasional 14-hour days." }
+      { title: "Daily non-negotiable minimum", body: "On bad days, do the 2-hour minimum from the roadmap. Consistency protects the score more than occasional 14-hour days." }
     ]
   },
 
@@ -500,8 +377,8 @@ window.NTPC = {
       category: "Books (pick one per subject)",
       items: [
         { title: "Lucent's General Knowledge", url: null, note: "One static-GK book for History, Polity, Geography, Economy, Science and misc. Read + make short notes; don't just highlight." },
-        { title: "R.S. Aggarwal — Quantitative Aptitude", url: null, note: "For Full Prep: chapter explanations + practice. Solve on paper; don't read solutions like a novel." },
-        { title: "R.S. Aggarwal — Verbal & Non-Verbal Reasoning", url: null, note: "For Full Prep: one chapter at a time, then topic-wise PYQs." },
+        { title: "R.S. Aggarwal — Quantitative Aptitude", url: null, note: "Chapter explanations + practice. Solve on paper; don't read solutions like a novel." },
+        { title: "R.S. Aggarwal — Verbal & Non-Verbal Reasoning", url: null, note: "One chapter at a time, then topic-wise PYQs." },
         { title: "Kiran / a PYQ compilation", url: null, note: "One previous-year compilation for RRB NTPC/Group D. Analyse solutions even for lucky correct answers." },
         { title: "NCERT Science & Geography (Class 6–10)", url: "https://ncert.nic.in/textbook.php", note: "Free official PDFs. Use for concepts you missed; not for memorising every line. For NTPC, basic science sits inside GA." }
       ]
@@ -519,7 +396,7 @@ window.NTPC = {
       items: [
         { title: "jit8899/railprep-ntpc", url: "https://github.com/jit8899/railprep-ntpc", note: "Offline bilingual RRB NTPC planner with 44 chapters, 179 topics, spaced revision and mock tracking." },
         { title: "dev10068/devmahi-prep-hub", url: "https://github.com/dev10068/devmahi-prep-hub", note: "Offline PWA with planner, streak and tests. Check the live app from its README." },
-        { title: "madhurimarawat/Government-Exams-Resources", url: "https://github.com/madhurimarawat/Government-Exams-Resources", note: "Large government-exam resource collection. For later, not for the 4-day sprint." },
+        { title: "madhurimarawat/Government-Exams-Resources", url: "https://github.com/madhurimarawat/Government-Exams-Resources", note: "Large government-exam resource collection. Pick one specific book or notes source when you need it; do not hoard files." },
         { title: "klg-real/RRB-NTPC-PLANNER", url: "https://github.com/klg-real/RRB-NTPC-PLANNER", note: "Syllabus tracker, mock analytics and timer ideas." }
       ]
     }

@@ -2,7 +2,7 @@
 
 > Two formulas, a few variations, and free marks if you read carefully.
 
-**Subject:** Maths · **Chapter 3 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 7 min
+**Subject:** Maths · **Chapter 3 of 13** · **Read time:** 7 min
 
 Simple interest (SI) is calculated only on the original principal. Compound interest (CI) is calculated on principal plus the interest already added. Exam questions are usually direct if you keep rate and time in the same units.
 
@@ -135,4 +135,13 @@ When a question says "compounded half-yearly" at R% per annum for n years, never
 
 ---
 
-**Previous chapter:** [Profit, loss & discount](maths-pld.md) · **Next chapter:** [Ratio, average & ages](maths-ratio-average.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+simple+interest+compound+interest)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
+**Previous chapter:** [Profit, loss & discount](maths-pld.md) · **Next chapter:** [Ratio, average & ages](maths-ratio-average.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

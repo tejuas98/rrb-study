@@ -2,7 +2,7 @@
 
 > Atomic structure, periodic table, acids–bases, metals and the channel's flagged laws.
 
-**Subject:** General Awareness · **Chapter 7 of 20** · **Sprint must-do (also in Full Prep)** · **Read time:** 11 min
+**Subject:** General Awareness · **Chapter 7 of 20** · **Read time:** 11 min
 
 Chemistry questions in NTPC usually test one clear fact: which bond is formed, what is the chemical name or formula of a common substance, what happens when an acid meets a base, or who gave a particular law. Learn the tables and formulas here; you do not need long reaction mechanisms for CBT-1.
 
@@ -170,4 +170,13 @@ Chemistry questions in NTPC usually test one clear fact: which bond is formed, w
 
 ---
 
-**Previous chapter:** [Physics one-liners that actually get asked](ga-physics.md) · **Next chapter:** [Biology: the human body, plants & life processes](ga-biology.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+chemistry+GK+science)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
+**Previous chapter:** [Physics one-liners that actually get asked](ga-physics.md) · **Next chapter:** [Biology: the human body, plants & life processes](ga-biology.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

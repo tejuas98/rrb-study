@@ -2,9 +2,7 @@
 (window.NTPC.lessons = window.NTPC.lessons || []).push(
   {
     id: "ga-geography",
-    track: "both",
     subject: "GA",
-    mustSprint: true,
     title: "Geography: India & the world in one map",
     subtitle: "Physical features, rivers, climate, soils, forests and the terms the channel flagged.",
     read: 12,

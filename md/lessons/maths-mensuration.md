@@ -2,7 +2,7 @@
 
 > Formula recall + one careful look at units = direct marks.
 
-**Subject:** Maths · **Chapter 8 of 13** · **Sprint must-do (also in Full Prep)** · **Read time:** 9 min
+**Subject:** Maths · **Chapter 8 of 13** · **Read time:** 9 min
 
 Mensuration questions rarely hide the formula — they test whether you remember it and whether you convert units. Learn the formulas below, do one example per shape, and do not spend time on proofs while practising.
 
@@ -72,7 +72,7 @@ If a value is wrongly recorded, use: correct mean = old mean + (correct value �
 > **Example 10.** A pie chart shows 360° = ₹72,000. What does a 90° sector represent?
 > 90/360 × 72,000 = ¼ × 72,000 = **₹18,000**.
 
-> 💡 **Sprint strategy:** In the exam, attempt only the direct formula question or the single-step DI question. A five-question DI set with percentages and ratios can eat 8 minutes — leave it for Pass 2 or skip.
+> 💡 **Exam strategy:** In the exam, attempt only the direct formula question or the single-step DI question first. A five-question DI set with percentages and ratios can eat 8 minutes — leave it for Pass 2 or skip.
 
 ## Remember this
 
@@ -132,4 +132,13 @@ If a value is wrongly recorded, use: correct mean = old mean + (correct value �
 
 ---
 
-**Previous chapter:** [Number system, BODMAS & simplification](maths-number-bodmas.md) · **Next chapter:** [Full Prep: algebra, geometry, trigonometry & probability](maths-full-extra.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+mensuration+mean+data+interpretation)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
+**Previous chapter:** [Number system, BODMAS & simplification](maths-number-bodmas.md) · **Next chapter:** [Algebra, geometry, trigonometry & probability](maths-full-extra.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

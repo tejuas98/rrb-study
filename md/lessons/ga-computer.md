@@ -2,7 +2,7 @@
 
 > Hardware, memory, shortcuts, internet, MS Office and the channel's exact list.
 
-**Subject:** General Awareness · **Chapter 9 of 20** · **Sprint must-do (also in Full Prep)** · **Read time:** 10 min
+**Subject:** General Awareness · **Chapter 9 of 20** · **Read time:** 10 min
 
 Computer questions are free marks if you memorise the vocabulary. NTPC asks about input/output devices, memory, generations, shortcuts, file extensions and basic internet terms. The channel's review flagged computers as a core area, so learn every table below and do the Computer quiz.
 
@@ -113,7 +113,7 @@ Computer questions are free marks if you memorise the vocabulary. NTPC asks abou
 - **Email:** electronic mail; parts of an email — To, Cc (carbon copy — visible to all), Bcc (blind carbon copy — hidden recipients), Subject, Body, Attachment. **Spam** = unwanted bulk email; **phishing** = fake emails/sites that steal passwords/bank details; **malware** = malicious software (virus, worm, trojan, ransomware, spyware); **firewall** = filters network traffic; **antivirus** = detects/removes malware; **encryption** = converting readable data into coded form; **OTP** = one-time password; **2FA** = two-factor authentication.
 - **AI & emerging terms (useful for 2026–27 GA):** **Artificial Intelligence** — machines performing tasks that need human intelligence; **Machine Learning** — systems learn from data; **Generative AI** — creates text/images/code (ChatGPT, Gemini, etc.); **LLM** — large language model; **cloud computing**, **IoT** (Internet of Things — smart devices connected to the internet), **blockchain** (distributed ledger behind cryptocurrencies), **5G/6G** mobile networks, **quantum computing** (qubits), **edge computing**.
 
-> 💡 **Sprint revision for computers:** **1 byte = 8 bits; RAM volatile, ROM non-volatile; virtual memory = disk as RAM extension; many tabs = RAM/CPU load.** Input: keyboard, mouse, scanner, MICR (cheques), OMR (answer sheets), OCR (text), joystick, mic, webcam, card reader. Output: VDU/monitor, printer, plotter (maps/blueprints), speaker, projector. Both: touchscreen. Shortcuts: Ctrl+T new tab, Ctrl+Tab next tab, Ctrl+S save, Ctrl+F find, Ctrl+C/V/X, Ctrl+Z/Y. Mouse = Douglas Engelbart. VDU = Visual Display Unit, VGA = Video Graphics Array. Impact printers = daisy wheel + dot-matrix. WWW = Tim Berners-Lee.
+> 💡 **Quick revision for computers:** **1 byte = 8 bits; RAM volatile, ROM non-volatile; virtual memory = disk as RAM extension; many tabs = RAM/CPU load.** Input: keyboard, mouse, scanner, MICR (cheques), OMR (answer sheets), OCR (text), joystick, mic, webcam, card reader. Output: VDU/monitor, printer, plotter (maps/blueprints), speaker, projector. Both: touchscreen. Shortcuts: Ctrl+T new tab, Ctrl+Tab next tab, Ctrl+S save, Ctrl+F find, Ctrl+C/V/X, Ctrl+Z/Y. Mouse = Douglas Engelbart. VDU = Visual Display Unit, VGA = Video Graphics Array. Impact printers = daisy wheel + dot-matrix. WWW = Tim Berners-Lee.
 
 ## Remember this
 
@@ -218,4 +218,13 @@ Computer questions are free marks if you memorise the vocabulary. NTPC asks abou
 
 ---
 
-**Previous chapter:** [Biology: the human body, plants & life processes](ga-biology.md) · **Next chapter:** [Static GK + Railways: symbols, awards, days, sports & schemes](ga-static-gk.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+computer+awareness)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
+**Previous chapter:** [Biology: the human body, plants & life processes](ga-biology.md) · **Next chapter:** [Static GK + Railways: symbols, awards, days, sports & schemes](ga-static-gk.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

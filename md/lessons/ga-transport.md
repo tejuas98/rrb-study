@@ -2,7 +2,7 @@
 
 > Indian Railways, roads, aviation, waterways, ports, pipelines, freight corridors and multimodal logistics — facts NTPC loves.
 
-**Subject:** General Awareness · **Chapter 18 of 20** · **Full Prep** · **Read time:** 12 min
+**Subject:** General Awareness · **Chapter 18 of 20** · **Read time:** 12 min
 
 Transport is a core General Awareness area for a railway exam. Questions come from all five modes — rail, road, air, water and pipelines — and from the organisations that run them. Because this is a railway recruitment exam, Indian Railways gets extra attention: zones, production units, train types, PSUs and passenger systems. This chapter gives each mode a clear structure, tables of must-know facts and the traps that separate a correct mark from a guess.
 
@@ -281,4 +281,13 @@ Transport is a core General Awareness area for a railway exam. Questions come fr
 
 ---
 
-**Previous chapter:** [Abbreviations & full forms from zero](ga-abbreviations.md) · **Next chapter:** [Great personalities & awards from zero](ga-personalities.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=transport+systems+in+India+GK)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
+**Previous chapter:** [Abbreviations & full forms from zero](ga-abbreviations.md) · **Next chapter:** [Great personalities & awards from zero](ga-personalities.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

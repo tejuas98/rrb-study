@@ -2,7 +2,7 @@
 
 > Unscramble letter groups into words, jumbled sentence parts into a sentence, and paragraphs into a logical order.
 
-**Subject:** Reasoning · **Chapter 10 of 16** · **Full Prep** · **Read time:** 11 min
+**Subject:** Reasoning · **Chapter 10 of 16** · **Read time:** 11 min
 
 Jumbling questions come in three forms: jumbled letters that make a word, jumbled parts of one sentence, and jumbled sentences of a paragraph. Each has a fixed method. For words, use letter patterns and vowels; for sentences, find the subject–verb core and connecting words; for paragraphs, find the opening sentence, the closing sentence and mandatory pairs (links that must stay together). This chapter teaches all three with worked examples and checking habits.
 
@@ -220,4 +220,13 @@ Learn these connector groups — they are the signposts of every jumbled paragra
 
 ---
 
-**Previous chapter:** [Analytical reasoning from zero](reason-analytical.md) · **Next chapter:** [Data sufficiency from zero](reason-data-sufficiency.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=jumbling+words+sentences+paragraphs+reasoning)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
+**Previous chapter:** [Analytical reasoning from zero](reason-analytical.md) · **Next chapter:** [Data sufficiency from zero](reason-data-sufficiency.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

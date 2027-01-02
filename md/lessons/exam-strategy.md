@@ -2,7 +2,7 @@
 
 > How to collect sure marks in 90 minutes without freezing or guessing.
 
-**Subject:** Strategy · **Chapter 2 of 2** · **Sprint must-do (also in Full Prep)** · **Read time:** 7 min
+**Subject:** Strategy · **Chapter 2 of 2** · **Read time:** 7 min
 
 Most aspirants attempt the paper 1 → 100 and let one hard Maths question eat five minutes. In a mixed CBT, the winning skill is switching subjects and skipping without emotion. This is your exam-day operating system.
 
@@ -65,7 +65,7 @@ In the long run, the difference between 40 and 48 marks is often not knowledge �
 - **Morning:** eat something simple; reach early; avoid comparing preparation with other candidates outside the hall.
 - **Before the paper:** read the on-screen instructions. Check that the timer is running and that your keyboard/mouse works.
 - **During the paper:** follow the 3 passes. Breathe at every section switch. You are allowed to be imperfect; you are not allowed to bleed marks on blind guesses.
-- **After the paper:** do not spend the night matching answers. Rest, then start Full Prep when the official result/answer key is out.
+- **After the paper:** do not spend the night matching answers. Rest, then begin the next preparation cycle when the official result/answer key is out.
 
 > 💡 **Your only competition is the leak in your own attempt rate.** Fix that, and you already improve on 5.67.
 
@@ -80,4 +80,12 @@ In the long run, the difference between 40 and 48 marks is often not knowledge �
 
 ---
 
-**Previous chapter:** [Know the battlefield](exam-map.md) · **Next chapter:** [Percentage from zero](maths-percentage.md) · **Subject book:** [Strategy — Zero to Top](../RRB-NTPC-Strategy-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson above is enough on its own. If one topic still feels unclear, watch one lecture, then return and revise the chapter. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+exam+attempt+strategy+100+questions+90+minutes)
+
+---
+
+**Previous chapter:** [Know the battlefield](exam-map.md) · **Next chapter:** [Percentage from zero](maths-percentage.md) · **Subject book:** [Strategy — Zero to Top](../RRB-NTPC-Strategy-Zero-to-Top.md) · [All files & how to use](../../README.md)

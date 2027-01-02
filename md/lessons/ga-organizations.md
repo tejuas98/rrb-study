@@ -2,7 +2,7 @@
 
 > United Nations system, world financial and trade bodies, regional groupings, and India's constitutional, regulatory, research and railway organisations with headquarters.
 
-**Subject:** General Awareness · **Chapter 20 of 20** · **Full Prep** · **Read time:** 12 min
+**Subject:** General Awareness · **Chapter 20 of 20** · **Read time:** 12 min
 
 Organisation questions are mostly of three types: what does the abbreviation stand for (covered in the abbreviations chapter), where is it headquartered, and which year/members are associated with it. This chapter turns that into a system: the United Nations family, international financial and trade institutions, regional groupings, and India's own constitutional, regulatory, research and railway bodies — each with headquarters and one anchor fact. Learn the four anchors for every organisation: founding year, headquarters, membership, and India's link.
 
@@ -130,25 +130,45 @@ These are the institutions behind the news on the economy. The key exam points a
 
 Grouping questions test **members, HQ, founding year and India's role**. Make a grid with these columns.
 
-| Grouping | Founded | Members | Headquarters | Key point |
-| --- | --- | --- | --- | --- |
-| **SAARC** | 1985 (Dhaka) | 8: Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka | Kathmandu | Afghanistan joined in 2007; 19th summit held in Islamabad (2016); 20th summit not held |
-| **ASEAN** | 1967 (Bangkok) | 11: Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, Philippines, Singapore, Thailand, Vietnam, Timor-Leste | Jakarta | Timor-Leste joined on 26 October 2025 as the 11th member; decisions by consensus; ASEAN+3, East Asia Summit, ARF and RCEP are linked to it |
-| **BIMSTEC** | 1997 (Bangkok) | 7: Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka, Thailand | Dhaka | Bridges South Asia and Southeast Asia (Bay of Bengal); free-trade agreement framework under negotiation |
-| **SCO** | 2001 (Shanghai) | 10: China, Russia, Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan, India, Pakistan, Iran, Belarus | Beijing | Eurasian political, economic and security organisation; India and Pakistan joined in 2017; Iran in 2023; Belarus in 2024; Regional Anti-Terrorist Structure (RATS) in Tashkent |
-| **BRICS** | 2006 (BRIC); first summit 2009 | 10: Brazil, Russia, India, China, South Africa, Egypt, Ethiopia, Indonesia, Iran, UAE | No single HQ; NDB in Shanghai | South Africa joined 2010; Egypt, Ethiopia, Iran and UAE joined in 2024; Indonesia became a full member in 2025; 'BRICS+' outreach with partner countries |
-| **G20** | 1999 (finance track); leaders' summit since 2008 | 19 countries + European Union + African Union | No permanent HQ | Au (African Union) joined in 2023; India hosted the 2023 summit in New Delhi; works by consensus |
-| **G7** | 1975 | Canada, France, Germany, Italy, Japan, UK, USA; EU attends | No HQ | Major advanced economies; Russia was suspended in 2014 after the Crimea annexation (earlier G8) |
-| **NAM** | 1961 (Belgrade) | 120 member states | No HQ | Founding leaders include Nehru, Tito, Nasser, Sukarno and Nkrumah; largest grouping after the UN; India hosted the 1983 summit in New Delhi |
-| **Commonwealth of Nations** | Modern form 1949 (London Declaration) | 56 member states | London (Marlborough House) | Mostly former British territories; Mozambique and Rwanda joined though not former British colonies; Gabon and Togo joined in 2022; Commonwealth Games every four years |
-| **European Union** | 1993 (Maastricht Treaty) | 27 member states; 21 use the euro | Brussels | Originated in the European Coal and Steel Community (1951) and Rome Treaties (1957); single market; European Parliament meets in Strasbourg, European Central Bank in Frankfurt |
-| **African Union** | 2002 (replaced OAU, 1963) | 55 member states | Addis Ababa | Agenda 2063; African Continental Free Trade Area (AfCFTA) secretariat in Accra |
-| **NATO** | 1949 (Washington Treaty) | 32 member states | Brussels | Collective defence under Article 5; Finland joined 2023 and Sweden 2024 |
-| **OIC** | 1969 (Rabat) | 57 member states | Jeddah, Saudi Arabia | Organisation of Islamic Cooperation; renamed from 'Islamic Conference' in 2011; India is not a member |
-| **Arab League** | 1945 | 22 member states | Cairo | Regional organisation of Arab countries |
-| **GCC** | 1981 | 6: Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, UAE | Riyadh | Gulf Cooperation Council |
-| **Quad** | Revived 2017 (first Malabar exercises 2007) | India, USA, Japan, Australia | No HQ | Not a military alliance; 'free, open and inclusive Indo-Pacific'; leaders' summits and working groups on vaccines, critical technology, climate and infrastructure |
-| **IORA** | 1997 | Indian Ocean rim countries (23 members) | Port Louis, Mauritius | Indian Ocean Rim Association; promotes regional trade and maritime co-operation |
+| Grouping | Founded | Members |
+| --- | --- | --- |
+| **SAARC** | 1985 (Dhaka) | 8: Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka |
+| **ASEAN** | 1967 (Bangkok) | 11: Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, Philippines, Singapore, Thailand, Vietnam, Timor-Leste |
+| **BIMSTEC** | 1997 (Bangkok) | 7: Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka, Thailand |
+| **SCO** | 2001 (Shanghai) | 10: China, Russia, Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan, India, Pakistan, Iran, Belarus |
+| **BRICS** | 2006 (BRIC); first summit 2009 | 10: Brazil, Russia, India, China, South Africa, Egypt, Ethiopia, Indonesia, Iran, UAE |
+| **G20** | 1999 (finance track); leaders' summit since 2008 | 19 countries + European Union + African Union |
+| **G7** | 1975 | Canada, France, Germany, Italy, Japan, UK, USA; EU attends |
+| **NAM** | 1961 (Belgrade) | 120 member states |
+| **Commonwealth of Nations** | Modern form 1949 (London Declaration) | 56 member states |
+| **European Union** | 1993 (Maastricht Treaty) | 27 member states; 21 use the euro |
+| **African Union** | 2002 (replaced OAU, 1963) | 55 member states |
+| **NATO** | 1949 (Washington Treaty) | 32 member states |
+| **OIC** | 1969 (Rabat) | 57 member states |
+| **Arab League** | 1945 | 22 member states |
+| **GCC** | 1981 | 6: Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, UAE |
+| **Quad** | Revived 2017 (first Malabar exercises 2007) | India, USA, Japan, Australia |
+| **IORA** | 1997 | Indian Ocean rim countries (23 members) |
+
+| Grouping | Headquarters | Key point |
+| --- | --- | --- |
+| **SAARC** | Kathmandu | Afghanistan joined in 2007; 19th summit held in Islamabad (2016); 20th summit not held |
+| **ASEAN** | Jakarta | Timor-Leste joined on 26 October 2025 as the 11th member; decisions by consensus; ASEAN+3, East Asia Summit, ARF and RCEP are linked to it |
+| **BIMSTEC** | Dhaka | Bridges South Asia and Southeast Asia (Bay of Bengal); free-trade agreement framework under negotiation |
+| **SCO** | Beijing | Eurasian political, economic and security organisation; India and Pakistan joined in 2017; Iran in 2023; Belarus in 2024; Regional Anti-Terrorist Structure (RATS) in Tashkent |
+| **BRICS** | No single HQ; NDB in Shanghai | South Africa joined 2010; Egypt, Ethiopia, Iran and UAE joined in 2024; Indonesia became a full member in 2025; 'BRICS+' outreach with partner countries |
+| **G20** | No permanent HQ | Au (African Union) joined in 2023; India hosted the 2023 summit in New Delhi; works by consensus |
+| **G7** | No HQ | Major advanced economies; Russia was suspended in 2014 after the Crimea annexation (earlier G8) |
+| **NAM** | No HQ | Founding leaders include Nehru, Tito, Nasser, Sukarno and Nkrumah; largest grouping after the UN; India hosted the 1983 summit in New Delhi |
+| **Commonwealth of Nations** | London (Marlborough House) | Mostly former British territories; Mozambique and Rwanda joined though not former British colonies; Gabon and Togo joined in 2022; Commonwealth Games every four years |
+| **European Union** | Brussels | Originated in the European Coal and Steel Community (1951) and Rome Treaties (1957); single market; European Parliament meets in Strasbourg, European Central Bank in Frankfurt |
+| **African Union** | Addis Ababa | Agenda 2063; African Continental Free Trade Area (AfCFTA) secretariat in Accra |
+| **NATO** | Brussels | Collective defence under Article 5; Finland joined 2023 and Sweden 2024 |
+| **OIC** | Jeddah, Saudi Arabia | Organisation of Islamic Cooperation; renamed from 'Islamic Conference' in 2011; India is not a member |
+| **Arab League** | Cairo | Regional organisation of Arab countries |
+| **GCC** | Riyadh | Gulf Cooperation Council |
+| **Quad** | No HQ | Not a military alliance; 'free, open and inclusive Indo-Pacific'; leaders' summits and working groups on vaccines, critical technology, climate and infrastructure |
+| **IORA** | Port Louis, Mauritius | Indian Ocean Rim Association; promotes regional trade and maritime co-operation |
 
 > 📝 **Worked example**
 > **Example 14.** Which country joined ASEAN as its 11th member in October 2025? → **Timor-Leste**.
@@ -164,36 +184,67 @@ Grouping questions test **members, HQ, founding year and India's role**. Make a 
 
 For Indian organisations, the questions are usually **which article/Act created it** and **where its headquarters is**.
 
-| Body | Created by | Year | Headquarters | Key point |
-| --- | --- | --- | --- | --- |
-| **Election Commission of India** | Article 324 | 1950 | New Delhi | Multi-member since 1993 (Chief Election Commissioner + two Election Commissioners) |
-| **UPSC** | Article 315 | Public Service Commission 1926; UPSC 1950 | New Delhi | Recruits Group A and B officers; independence protected by the Constitution |
-| **Finance Commission** | Article 280 | 1951 (first commission) | New Delhi | Constituted every five years; recommends devolution of taxes between the Centre and States |
-| **CAG** — Comptroller and Auditor General | Article 148 | 1950 | New Delhi | Audits Central and State accounts; 'guardian of public purse'; CAG of India since 1950 (earlier Auditor General of India, 1860) |
-| **GST Council** | Article 279A (101st Amendment) | 2016 | New Delhi | Chaired by the Union Finance Minister; recommends GST rates; States have 2/3 representation |
-| **NITI Aayog** | Cabinet resolution (replaced Planning Commission) | 2015 | New Delhi | Think tank; Governing Council of all Chief Ministers; indices such as SDG India Index |
-| **RBI** | RBI Act 1934 | 1935 | Mumbai | Central bank; central office moved to Mumbai in 1937; nationalised 1949 |
-| **SEBI** | SEBI Act 1992 | 1988 (statutory 1992) | Mumbai | Regulates securities and stock markets |
-| **IRDAI** | IRDA Act 1999 | 1999 | Hyderabad | Insurance regulator |
-| **PFRDA** | PFRDA Act 2013 | 2003 (statutory 2013) | New Delhi | Regulates pensions and the National Pension System |
-| **NABARD** | NABARD Act 1981 | 1981 | Mumbai | Apex bank for agricultural and rural development |
-| **SIDBI** | Act of Parliament | 1990 | Lucknow | Apex bank for MSMEs |
-| **EXIM Bank** | Export-Import Bank of India Act 1981 | 1982 | Mumbai | Trade finance |
-| **NHB** | National Housing Bank Act 1987 | 1988 | New Delhi | Housing finance regulator (earlier regulated by RBI) |
-| **NPCI** | Section 8 company under Companies Act (RBI/Indian Banks' Association initiative) | 2008 | Mumbai | Runs UPI, RuPay, IMPS, NACH, FASTag |
-| **UIDAI** | Aadhaar Act 2016 (earlier executive resolution 2009) | 2009 | New Delhi | Issues Aadhaar numbers |
-| **TRAI** | TRAI Act 1997 | 1997 | New Delhi | Telecom regulator |
-| **NHAI** | NHAI Act 1988 | 1988 | New Delhi | Builds and manages national highways |
-| **AAI** | Airports Authority of India Act 1994 | 1995 | New Delhi | Manages airports and air traffic control |
-| **IWAI** | IWAI Act 1985 | 1986 | Noida | Inland waterways authority |
-| **FSSAI** | Food Safety and Standards Act 2006 | 2008 | New Delhi | Food safety regulator |
-| **BIS** | Bureau of Indian Standards Act 1986 (new Act 2016) | 1986 (successor to ISI, 1947) | New Delhi | Standards and certification; ISI mark |
-| **NHRC** | Protection of Human Rights Act 1993 | 1993 | New Delhi | Human rights watchdog; statutory (not constitutional) |
-| **NCW** | National Commission for Women Act 1990 | 1992 | New Delhi | Women's rights |
-| **CVC** | Central Vigilance Commission Act 2003 (earlier 1964 resolution) | 1964/2003 | New Delhi | Vigilance oversight of government organisations |
-| **CIC** | Right to Information Act 2005 | 2005 | New Delhi | Information Commission; RTI appeals |
-| **Lokpal** | Lokpal and Lokayuktas Act 2013 | 2013 | New Delhi | Anti-corruption ombudsman; Chairperson + maximum 8 members |
-| **NGT** | National Green Tribunal Act 2010 | 2010 | New Delhi (principal bench) | Environmental disputes; regional benches at Pune, Bhopal, Kolkata and Chennai |
+| Body | Created by | Year |
+| --- | --- | --- |
+| **Election Commission of India** | Article 324 | 1950 |
+| **UPSC** | Article 315 | Public Service Commission 1926; UPSC 1950 |
+| **Finance Commission** | Article 280 | 1951 (first commission) |
+| **CAG** — Comptroller and Auditor General | Article 148 | 1950 |
+| **GST Council** | Article 279A (101st Amendment) | 2016 |
+| **NITI Aayog** | Cabinet resolution (replaced Planning Commission) | 2015 |
+| **RBI** | RBI Act 1934 | 1935 |
+| **SEBI** | SEBI Act 1992 | 1988 (statutory 1992) |
+| **IRDAI** | IRDA Act 1999 | 1999 |
+| **PFRDA** | PFRDA Act 2013 | 2003 (statutory 2013) |
+| **NABARD** | NABARD Act 1981 | 1981 |
+| **SIDBI** | Act of Parliament | 1990 |
+| **EXIM Bank** | Export-Import Bank of India Act 1981 | 1982 |
+| **NHB** | National Housing Bank Act 1987 | 1988 |
+| **NPCI** | Section 8 company under Companies Act (RBI/Indian Banks' Association initiative) | 2008 |
+| **UIDAI** | Aadhaar Act 2016 (earlier executive resolution 2009) | 2009 |
+| **TRAI** | TRAI Act 1997 | 1997 |
+| **NHAI** | NHAI Act 1988 | 1988 |
+| **AAI** | Airports Authority of India Act 1994 | 1995 |
+| **IWAI** | IWAI Act 1985 | 1986 |
+| **FSSAI** | Food Safety and Standards Act 2006 | 2008 |
+| **BIS** | Bureau of Indian Standards Act 1986 (new Act 2016) | 1986 (successor to ISI, 1947) |
+| **NHRC** | Protection of Human Rights Act 1993 | 1993 |
+| **NCW** | National Commission for Women Act 1990 | 1992 |
+| **CVC** | Central Vigilance Commission Act 2003 (earlier 1964 resolution) | 1964/2003 |
+| **CIC** | Right to Information Act 2005 | 2005 |
+| **Lokpal** | Lokpal and Lokayuktas Act 2013 | 2013 |
+| **NGT** | National Green Tribunal Act 2010 | 2010 |
+
+| Body | Headquarters | Key point |
+| --- | --- | --- |
+| **Election Commission of India** | New Delhi | Multi-member since 1993 (Chief Election Commissioner + two Election Commissioners) |
+| **UPSC** | New Delhi | Recruits Group A and B officers; independence protected by the Constitution |
+| **Finance Commission** | New Delhi | Constituted every five years; recommends devolution of taxes between the Centre and States |
+| **CAG** — Comptroller and Auditor General | New Delhi | Audits Central and State accounts; 'guardian of public purse'; CAG of India since 1950 (earlier Auditor General of India, 1860) |
+| **GST Council** | New Delhi | Chaired by the Union Finance Minister; recommends GST rates; States have 2/3 representation |
+| **NITI Aayog** | New Delhi | Think tank; Governing Council of all Chief Ministers; indices such as SDG India Index |
+| **RBI** | Mumbai | Central bank; central office moved to Mumbai in 1937; nationalised 1949 |
+| **SEBI** | Mumbai | Regulates securities and stock markets |
+| **IRDAI** | Hyderabad | Insurance regulator |
+| **PFRDA** | New Delhi | Regulates pensions and the National Pension System |
+| **NABARD** | Mumbai | Apex bank for agricultural and rural development |
+| **SIDBI** | Lucknow | Apex bank for MSMEs |
+| **EXIM Bank** | Mumbai | Trade finance |
+| **NHB** | New Delhi | Housing finance regulator (earlier regulated by RBI) |
+| **NPCI** | Mumbai | Runs UPI, RuPay, IMPS, NACH, FASTag |
+| **UIDAI** | New Delhi | Issues Aadhaar numbers |
+| **TRAI** | New Delhi | Telecom regulator |
+| **NHAI** | New Delhi | Builds and manages national highways |
+| **AAI** | New Delhi | Manages airports and air traffic control |
+| **IWAI** | Noida | Inland waterways authority |
+| **FSSAI** | New Delhi | Food safety regulator |
+| **BIS** | New Delhi | Standards and certification; ISI mark |
+| **NHRC** | New Delhi | Human rights watchdog; statutory (not constitutional) |
+| **NCW** | New Delhi | Women's rights |
+| **CVC** | New Delhi | Vigilance oversight of government organisations |
+| **CIC** | New Delhi | Information Commission; RTI appeals |
+| **Lokpal** | New Delhi | Anti-corruption ombudsman; Chairperson + maximum 8 members |
+| **NGT** | New Delhi (principal bench) | Environmental disputes; regional benches at Pune, Bhopal, Kolkata and Chennai |
 
 **Constitutional vs statutory vs executive:** **constitutional** bodies are named in the Constitution (Election Commission, UPSC, Finance Commission, CAG, GST Council, Inter-State Council); **statutory** bodies are created by an Act of Parliament (RBI, SEBI, NHRC, NGT, NABARD, TRAI); **executive** bodies are created by a government resolution (NITI Aayog, CVC before 2003, UIDAI before 2016). Do not call NITI Aayog a statutory body.
 
@@ -355,4 +406,13 @@ Because this is a railway recruitment exam, the **railway organisations and thei
 
 ---
 
-**Previous chapter:** [Great personalities & awards from zero](ga-personalities.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=international+organisations+and+institutions+GK)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
+**Previous chapter:** [Great personalities & awards from zero](ga-personalities.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

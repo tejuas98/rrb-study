@@ -2,7 +2,7 @@
 
 > Read tables, bar graphs, line graphs and pie charts; compute average, percentage, ratio and difference quickly.
 
-**Subject:** Reasoning · **Chapter 16 of 16** · **Full Prep** · **Read time:** 11 min
+**Subject:** Reasoning · **Chapter 16 of 16** · **Read time:** 11 min
 
 Graph and data interpretation questions give you information in a table, bar chart, line graph or pie chart and ask a short calculation: total, average, percentage, ratio, difference or highest/lowest. You do not need any advanced maths — only careful reading and the percentage/ratio/average skills you already know. The marks are lost in reading the wrong column, forgetting a unit like 'in thousands', or dividing by the wrong number. This chapter shows how to read each graph type and how to solve the common question types step by step.
 
@@ -59,9 +59,12 @@ In a bar graph, the height (or length) of each bar represents the value. In a **
 
 **Bar graph data: Books sold by a shop in four quarters (in copies)**
 
-| Quarter | Q1 | Q2 | Q3 | Q4 |
-| --- | --- | --- | --- | --- |
-| Books sold | 120 | 150 | 180 | 210 |
+| Quarter | Books sold |
+| --- | --- |
+| Q1 | 120 |
+| Q2 | 150 |
+| Q3 | 180 |
+| Q4 | 210 |
 
 > 📝 **Worked example**
 > **Example 6.** What is the average number of books sold per quarter?
@@ -81,9 +84,14 @@ A line graph shows how a quantity changes over time. A rising line = increase, a
 
 **Line graph data: Temperature of a city at different times (°C)**
 
-| Time | 6 am | 9 am | 12 noon | 3 pm | 6 pm | 9 pm |
-| --- | --- | --- | --- | --- | --- | --- |
-| Temperature (°C) | 20 | 26 | 34 | 36 | 30 | 24 |
+| Time | Temperature (°C) |
+| --- | --- |
+| 6 am | 20 |
+| 9 am | 26 |
+| 12 noon | 34 |
+| 3 pm | 36 |
+| 6 pm | 30 |
+| 9 pm | 24 |
 
 > 📝 **Worked example**
 > **Example 10.** At what time was the temperature highest, and what was it?
@@ -108,9 +116,13 @@ A pie chart divides a whole (360° = 100%) into sectors proportional to the valu
 
 **Pie chart data: Monthly expenditure of a family = ₹36,000**
 
-| Item | Food | Rent | Education | Transport | Savings |
-| --- | --- | --- | --- | --- | --- |
-| Central angle | 120° | 90° | 60° | 45° | 45° |
+| Item | Central angle |
+| --- | --- |
+| Food | 120° |
+| Rent | 90° |
+| Education | 60° |
+| Transport | 45° |
+| Savings | 45° |
 
 Check: 120 + 90 + 60 + 45 + 45 = 360° ✓
 
@@ -232,4 +244,13 @@ Check: 120 + 90 + 60 + 45 + 45 = 360° ✓
 
 ---
 
-**Previous chapter:** [Maps: directions, scale & routes](reason-maps.md) · **Next chapter:** [Art & culture: the easiest GA marks](ga-art-culture.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=graph+interpretation+data+interpretation+reasoning)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
+**Previous chapter:** [Maps: directions, scale & routes](reason-maps.md) · **Next chapter:** [Art & culture: the easiest GA marks](ga-art-culture.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

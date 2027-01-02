@@ -1,10 +1,10 @@
-# Full Prep: algebra, geometry, trigonometry & probability
+# Algebra, geometry, trigonometry & probability
 
-> The extra chapters to master in Full Prep — with the formulas you will reuse.
+> The extension chapters — with the formulas you will reuse.
 
-**Subject:** Maths · **Chapter 9 of 13** · **Full Prep** · **Read time:** 11 min
+**Subject:** Maths · **Chapter 9 of 13** · **Read time:** 11 min
 
-This lesson maps the extra chapters that appear in NTPC Maths but are easy to skip when time is short. Learn each one slowly in Full Prep Phase 1–2 — no cramming.
+This lesson maps the extension chapters that appear in NTPC Maths. Learn each one slowly in Phase 1–2 of the roadmap — no cramming.
 
 ## 1 · Algebra
 
@@ -36,11 +36,13 @@ This lesson maps the extra chapters that appear in NTPC Maths but are easy to sk
 
 ## 3 · Trigonometry
 
-| θ | 0° | 30° | 45° | 60° | 90° |
-| --- | --- | --- | --- | --- | --- |
-| sin θ | 0 | 1/2 | 1/√2 | √3/2 | 1 |
-| cos θ | 1 | √3/2 | 1/√2 | 1/2 | 0 |
-| tan θ | 0 | 1/√3 | 1 | √3 | not defined |
+| θ | sin θ | cos θ | tan θ |
+| --- | --- | --- | --- |
+| 0° | 0 | 1 | 0 |
+| 30° | 1/2 | √3/2 | 1/√3 |
+| 45° | 1/√2 | 1/√2 | 1 |
+| 60° | √3/2 | 1/2 | √3 |
+| 90° | 1 | 0 | not defined |
 
 > 🧮 **Formula**
 > sin²θ + cos²θ = 1 · 1 + tan²θ = sec²θ · 1 + cot²θ = cosec²θ
@@ -75,7 +77,7 @@ This lesson maps the extra chapters that appear in NTPC Maths but are easy to sk
 
 **Advanced DI:** practise reading tables with percentages, ratios and "difference between two years" questions under a timer. Learn to approximate: if the question asks "approximately what percent", round numbers before dividing.
 
-> 💡 **How to study this lesson in Full Prep:** one chapter per week, 30–40 solved examples per chapter, then topic-wise PYQs. Do not read this lesson once and assume you know it — Maths is built by solving on paper.
+> 💡 **How to study this lesson:** one chapter per week, 30–40 solved examples per chapter, then topic-wise PYQs. Do not read this lesson once and assume you know it — Maths is built by solving on paper.
 
 ## Remember this
 
@@ -84,12 +86,21 @@ This lesson maps the extra chapters that appear in NTPC Maths but are easy to sk
 - sin 30° = 1/2, cos 60° = 1/2, tan 45° = 1. sin²θ + cos²θ = 1.
 - Probability = favourable/total. nCr for selection, nPr for arrangement.
 - Alligation ratio = (q − m) : (m − p).
-- Full Prep: one chapter per week + 30–40 questions + PYQs. Do not just read.
+- Extensions: one chapter per week + 30–40 questions + PYQs. Do not just read.
 
 ---
 
-> **Chapter practice:** this full-prep extension has no dedicated bank questions yet. Finish the core chapters first, then use the [Question Bank](../RRB-NTPC-Question-Bank-312.md) for mixed practice.
+> **Chapter practice:** this chapter has no dedicated bank questions yet. Use the [Question Bank](../RRB-NTPC-Question-Bank-312.md) for mixed practice after the other chapters.
 
 ---
 
-**Previous chapter:** [Mensuration, mean & easy DI](maths-mensuration.md) · **Next chapter:** [Decimals & fractions from zero](maths-decimals-fractions.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson above is enough on its own. If one topic still feels unclear, watch one lecture, then return and revise the chapter. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+algebra+geometry+trigonometry+probability)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
+**Previous chapter:** [Mensuration, mean & easy DI](maths-mensuration.md) · **Next chapter:** [Decimals & fractions from zero](maths-decimals-fractions.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

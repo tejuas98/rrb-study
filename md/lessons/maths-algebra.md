@@ -2,7 +2,7 @@
 
 > Variables, expressions, identities, linear equations, word problems and quadratic basics.
 
-**Subject:** Maths · **Chapter 11 of 13** · **Full Prep** · **Read time:** 12 min
+**Subject:** Maths · **Chapter 11 of 13** · **Read time:** 12 min
 
 Algebra simply uses letters for unknown numbers so that we can write a rule once and apply it to many numbers. You already do algebra mentally when you say "the number plus 5 is 12". This chapter turns that instinct into a reliable method: form expressions, simplify them, solve equations step by step, and translate word problems into equations. Everything is explained from the meaning of a variable, so no previous algebra is assumed.
 
@@ -278,4 +278,13 @@ An equation is like a balance: whatever you do to the left side, do to the right
 
 ---
 
-**Previous chapter:** [Decimals & fractions from zero](maths-decimals-fractions.md) · **Next chapter:** [Geometry & trigonometry from zero](maths-geometry-trig.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=elementary+algebra+for+competitive+exams)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
+**Previous chapter:** [Decimals & fractions from zero](maths-decimals-fractions.md) · **Next chapter:** [Geometry & trigonometry from zero](maths-geometry-trig.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)

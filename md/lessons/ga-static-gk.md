@@ -2,7 +2,7 @@
 
 > The mixed bag RRB loves — with a full railway section because this is a railway exam.
 
-**Subject:** General Awareness · **Chapter 10 of 20** · **Sprint must-do (also in Full Prep)** · **Read time:** 13 min
+**Subject:** General Awareness · **Chapter 10 of 20** · **Read time:** 13 min
 
 Static GK has no single syllabus, so NTPC repeats a familiar set: national symbols, awards, important days, sports tournaments, firsts, headquarters, schemes and — above all — Indian Railways facts. Learn the tables here, then skim the takeaways the night before.
 
@@ -112,7 +112,7 @@ Static GK has no single syllabus, so NTPC repeats a familiar set: national symbo
 - **First railway company:** Great Indian Peninsula Railway (GIPR); the first train was operated by GIPR. **First electric train** in India ran on **3 February 1925** between Bombay VT (CST) and Kurla (Harbour line, 1500 V DC).
 - **First metro:** Kolkata Metro (commercial services from 1984) — India's first metro; Delhi Metro began operations in 2002. Railway Recruitment Boards function under the Railway Recruitment Control Board (RRCB), Ministry of Railways.
 - **Indian Railways** is the world's **fourth-largest national railway network** (after the USA, China and Russia) and one of the largest employers in the world; motto: **'Lifeline of the Nation'**; mascot: **Bholu**, the elephant (since 2003). HQ: **Rail Bhavan, New Delhi**; owned and run by the **Government of India, Ministry of Railways**.
-- **Railway zones:** **17 zones + Metro Railway Kolkata = 18** (Kolkata Metro got zone status in 2010). Note: South Coast Railway (HQ Visakhapatnam) was announced in 2019 but as of the preparation of this app it is not yet counted among the operational zones — if an exam asks 'how many railway zones', the standard answer is 17 (+ metro).
+- **Railway zones:** **17 zones + Metro Railway Kolkata = 18** (Kolkata Metro got zone status in 2010). Note: South Coast Railway (HQ Visakhapatnam) was announced in 2019 but as of the preparation of this course it is not yet counted among the operational zones — if an exam asks 'how many railway zones', the standard answer is 17 (+ metro).
 
 | Zone | Headquarters | Zone | Headquarters |
 | --- | --- | --- | --- |
@@ -360,4 +360,13 @@ Static GK has no single syllabus, so NTPC repeats a familiar set: national symbo
 
 ---
 
-**Previous chapter:** [Computer awareness: every one-liner RRB asks](ga-computer.md) · **Next chapter:** [Current Affairs 2026: the verified capsule](ga-current-affairs.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+static+GK+railways+awards+sports)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
+**Previous chapter:** [Computer awareness: every one-liner RRB asks](ga-computer.md) · **Next chapter:** [Current Affairs 2026: the verified capsule](ga-current-affairs.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

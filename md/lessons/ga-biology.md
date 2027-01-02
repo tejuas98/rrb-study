@@ -2,7 +2,7 @@
 
 > Cell, tissues, digestion, circulation, genetics, vitamins and the channel's reproduction facts.
 
-**Subject:** General Awareness · **Chapter 8 of 20** · **Sprint must-do (also in Full Prep)** · **Read time:** 13 min
+**Subject:** General Awareness · **Chapter 8 of 20** · **Read time:** 13 min
 
 NTPC biology is mostly 'which part does what' and 'which vitamin deficiency causes what'. Learn the labelled tables, understand the life processes as simple stories, and memorise the channel-flagged reproduction and plant-transport facts. Do not memorise Latin names beyond the common ones in the quiz.
 
@@ -215,4 +215,13 @@ NTPC biology is mostly 'which part does what' and 'which vitamin deficiency caus
 
 ---
 
-**Previous chapter:** [Chemistry: bonds, reactions & everyday chemicals](ga-chemistry.md) · **Next chapter:** [Computer awareness: every one-liner RRB asks](ga-computer.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+biology+human+body+science+GK)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
+**Previous chapter:** [Chemistry: bonds, reactions & everyday chemicals](ga-chemistry.md) · **Next chapter:** [Computer awareness: every one-liner RRB asks](ga-computer.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

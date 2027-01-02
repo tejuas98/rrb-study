@@ -2,7 +2,7 @@
 
 > The names, dates and 'who did what' that RRB actually asks.
 
-**Subject:** General Awareness · **Chapter 2 of 20** · **Sprint must-do (also in Full Prep)** · **Read time:** 12 min
+**Subject:** General Awareness · **Chapter 2 of 20** · **Read time:** 12 min
 
 History looks huge, but NTPC tests a small set of high-frequency facts: IVC sites, Buddhism/Jainism, Mauryas, Guptas, Delhi Sultanate, Mughals and the freedom struggle. The channel review flagged history as a core area. Read this as a story with dates, then hammer the tables and the quiz.
 
@@ -207,4 +207,13 @@ History looks huge, but NTPC tests a small set of high-frequency facts: IVC site
 
 ---
 
-**Previous chapter:** [Art & culture: the easiest GA marks](ga-art-culture.md) · **Next chapter:** [Indian polity & Constitution](ga-polity.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+history+ancient+medieval+modern+India)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
+**Previous chapter:** [Art & culture: the easiest GA marks](ga-art-culture.md) · **Next chapter:** [Indian polity & Constitution](ga-polity.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

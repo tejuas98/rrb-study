@@ -1,10 +1,10 @@
-# Full Prep: environment, science–tech & the current-affairs system
+# Environment, science–tech & the current-affairs system
 
 > Climate conventions, space and defence, biotech, computers and a repeatable monthly CA method.
 
-**Subject:** General Awareness · **Chapter 13 of 20** · **Full Prep** · **Read time:** 15 min
+**Subject:** General Awareness · **Chapter 13 of 20** · **Read time:** 15 min
 
-This is the Full Prep layer for the science-and-technology and environment questions that go beyond one-liners, plus a concrete system for collecting current affairs for the next attempt. You cannot 'finish' current affairs — you can only build a habit that keeps converting news into exam facts. Read this once in Phase 1, then use the workflow section every week.
+This chapter goes deeper into the science-and-technology and environment questions that go beyond one-liners, plus a concrete system for collecting current affairs for your exam. You cannot 'finish' current affairs — you can only build a habit that keeps converting news into exam facts. Read this once in Phase 1, then use the workflow section every week.
 
 ## 1 · Ecology & environment — the concepts behind the news
 
@@ -36,13 +36,13 @@ This is the Full Prep layer for the science-and-technology and environment quest
 
 > 💡 **How to study science & tech for NTPC:** NTPC rarely asks deep technical details. It asks **names, firsts, locations and full forms** — Chandrayaan-3 landing date (23 August 2023), Aditya-L1 (L1), Apsara (1956), BrahMos (India–Russia), Agni-V (ICBM class), National Quantum Mission (2023), India Semiconductor Mission, IndiaAI Mission (2024), DPDP Act 2023, Vikram-S (first private rocket, 2022). Make a one-page table of *Mission/Project → Year → Ministry/Agency → One-line purpose* and revise it monthly.
 
-## 3 · The current-affairs system for the next attempt
+## 3 · The current-affairs system for your preparation
 
 Current affairs is where most aspirants waste the most time: ten PDFs, five Telegram channels, zero recall. The fix is a small system, run daily, with a fixed source list and a revision cycle. You can start this system straight away.
 
 1. **Choose one daily source (20–30 minutes).** A newspaper's national/editorial page plus a monthly compilation is enough. Add one monthly magazine/capsule (any standard one) and one official PIB press-release scan for schemes and appointments. Do not add a second daily source unless the first is consistently finished.
 2. **Read with a question filter.** For every news item, ask: *Could this become a one-line question?* If yes, extract a fact in one of six buckets — **Awards & honours, Sports, Summits & visits, Defence & exercises, Schemes & appointments, Science & space / Reports & indices**. Ignore political commentary and speculation unless it changes a fact.
-3. **Write one line per fact in a notebook (or in this app's notes).** Format: *Who/What — Where — When — Why it matters*. Example: 'PRAGATI 2026 — Umroi, Meghalaya — 2026 — first multilateral army exercise hosted by India, 13 nations.' Do not copy paragraphs.
+3. **Write one line per fact in a notebook (or in your notes).** Format: *Who/What — Where — When — Why it matters*. Example: 'PRAGATI 2026 — Umroi, Meghalaya — 2026 — first multilateral army exercise hosted by India, 13 nations.' Do not copy paragraphs.
 4. **Revise on a schedule:** same evening (5 min) → day 3 → day 7 → day 15 → day 30. Cover the answer, say it aloud, then check. This is active recall, not re-reading.
 5. **Build monthly one-pagers.** On the last day of each month, condense that month's facts onto one page per bucket. By the exam you will have 12–18 pages, not 1,000 pages of PDFs.
 6. **Do a monthly 30-question CA test** from your own one-pagers or a standard CA quiz. Log wrong answers as facts to revise, not as 'I am bad at CA'.
@@ -129,4 +129,13 @@ Current affairs is where most aspirants waste the most time: ten PDFs, five Tele
 
 ---
 
-**Previous chapter:** [Full Prep: extended history, polity, economy & railways](ga-full-history-polity.md) · **Next chapter:** [Indian literature from zero](ga-literature.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+environment+science+technology+GK)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
+**Previous chapter:** [Extended history, polity, economy & railways](ga-full-history-polity.md) · **Next chapter:** [Indian literature from zero](ga-literature.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

@@ -2,7 +2,7 @@
 
 > Draw a family tree. Draw an axis. Never solve these in your head.
 
-**Subject:** Reasoning · **Chapter 4 of 16** · **Sprint must-do (also in Full Prep)** · **Read time:** 9 min
+**Subject:** Reasoning · **Chapter 4 of 16** · **Read time:** 9 min
 
 These two topics are diagram questions. If you try to hold the relationships or directions in your head, you will make a careless error. Draw once and the answer is obvious.
 
@@ -139,4 +139,13 @@ Fix North = up (+y), South = down (−y), East = right (+x), West = left (−x).
 
 ---
 
-**Previous chapter:** [Coding–decoding](reason-coding.md) · **Next chapter:** [Ranking & mathematical operations](reason-ranking-ops.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+reasoning+blood+relations+direction+sense)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
+**Previous chapter:** [Coding–decoding](reason-coding.md) · **Next chapter:** [Ranking & mathematical operations](reason-ranking-ops.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

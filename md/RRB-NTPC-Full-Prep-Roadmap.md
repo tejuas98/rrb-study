@@ -1,4 +1,4 @@
-# RRB NTPC UG — Full Prep Roadmap (Next Attempt)
+# RRB NTPC UG — Full Prep Roadmap
 
 **For your next NTPC UG attempt. The exact exam month is unknown, so this roadmap is built in flexible phases; stretch or compress them to suit your own start date and the official CEN when it is released. The goal is not 'finish books' — it is score, speed and accuracy on a full-length exam.**
 
@@ -22,7 +22,7 @@
 **Focus:**
 
 - Take 2–3 days of genuine rest before starting — no guilt, no books.
-- Take one baseline mock or the 30-Q self-test in this app. Record the score honestly.
+- Take one baseline mock or the 30-Q self-test. Record the score honestly.
 - Set up: one notebook per subject, an error log, a current-affairs notebook, and a fixed study place.
 - Pick one source per subject from the Library. Delete the rest of the PDF collection from your home screen.
 
@@ -170,7 +170,7 @@
 - [ ] Ratio, proportion, partnership, average & ages
 - [ ] Time & work, efficiency, pipes & cisterns
 - [ ] Speed–time–distance, trains, boats & streams
-- [ ] Mixture & alligation (full prep)
+- [ ] Mixture & alligation
 - [ ] Algebra: linear/quadratic equations, identities, surds
 - [ ] Geometry: lines, angles, triangles, circles, polygons
 - [ ] Mensuration 2D (triangle, rectangle, circle, etc.)
@@ -216,4 +216,4 @@
 - [ ] Current affairs: rolling 12 months + monthly revision
 - [ ] Science & tech in news (ISRO, DRDO, AI, health)
 
-**See also:** [Topper Playbook](RRB-NTPC-Topper-Playbook.md) · [4-Day Sprint Playbook](RRB-NTPC-4-Day-Sprint-Playbook.md) · [All files](README.md)
+**See also:** [Topper Playbook](RRB-NTPC-Topper-Playbook.md) · [All files](../README.md)

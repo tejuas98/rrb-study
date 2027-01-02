@@ -1,10 +1,8 @@
-/* Mathematics lessons — zero base, sprint core + full-prep extension */
+/* Mathematics lessons — zero base, core chapters + extensions */
 (window.NTPC.lessons = window.NTPC.lessons || []).push(
   {
     id: "maths-percentage",
-    track: "both",
     subject: "Maths",
-    mustSprint: true,
     title: "Percentage from zero",
     subtitle: "The parent of profit–loss, interest, discount and data interpretation.",
     read: 8,
@@ -80,9 +78,7 @@ Net = +20 − 20 + (20 × −20)/100 = −4% → <strong>4% net decrease</strong
 
   {
     id: "maths-pld",
-    track: "both",
     subject: "Maths",
-    mustSprint: true,
     title: "Profit, loss & discount",
     subtitle: "Cost price, selling price, marked price — and which one is the base.",
     read: 8,
@@ -132,11 +128,11 @@ Net = 20 + 10 − 200/100 = <strong>28%</strong>. SP = 1000 × 0.80 × 0.90 = <s
 <p><strong>Shortcut:</strong> if an item has two successive discounts of 20% and 10%, it is not 30% off. It is 28% off. The second discount acts on the already-reduced price.</p>`
       },
       {
-        h: "5 · Profit/loss on equal articles (full-prep extension)",
+        h: "5 · Profit/loss on equal articles (extension)",
         body: `<p>If two articles are sold at the same SP — one at a gain of g% and one at a loss of l% — take the CP of each separately and add. Do not average the two percentages.</p>
 <p>Total SP = 2S; total CP = S×100/(100+g) + S×100/(100−l). Compare total SP with total CP. For example, two articles sold at ₹990 each, one at 10% profit and one at 10% loss:</p>
 <p>CP₁ = 990/1.1 = 900; CP₂ = 990/0.9 = 1100; total CP = 2000; total SP = 1980 → loss ₹20 → <strong>1% loss</strong>. When the profit% and loss% are equal (r%) and the selling prices are equal, there is always a net loss of <code>r²/100 %</code>. For 10%, loss = 1%.</p>
-<div class="callout"><strong>Sprint advice:</strong> skip this extension if it confuses you. The basic formulas above are enough for direct exam questions.</div>`
+<div class="callout"><strong>Exam advice:</strong> if this extension confuses you, return to it after the basic formulas above. They are enough for direct exam questions.</div>`
       }
     ],
     takeaways: [
@@ -152,9 +148,7 @@ Net = 20 + 10 − 200/100 = <strong>28%</strong>. SP = 1000 × 0.80 × 0.90 = <s
 
   {
     id: "maths-interest",
-    track: "both",
     subject: "Maths",
-    mustSprint: true,
     title: "Simple & compound interest",
     subtitle: "Two formulas, a few variations, and free marks if you read carefully.",
     read: 7,
@@ -216,9 +210,7 @@ Rate per half-year = 10%; periods = 2. A = 16000 × 1.1² = 16000 × 1.21 = <str
 
   {
     id: "maths-ratio-average",
-    track: "both",
     subject: "Maths",
-    mustSprint: true,
     title: "Ratio, average & ages",
     subtitle: "Turn words into a single 'unit' and solve most questions without algebra.",
     read: 8,
@@ -280,9 +272,7 @@ Let ages = 3x, 4x. (3x + 4)/(4x + 4) = 7/9 → 27x + 36 = 28x + 28 → x = 8 →
 
   {
     id: "maths-time-work",
-    track: "both",
     subject: "Maths",
-    mustSprint: true,
     title: "Time & work, pipes & cisterns",
     subtitle: "The LCM method makes most of these one-minute questions.",
     read: 7,
@@ -336,9 +326,7 @@ Total = 30 units. Rates: 3 and 2 units/h. In 3 h: (3+2)×3 = 15 units done; rema
 
   {
     id: "maths-speed",
-    track: "both",
     subject: "Maths",
-    mustSprint: true,
     title: "Speed, time, distance — trains & boats",
     subtitle: "One formula, careful units, and relative speed.",
     read: 8,
@@ -401,9 +389,7 @@ Downstream = 12 km/h; upstream = 8 km/h → u = 10 km/h, v = <strong>2 km/h</str
 
   {
     id: "maths-number-bodmas",
-    track: "both",
     subject: "Maths",
-    mustSprint: true,
     title: "Number system, BODMAS & simplification",
     subtitle: "The order of operations, divisibility shortcuts and calculation basics.",
     read: 8,
@@ -484,9 +470,7 @@ Then multiplication: 2 × 2 = 4 → 12 + 4 − 4 = <strong>12</strong>.<br>
 
   {
     id: "maths-mensuration",
-    track: "both",
     subject: "Maths",
-    mustSprint: true,
     title: "Mensuration, mean & easy DI",
     subtitle: "Formula recall + one careful look at units = direct marks.",
     read: 9,
@@ -549,7 +533,7 @@ Then multiplication: 2 × 2 = 4 → 12 + 4 − 4 = <strong>12</strong>.<br>
 </ul>
 <div class="example"><strong>Example 10.</strong> A pie chart shows 360° = ₹72,000. What does a 90° sector represent?<br>
 90/360 × 72,000 = ¼ × 72,000 = <strong>₹18,000</strong>.</div>
-<div class="callout"><strong>Sprint strategy:</strong> In the exam, attempt only the direct formula question or the single-step DI question. A five-question DI set with percentages and ratios can eat 8 minutes — leave it for Pass 2 or skip.</div>`
+<div class="callout"><strong>Exam strategy:</strong> In the exam, attempt only the direct formula question or the single-step DI question first. A five-question DI set with percentages and ratios can eat 8 minutes — leave it for Pass 2 or skip.</div>`
       }
     ],
     takeaways: [
@@ -565,13 +549,11 @@ Then multiplication: 2 × 2 = 4 → 12 + 4 − 4 = <strong>12</strong>.<br>
 
   {
     id: "maths-full-extra",
-    track: "full",
     subject: "Maths",
-    mustSprint: false,
-    title: "Full Prep: algebra, geometry, trigonometry & probability",
-    subtitle: "The extra chapters to master in Full Prep — with the formulas you will reuse.",
+    title: "Algebra, geometry, trigonometry & probability",
+    subtitle: "The extension chapters — with the formulas you will reuse.",
     read: 11,
-    intro: "This lesson maps the extra chapters that appear in NTPC Maths but are easy to skip when time is short. Learn each one slowly in Full Prep Phase 1–2 — no cramming.",
+    intro: "This lesson maps the extension chapters that appear in NTPC Maths. Learn each one slowly in Phase 1–2 of the roadmap — no cramming.",
     sections: [
       {
         h: "1 · Algebra",
@@ -623,7 +605,7 @@ tan 30° = height/distance → 1/√3 = 30/d → d = 30√3 ≈ <strong>51.96 m<
 <div class="formula">Quantity of cheaper : Quantity of dearer = (q − m) : (m − p)</div>
 <div class="example"><strong>Example 9.</strong> Mix 20% and 50% solutions to get 30%. Ratio = (50 − 30) : (30 − 20) = 20 : 10 = <strong>2 : 1</strong>.</div>
 <p><strong>Advanced DI:</strong> practise reading tables with percentages, ratios and "difference between two years" questions under a timer. Learn to approximate: if the question asks "approximately what percent", round numbers before dividing.</p>
-<div class="callout"><strong>How to study this lesson in Full Prep:</strong> one chapter per week, 30–40 solved examples per chapter, then topic-wise PYQs. Do not read this lesson once and assume you know it — Maths is built by solving on paper.</div>`
+<div class="callout"><strong>How to study this lesson:</strong> one chapter per week, 30–40 solved examples per chapter, then topic-wise PYQs. Do not read this lesson once and assume you know it — Maths is built by solving on paper.</div>`
       }
     ],
     takeaways: [
@@ -632,16 +614,14 @@ tan 30° = height/distance → 1/√3 = 30/d → d = 30√3 ≈ <strong>51.96 m<
       "sin 30° = 1/2, cos 60° = 1/2, tan 45° = 1. sin²θ + cos²θ = 1.",
       "Probability = favourable/total. nCr for selection, nPr for arrangement.",
       "Alligation ratio = (q − m) : (m − p).",
-      "Full Prep: one chapter per week + 30–40 questions + PYQs. Do not just read."
+      "Extensions: one chapter per week + 30–40 questions + PYQs. Do not just read."
     ]
   }
 ,
 
   {
     id: "maths-decimals-fractions",
-    track: "full",
     subject: "Maths",
-    mustSprint: false,
     title: "Decimals & fractions from zero",
     subtitle: "Place value, decimal operations, fraction types and comparison — the base of every calculation.",
     read: 11,
@@ -787,9 +767,7 @@ Capacity = 12 × 20/7 = 240/7 ≈ 34.29 litres. (Check: 7/20 = 0.35; 12 ÷ 0.35 
 
   {
     id: "maths-algebra",
-    track: "full",
     subject: "Maths",
-    mustSprint: false,
     title: "Elementary algebra from zero",
     subtitle: "Variables, expressions, identities, linear equations, word problems and quadratic basics.",
     read: 12,
@@ -949,9 +927,7 @@ Check x = 7: 3(5) = 15 and 7 + 8 = 15 ✓.</div>`
 
   {
     id: "maths-geometry-trig",
-    track: "full",
     subject: "Maths",
-    mustSprint: false,
     title: "Geometry & trigonometry from zero",
     subtitle: "Angles, triangles, circles, polygons, coordinate basics and right-triangle trigonometry with heights & distances.",
     read: 13,
@@ -1136,9 +1112,7 @@ Height h = opposite; shadow = adjacent = 10; tan 60° = h/10 → h = 10√3 ≈ 
 
   {
     id: "maths-statistics",
-    track: "full",
     subject: "Maths",
-    mustSprint: false,
     title: "Elementary statistics & probability",
     subtitle: "Mean, median, mode, range, frequency tables, chart reading and basic probability — step by step.",
     read: 11,

@@ -2,9 +2,7 @@
 (window.NTPC.lessons = window.NTPC.lessons || []).push(
   {
     id: "ga-static-gk",
-    track: "both",
     subject: "GA",
-    mustSprint: true,
     title: "Static GK + Railways: symbols, awards, days, sports & schemes",
     subtitle: "The mixed bag RRB loves — with a full railway section because this is a railway exam.",
     read: 13,

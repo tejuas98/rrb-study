@@ -2,7 +2,7 @@
 
 > Read map symbols and scale, find relative directions, trace routes and calculate real distances.
 
-**Subject:** Reasoning · **Chapter 15 of 16** · **Full Prep** · **Read time:** 10 min
+**Subject:** Reasoning · **Chapter 15 of 16** · **Read time:** 10 min
 
 Map questions test whether you can read a simple map: its directions, symbols, scale, and positions of places. You do not need to memorise any map. You only need four skills: (1) know that on a standard map north is at the top, (2) find the direction of one place from another, (3) use the scale to convert map distance to real distance, and (4) follow a route with turns. This chapter teaches each skill with examples.
 
@@ -87,12 +87,19 @@ Route questions describe a person moving on a map: "walks 3 km north, turns righ
 
 Here is a small grid map. Columns A–D go from west to east; rows 1–4 go from north to south.
 
-|  | A | B | C | D |
-| --- | --- | --- | --- | --- |
-| 1 | School | — | Park | — |
-| 2 | — | Hospital | — | Market |
-| 3 | Station | — | Library | — |
-| 4 | — | Bank | — | Lake |
+|  | A | B |
+| --- | --- | --- |
+| 1 | School | — |
+| 2 | — | Hospital |
+| 3 | Station | — |
+| 4 | — | Bank |
+
+|  | C | D |
+| --- | --- | --- |
+| 1 | Park | — |
+| 2 | — | Market |
+| 3 | Library | — |
+| 4 | — | Lake |
 
 (Each grid cell is 2 km × 2 km.)
 
@@ -212,4 +219,13 @@ Map questions often describe symbols in words, for example: "On a map, a red cro
 
 ---
 
-**Previous chapter:** [Decision making from zero](reason-decision-making.md) · **Next chapter:** [Interpretation of graphs & data](reason-graphs-di.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=maps+direction+scale+routes+reasoning)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
+**Previous chapter:** [Decision making from zero](reason-decision-making.md) · **Next chapter:** [Interpretation of graphs & data](reason-graphs-di.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

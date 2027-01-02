@@ -2,30 +2,30 @@
 
 **20 complete chapters** · **146 chapter-practice questions with step-by-step solutions** · zero-base explanations, worked examples, memory hooks and "Remember this" boxes.
 
-> **How this book works:** read one chapter slowly (concept → worked examples → "Remember this"), then solve the **Chapter practice** at the end of that chapter, check each **How to solve**, and only then move to the next chapter. Every chapter is included below in full. The chapter links open the same chapter as a single file with the practice and next-chapter link at the end.
+> **How this book works:** read one chapter slowly (concept → worked examples → "Remember this"), then solve the **Chapter practice** at the end of that chapter, check each **How to solve**, and only then move to the next chapter. Every chapter is included below in full. The chapter links open the same chapter as a single file. A completely optional lecture link sits at the very end of each chapter — use it only if a topic still feels unclear.
 
 ## Chapters in this book
 
-1. [Art & culture: the easiest GA marks](lessons/ga-art-culture.md) — Classical dances, folk arts, UNESCO tags and academies — learn the pairs. · *3 practice Qs* **(Sprint must-do)**
-2. [History: ancient, medieval & modern India](lessons/ga-history.md) — The names, dates and 'who did what' that RRB actually asks. · *4 practice Qs* **(Sprint must-do)**
-3. [Indian polity & Constitution](lessons/ga-polity.md) — Parts, Articles, rights, Parliament and amendments — the channel's second favourite zone. · *4 practice Qs* **(Sprint must-do)**
-4. [Geography: India & the world in one map](lessons/ga-geography.md) — Physical features, rivers, climate, soils, forests and the terms the channel flagged. · *9 practice Qs* **(Sprint must-do)**
-5. [Economy: money, banks, budget & taxes](lessons/ga-economy.md) — The basics RRB asks — plus the channel's exact economy facts. · *7 practice Qs* **(Sprint must-do)**
-6. [Physics one-liners that actually get asked](lessons/ga-physics.md) — Units, motion, light, electricity and the channel's exact science facts. · *5 practice Qs* **(Sprint must-do)**
-7. [Chemistry: bonds, reactions & everyday chemicals](lessons/ga-chemistry.md) — Atomic structure, periodic table, acids–bases, metals and the channel's flagged laws. · *5 practice Qs* **(Sprint must-do)**
-8. [Biology: the human body, plants & life processes](lessons/ga-biology.md) — Cell, tissues, digestion, circulation, genetics, vitamins and the channel's reproduction facts. · *8 practice Qs* **(Sprint must-do)**
-9. [Computer awareness: every one-liner RRB asks](lessons/ga-computer.md) — Hardware, memory, shortcuts, internet, MS Office and the channel's exact list. · *8 practice Qs* **(Sprint must-do)**
-10. [Static GK + Railways: symbols, awards, days, sports & schemes](lessons/ga-static-gk.md) — The mixed bag RRB loves — with a full railway section because this is a railway exam. · *15 practice Qs* **(Sprint must-do)**
-11. [Current Affairs 2026: the verified capsule](lessons/ga-current-affairs.md) — Nobel, awards, sports, summits, defence, films and the channel's high-probability list — all checked. · *32 practice Qs* **(Sprint must-do)**
-12. [Full Prep: extended history, polity, economy & railways](lessons/ga-full-history-polity.md) — The next layer after the sprint lessons — for the aspirant who wants 30+ in GA. *(Full Prep)*
-13. [Full Prep: environment, science–tech & the current-affairs system](lessons/ga-full-environment-tech.md) — Climate conventions, space and defence, biotech, computers and a repeatable monthly CA method. · *4 practice Qs* *(Full Prep)*
-14. [Indian literature from zero](lessons/ga-literature.md) — Classical languages, ancient epics, Bhakti & Sufi poets, modern authors, regional writers and literary awards. · *6 practice Qs* *(Full Prep)*
-15. [Monuments & places from zero](lessons/ga-monuments.md) — UNESCO World Heritage Sites, famous monuments and their builders, natural landmarks, dams and city nicknames. · *6 practice Qs* *(Full Prep)*
-16. [World & social–economic geography from zero](lessons/ga-world-geography.md) — Earth basics, continents and oceans, world rivers and mountains, capitals and currencies, and human/economic geography. · *6 practice Qs* *(Full Prep)*
-17. [Abbreviations & full forms from zero](lessons/ga-abbreviations.md) — Government, banking, railway, defence, international organisations, science, computer and everyday abbreviations in organised tables. · *6 practice Qs* *(Full Prep)*
-18. [Transport systems from zero](lessons/ga-transport.md) — Indian Railways, roads, aviation, waterways, ports, pipelines, freight corridors and multimodal logistics — facts NTPC loves. · *6 practice Qs* *(Full Prep)*
-19. [Great personalities & awards from zero](lessons/ga-personalities.md) — National awards, Bharat Ratna, freedom fighters, scientists, artists, sportspersons and the famous titles attached to them. · *6 practice Qs* *(Full Prep)*
-20. [Organisations & institutions from zero](lessons/ga-organizations.md) — United Nations system, world financial and trade bodies, regional groupings, and India's constitutional, regulatory, research and railway organisations with headquarters. · *6 practice Qs* *(Full Prep)*
+1. [Art & culture: the easiest GA marks](lessons/ga-art-culture.md) — Classical dances, folk arts, UNESCO tags and academies — learn the pairs. · *3 practice Qs*
+2. [History: ancient, medieval & modern India](lessons/ga-history.md) — The names, dates and 'who did what' that RRB actually asks. · *4 practice Qs*
+3. [Indian polity & Constitution](lessons/ga-polity.md) — Parts, Articles, rights, Parliament and amendments — the channel's second favourite zone. · *4 practice Qs*
+4. [Geography: India & the world in one map](lessons/ga-geography.md) — Physical features, rivers, climate, soils, forests and the terms the channel flagged. · *9 practice Qs*
+5. [Economy: money, banks, budget & taxes](lessons/ga-economy.md) — The basics RRB asks — plus the channel's exact economy facts. · *7 practice Qs*
+6. [Physics one-liners that actually get asked](lessons/ga-physics.md) — Units, motion, light, electricity and the channel's exact science facts. · *5 practice Qs*
+7. [Chemistry: bonds, reactions & everyday chemicals](lessons/ga-chemistry.md) — Atomic structure, periodic table, acids–bases, metals and the channel's flagged laws. · *5 practice Qs*
+8. [Biology: the human body, plants & life processes](lessons/ga-biology.md) — Cell, tissues, digestion, circulation, genetics, vitamins and the channel's reproduction facts. · *8 practice Qs*
+9. [Computer awareness: every one-liner RRB asks](lessons/ga-computer.md) — Hardware, memory, shortcuts, internet, MS Office and the channel's exact list. · *8 practice Qs*
+10. [Static GK + Railways: symbols, awards, days, sports & schemes](lessons/ga-static-gk.md) — The mixed bag RRB loves — with a full railway section because this is a railway exam. · *15 practice Qs*
+11. [Current Affairs 2026: the verified capsule](lessons/ga-current-affairs.md) — Nobel, awards, sports, summits, defence, films and the channel's high-probability list — all checked. · *32 practice Qs*
+12. [Extended history, polity, economy & railways](lessons/ga-full-history-polity.md) — The next layer of General Awareness — for the aspirant who wants 30+ in GA.
+13. [Environment, science–tech & the current-affairs system](lessons/ga-full-environment-tech.md) — Climate conventions, space and defence, biotech, computers and a repeatable monthly CA method. · *4 practice Qs*
+14. [Indian literature from zero](lessons/ga-literature.md) — Classical languages, ancient epics, Bhakti & Sufi poets, modern authors, regional writers and literary awards. · *6 practice Qs*
+15. [Monuments & places from zero](lessons/ga-monuments.md) — UNESCO World Heritage Sites, famous monuments and their builders, natural landmarks, dams and city nicknames. · *6 practice Qs*
+16. [World & social–economic geography from zero](lessons/ga-world-geography.md) — Earth basics, continents and oceans, world rivers and mountains, capitals and currencies, and human/economic geography. · *6 practice Qs*
+17. [Abbreviations & full forms from zero](lessons/ga-abbreviations.md) — Government, banking, railway, defence, international organisations, science, computer and everyday abbreviations in organised tables. · *6 practice Qs*
+18. [Transport systems from zero](lessons/ga-transport.md) — Indian Railways, roads, aviation, waterways, ports, pipelines, freight corridors and multimodal logistics — facts NTPC loves. · *6 practice Qs*
+19. [Great personalities & awards from zero](lessons/ga-personalities.md) — National awards, Bharat Ratna, freedom fighters, scientists, artists, sportspersons and the famous titles attached to them. · *6 practice Qs*
+20. [Organisations & institutions from zero](lessons/ga-organizations.md) — United Nations system, world financial and trade bodies, regional groupings, and India's constitutional, regulatory, research and railway organisations with headquarters. · *6 practice Qs*
 
 ---
 
@@ -33,7 +33,7 @@
 
 > Classical dances, folk arts, UNESCO tags and academies — learn the pairs.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 9 min · **Chapter 1 of 20**
+**Subject:** General Awareness · **Read time:** 9 min · **Chapter 1 of 20**
 
 Art and culture questions are pure memory, and the same names repeat: dance ↔ state, dance ↔ founder, item ↔ dance, folk art ↔ state. The Telegram channel review flagged art & culture as a favourite area. Learn the tables below and you should walk into the exam with 3–5 sure marks.
 
@@ -169,13 +169,22 @@ UNESCO's ICH list protects living traditions — songs, dances, festivals, craft
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+art+and+culture+GK)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
 **Up next → Chapter 2: History: ancient, medieval & modern India**
 
 # Chapter 2 · History: ancient, medieval & modern India
 
 > The names, dates and 'who did what' that RRB actually asks.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 12 min · **Chapter 2 of 20**
+**Subject:** General Awareness · **Read time:** 12 min · **Chapter 2 of 20**
 
 History looks huge, but NTPC tests a small set of high-frequency facts: IVC sites, Buddhism/Jainism, Mauryas, Guptas, Delhi Sultanate, Mughals and the freedom struggle. The channel review flagged history as a core area. Read this as a story with dates, then hammer the tables and the quiz.
 
@@ -380,13 +389,22 @@ History looks huge, but NTPC tests a small set of high-frequency facts: IVC site
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+history+ancient+medieval+modern+India)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
 **Up next → Chapter 3: Indian polity & Constitution**
 
 # Chapter 3 · Indian polity & Constitution
 
 > Parts, Articles, rights, Parliament and amendments — the channel's second favourite zone.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 13 min · **Chapter 3 of 20**
+**Subject:** General Awareness · **Read time:** 13 min · **Chapter 3 of 20**
 
 Polity is the most predictable part of GA: the same Articles and concepts come back in different words. Do not try to memorise the whole Constitution. Learn the parts and Article numbers below, understand how Parliament and the courts work, and practise the quiz.
 
@@ -536,7 +554,7 @@ Polity is the most predictable part of GA: the same Articles and concepts come b
 
 **8th Schedule languages (22):** Assamese, Bengali, Bodo, Dogri, Gujarati, Hindi, Kannada, Kashmiri, Konkani, Maithili, Malayalam, Manipuri, Marathi, Nepali, Odia, Punjabi, Sanskrit, Santhali, Sindhi, Tamil, Telugu, Urdu. Additions: Sindhi by 21st Amendment (1967); Konkani, Manipuri and Nepali by 71st Amendment (1992); Bodo, Dogri, Maithili and Santhali by 92nd Amendment (2003).
 
-> 💡 **Sprint revision:** if you remember only 10 polity numbers, make them these: 14–32 (FR), 36–51 (DPSP), 51A (FD), 32 (SC writs), 226 (HC writs), 105 (MP privileges), 249 (State List in national interest), 279A (GST Council), 352/356/360 (emergencies), 368 (amendment).
+> 💡 **Quick revision:** if you remember only 10 polity numbers, make them these: 14–32 (FR), 36–51 (DPSP), 51A (FD), 32 (SC writs), 226 (HC writs), 105 (MP privileges), 249 (State List in national interest), 279A (GST Council), 352/356/360 (emergencies), 368 (amendment).
 
 ## Remember this
 
@@ -600,13 +618,22 @@ Polity is the most predictable part of GA: the same Articles and concepts come b
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+Indian+polity+constitution)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
 **Up next → Chapter 4: Geography: India & the world in one map**
 
 # Chapter 4 · Geography: India & the world in one map
 
 > Physical features, rivers, climate, soils, forests and the terms the channel flagged.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 12 min · **Chapter 4 of 20**
+**Subject:** General Awareness · **Read time:** 12 min · **Chapter 4 of 20**
 
 Geography questions are usually one-line: which state does the Tropic of Cancer pass through, which river is called Dakshin Ganga, which soil is best for cotton, which is the highest peak of the Andaman & Nicobar Islands. You do not need a detailed atlas for CBT-1. Learn this India map plus the world superlatives and the channel's flagged terms.
 
@@ -865,13 +892,22 @@ India is divided into six major physiographic units:
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+Indian+geography+world+geography)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
 **Up next → Chapter 5: Economy: money, banks, budget & taxes**
 
 # Chapter 5 · Economy: money, banks, budget & taxes
 
 > The basics RRB asks — plus the channel's exact economy facts.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 12 min · **Chapter 5 of 20**
+**Subject:** General Awareness · **Read time:** 12 min · **Chapter 5 of 20**
 
 Economy questions in NTPC are usually definition-based or "who does what": Who issues currency? Who chairs the GST Council? What is repo rate? When was GST launched? Read this lesson for the logic, then memorise the tables and channel facts.
 
@@ -1103,13 +1139,22 @@ Economy questions in NTPC are usually definition-based or "who does what": Who i
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+Indian+economy+budget+banking)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
 **Up next → Chapter 6: Physics one-liners that actually get asked**
 
 # Chapter 6 · Physics one-liners that actually get asked
 
 > Units, motion, light, electricity and the channel's exact science facts.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 11 min · **Chapter 6 of 20**
+**Subject:** General Awareness · **Read time:** 11 min · **Chapter 6 of 20**
 
 RRB science is not a physics degree. It asks definitions, units, formulas and everyday 'why' questions. This lesson gives you the minimum you must know, explains each formula in plain words, and ends with the channel-flagged facts (mirage, Ohm's law, R = ρL/A, Apsara) that are most likely to appear.
 
@@ -1276,13 +1321,22 @@ RRB science is not a physics degree. It asks definitions, units, formulas and ev
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+physics+GK+science)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
 **Up next → Chapter 7: Chemistry: bonds, reactions & everyday chemicals**
 
 # Chapter 7 · Chemistry: bonds, reactions & everyday chemicals
 
 > Atomic structure, periodic table, acids–bases, metals and the channel's flagged laws.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 11 min · **Chapter 7 of 20**
+**Subject:** General Awareness · **Read time:** 11 min · **Chapter 7 of 20**
 
 Chemistry questions in NTPC usually test one clear fact: which bond is formed, what is the chemical name or formula of a common substance, what happens when an acid meets a base, or who gave a particular law. Learn the tables and formulas here; you do not need long reaction mechanisms for CBT-1.
 
@@ -1450,13 +1504,22 @@ Chemistry questions in NTPC usually test one clear fact: which bond is formed, w
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+chemistry+GK+science)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
 **Up next → Chapter 8: Biology: the human body, plants & life processes**
 
 # Chapter 8 · Biology: the human body, plants & life processes
 
 > Cell, tissues, digestion, circulation, genetics, vitamins and the channel's reproduction facts.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 13 min · **Chapter 8 of 20**
+**Subject:** General Awareness · **Read time:** 13 min · **Chapter 8 of 20**
 
 NTPC biology is mostly 'which part does what' and 'which vitamin deficiency causes what'. Learn the labelled tables, understand the life processes as simple stories, and memorise the channel-flagged reproduction and plant-transport facts. Do not memorise Latin names beyond the common ones in the quiz.
 
@@ -1669,13 +1732,22 @@ NTPC biology is mostly 'which part does what' and 'which vitamin deficiency caus
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+biology+human+body+science+GK)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
 **Up next → Chapter 9: Computer awareness: every one-liner RRB asks**
 
 # Chapter 9 · Computer awareness: every one-liner RRB asks
 
 > Hardware, memory, shortcuts, internet, MS Office and the channel's exact list.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 10 min · **Chapter 9 of 20**
+**Subject:** General Awareness · **Read time:** 10 min · **Chapter 9 of 20**
 
 Computer questions are free marks if you memorise the vocabulary. NTPC asks about input/output devices, memory, generations, shortcuts, file extensions and basic internet terms. The channel's review flagged computers as a core area, so learn every table below and do the Computer quiz.
 
@@ -1786,7 +1858,7 @@ Computer questions are free marks if you memorise the vocabulary. NTPC asks abou
 - **Email:** electronic mail; parts of an email — To, Cc (carbon copy — visible to all), Bcc (blind carbon copy — hidden recipients), Subject, Body, Attachment. **Spam** = unwanted bulk email; **phishing** = fake emails/sites that steal passwords/bank details; **malware** = malicious software (virus, worm, trojan, ransomware, spyware); **firewall** = filters network traffic; **antivirus** = detects/removes malware; **encryption** = converting readable data into coded form; **OTP** = one-time password; **2FA** = two-factor authentication.
 - **AI & emerging terms (useful for 2026–27 GA):** **Artificial Intelligence** — machines performing tasks that need human intelligence; **Machine Learning** — systems learn from data; **Generative AI** — creates text/images/code (ChatGPT, Gemini, etc.); **LLM** — large language model; **cloud computing**, **IoT** (Internet of Things — smart devices connected to the internet), **blockchain** (distributed ledger behind cryptocurrencies), **5G/6G** mobile networks, **quantum computing** (qubits), **edge computing**.
 
-> 💡 **Sprint revision for computers:** **1 byte = 8 bits; RAM volatile, ROM non-volatile; virtual memory = disk as RAM extension; many tabs = RAM/CPU load.** Input: keyboard, mouse, scanner, MICR (cheques), OMR (answer sheets), OCR (text), joystick, mic, webcam, card reader. Output: VDU/monitor, printer, plotter (maps/blueprints), speaker, projector. Both: touchscreen. Shortcuts: Ctrl+T new tab, Ctrl+Tab next tab, Ctrl+S save, Ctrl+F find, Ctrl+C/V/X, Ctrl+Z/Y. Mouse = Douglas Engelbart. VDU = Visual Display Unit, VGA = Video Graphics Array. Impact printers = daisy wheel + dot-matrix. WWW = Tim Berners-Lee.
+> 💡 **Quick revision for computers:** **1 byte = 8 bits; RAM volatile, ROM non-volatile; virtual memory = disk as RAM extension; many tabs = RAM/CPU load.** Input: keyboard, mouse, scanner, MICR (cheques), OMR (answer sheets), OCR (text), joystick, mic, webcam, card reader. Output: VDU/monitor, printer, plotter (maps/blueprints), speaker, projector. Both: touchscreen. Shortcuts: Ctrl+T new tab, Ctrl+Tab next tab, Ctrl+S save, Ctrl+F find, Ctrl+C/V/X, Ctrl+Z/Y. Mouse = Douglas Engelbart. VDU = Visual Display Unit, VGA = Video Graphics Array. Impact printers = daisy wheel + dot-matrix. WWW = Tim Berners-Lee.
 
 ## Remember this
 
@@ -1891,13 +1963,22 @@ Computer questions are free marks if you memorise the vocabulary. NTPC asks abou
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+computer+awareness)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
 **Up next → Chapter 10: Static GK + Railways: symbols, awards, days, sports & schemes**
 
 # Chapter 10 · Static GK + Railways: symbols, awards, days, sports & schemes
 
 > The mixed bag RRB loves — with a full railway section because this is a railway exam.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 13 min · **Chapter 10 of 20**
+**Subject:** General Awareness · **Read time:** 13 min · **Chapter 10 of 20**
 
 Static GK has no single syllabus, so NTPC repeats a familiar set: national symbols, awards, important days, sports tournaments, firsts, headquarters, schemes and — above all — Indian Railways facts. Learn the tables here, then skim the takeaways the night before.
 
@@ -2007,7 +2088,7 @@ Static GK has no single syllabus, so NTPC repeats a familiar set: national symbo
 - **First railway company:** Great Indian Peninsula Railway (GIPR); the first train was operated by GIPR. **First electric train** in India ran on **3 February 1925** between Bombay VT (CST) and Kurla (Harbour line, 1500 V DC).
 - **First metro:** Kolkata Metro (commercial services from 1984) — India's first metro; Delhi Metro began operations in 2002. Railway Recruitment Boards function under the Railway Recruitment Control Board (RRCB), Ministry of Railways.
 - **Indian Railways** is the world's **fourth-largest national railway network** (after the USA, China and Russia) and one of the largest employers in the world; motto: **'Lifeline of the Nation'**; mascot: **Bholu**, the elephant (since 2003). HQ: **Rail Bhavan, New Delhi**; owned and run by the **Government of India, Ministry of Railways**.
-- **Railway zones:** **17 zones + Metro Railway Kolkata = 18** (Kolkata Metro got zone status in 2010). Note: South Coast Railway (HQ Visakhapatnam) was announced in 2019 but as of the preparation of this app it is not yet counted among the operational zones — if an exam asks 'how many railway zones', the standard answer is 17 (+ metro).
+- **Railway zones:** **17 zones + Metro Railway Kolkata = 18** (Kolkata Metro got zone status in 2010). Note: South Coast Railway (HQ Visakhapatnam) was announced in 2019 but as of the preparation of this course it is not yet counted among the operational zones — if an exam asks 'how many railway zones', the standard answer is 17 (+ metro).
 
 | Zone | Headquarters | Zone | Headquarters |
 | --- | --- | --- | --- |
@@ -2255,13 +2336,22 @@ Static GK has no single syllabus, so NTPC repeats a familiar set: national symbo
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+static+GK+railways+awards+sports)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
 **Up next → Chapter 11: Current Affairs 2026: the verified capsule**
 
 # Chapter 11 · Current Affairs 2026: the verified capsule
 
 > Nobel, awards, sports, summits, defence, films and the channel's high-probability list — all checked.
 
-**Subject:** General Awareness · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 14 min · **Chapter 11 of 20**
+**Subject:** General Awareness · **Read time:** 14 min · **Chapter 11 of 20**
 
 Current affairs is the most unpredictable part of GA, but the 2026 cycle has a clear set of big events: Nobel Prizes, major awards, sports championships, summits, military exercises and the channel's flagged 'probable topics'. Everything in the main tables below was cross-checked against Wikipedia or the channel's verified sheet on 1 January 2027. Read this lesson once, then revise the key tables the next morning.
 
@@ -2695,15 +2785,24 @@ Read this list aloud on the morning of the exam and again in your final revision
 
 ---
 
-**Up next → Chapter 12: Full Prep: extended history, polity, economy & railways**
+## Optional lecture — only if stuck
 
-# Chapter 12 · Full Prep: extended history, polity, economy & railways
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
 
-> The next layer after the sprint lessons — for the aspirant who wants 30+ in GA.
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+current+affairs+2026)
+- [RBE — monthly current affairs](https://www.youtube.com/results?search_query=RBE+monthly+current+affairs)
 
-**Subject:** General Awareness · **Track:** Full Prep · **Read time:** 16 min · **Chapter 12 of 20**
+---
 
-The sprint GA lessons give you the 70% that repeats. This Full Prep lesson adds the next 20%: administration under the great empires, British constitutional Acts, post-independence consolidation, constitutional bodies, deeper economy and railway institutions. Read it in Phase 1–2 of Full Prep and make one-page notes; do not try to cram it.
+**Up next → Chapter 12: Extended history, polity, economy & railways**
+
+# Chapter 12 · Extended history, polity, economy & railways
+
+> The next layer of General Awareness — for the aspirant who wants 30+ in GA.
+
+**Subject:** General Awareness · **Read time:** 16 min · **Chapter 12 of 20**
+
+The core GA chapters give you the 70% that repeats. This chapter adds the next 20%: administration under the great empires, British constitutional Acts, post-independence consolidation, constitutional bodies, deeper economy and railway institutions. Read it in Phase 1–2 of the roadmap and make one-page notes; do not try to cram it.
 
 ## 1 · Administration & economy in ancient and medieval India
 
@@ -2769,7 +2868,7 @@ The sprint GA lessons give you the 70% that repeats. This Full Prep lesson adds 
 
 **Parliamentary procedures & terms:** **Question Hour** first hour (starred questions need oral answer; unstarred need written; short-notice questions); **Zero Hour** starts immediately after Question Hour (Indian innovation, from 1962); **Calling Attention**; **Adjournment Motion** (criticises the government; needs the support of 50 members to be admitted; first admitted in Lok Sabha in 1952); **No-Confidence Motion** (only Lok Sabha, needs 50 members to admit); **Censure Motion** (needs 50 members, can specify reasons, against a minister/group); **Cut Motions** — Policy Cut (reduce to ₹1), Economy Cut (reduce by specified amount), Token Cut (reduce by ₹100 to air a grievance). **Money Bill** (Art 110) vs **Financial Bill** (Art 117: Category I — matters in Art 110 plus other matters, can be introduced in Lok Sabha only on President's recommendation but RS has full powers; Category II — only expenditure from Consolidated Fund, can be introduced in either House); **Ordinary Bill**; **Private Member's Bill** (introduced by a non-minister). **Joint sitting** (Art 108) not for Money Bills or Constitution Amendment Bills; **Quorum** = 1/10th of the total membership of the House (Article 100). **Speaker** decides Money Bill; **rajya sabha** cannot reject Money Bill, must return within 14 days. **Anti-defection (10th Schedule, 52nd Amendment 1985; amended 91st 2003)** — a member disqualified for voluntarily giving up party membership or voting against party whip; merged party exemption (2/3 members merge), split exemption deleted by 91st Amendment. **Constitution amendment (Art 368):** simple majority for some, special majority (2/3 present and voting + majority of total membership) for most, plus ratification by half the states for federal provisions (e.g., election of President, distribution of legislative powers, 7th Schedule lists, representation of states in Parliament, Art 368 itself). **Judicial review & basic structure:** Shankari Prasad (1951) and Sajjan Singh (1965) said Parliament can amend any part including FRs; **Golaknath (1967)** said FRs cannot be amended; **Kesavananda Bharati (1973)** established basic structure and overruled Golaknath; **Indira Nehru Gandhi v. Raj Narain (1975)** applied basic structure to strike down parts of the 39th Amendment; **Minerva Mills (1980)** struck down parts of the 42nd Amendment. Other landmark cases: Maneka Gandhi (1978, due process under Art 21), Vellore Citizens' Welfare Forum (1996, precautionary principle and polluter pays), Vishaka (1997, sexual harassment guidelines before the 2013 Act), M. C. Mehta (1986, absolute liability — Shriram gas leak), S. R. Bommai (1994, Art 356 justiciable), I. R. Coelho (2007, 9th Schedule laws subject to basic structure review), Shreya Singhal (2015, Section 66A struck down — free speech), Puttaswamy (2017, privacy is a fundamental right under Art 21), Navtej Singh Johar (2018, Section 377 decriminalised for consensual same-sex relations), Shayara Bano (2017, triple talaq struck down).
 
-## 4 · Deeper economy, banking & railways for Full Prep
+## 4 · Deeper economy, banking & railways
 
 **National income accounting — more terms:** **Gross Value Added (GVA)** = GDP − taxes on products + subsidies on products (production-side measure); **Factor cost** vs **market price** (GDP at market price = GDP at factor cost + net indirect taxes); **Net National Disposable Income** = NNP at market price + net current transfers from abroad; **Gross Domestic Saving**; **Base year** for national accounts: 2011–12 (new series); CPI base 2012; WPI base 2011–12 (need not memorise beyond 2011–12 for GDP). **Purchasing Power Parity (PPP)** — exchange rate that equalises the purchasing power of currencies; India is among the largest economies by PPP. **Business cycle** — boom, recession, depression, recovery. **Okun's law** links GDP growth and unemployment; **Phillips curve** shows inverse relation between inflation and unemployment in the short run; **Laffer curve** — tax revenue vs tax rate; **Engel's law** — as income rises, the share spent on food falls; **Giffen goods** — demand rises when price rises (inferior staple); **Veblen goods** — demand rises with price (luxury); **inferior goods** — demand falls when income rises; **normal goods** — demand rises with income. **Law of demand:** other things equal, quantity demanded falls when price rises (downward-sloping demand curve); **law of supply:** quantity supplied rises with price. **Elasticity** = responsiveness of quantity to price/income. **Utility:** total and marginal; law of diminishing marginal utility; consumer equilibrium (MU = price).
 
@@ -2779,9 +2878,9 @@ The sprint GA lessons give you the 70% that repeats. This Full Prep lesson adds 
 
 **International trade & institutions:** **Balance of Trade** = exports − imports of goods; **Current Account Deficit (CAD)** = trade deficit + net invisibles; **Balance of Payments (BoP)** = current account + capital account + errors/omissions (always balances in accounting sense); **foreign exchange reserves** = foreign currency assets + gold + SDRs + reserve tranche position with IMF; **Special Drawing Rights (SDR)** — international reserve asset created by IMF in 1969; basket: USD, EUR, CNY, JPY, GBP (weights reviewed every 5 years; 2022 weights: USD 43.38%, EUR 29.31%, CNY 12.28%, JPY 7.59%, GBP 7.44% — may be revised; learn the five currencies and that CNY was added in 2016). **Exchange rate systems** — fixed, floating and managed float (India's rupee has been managed floating since 1993; the current account became convertible in 1994, while the capital account is only partially convertible); **NEER/REER** (nominal/real effective exchange rate); **sterilisation**; **hot money** (short-term speculative capital flows); **FDI** (lasting interest, ≥10% equity; calculated on a gross basis in India) vs **FPI** (portfolio flows, calculated on a net basis); **ECB** (external commercial borrowings); **NRI deposits**; **trade policy** — Foreign Trade Policy 2023 (no sunset date, 4 pillars: economic growth, export promotion, ease of doing business, emerging areas like e-commerce); **SEZ** (Special Economic Zones Act 2005; first SEZ in Kandla, 1965 as EPZ); **Make in India, PLI, Atmanirbhar Bharat**; **WTO** (1995, Marrakesh; Ministerial Conference highest body meets biennially; dispute settlement body; India's issues — peace clause on food security, fisheries subsidies).
 
-**Railway institutions & finances (Full Prep):** **Railway Board** — apex policy body under the Ministry of Railways; Chairman & CEO (ex-officio Secretary to Government of India) + functional members (Infrastructure, Rolling Stock, Finance, Operations & Business Development, Staff, S&T and Traffic). **Zones** headed by General Managers; divisions by Divisional Railway Managers (DRMs); **Railway Recruitment Boards (RRBs)** under **Railway Recruitment Control Board (RRCB)**; **Railway Protection Force (RPF)** — security (Railway Protection Force Act, 1957); **Railway Claims Tribunal** (Railways Claims Tribunal Act 1987); **Railway Rates Tribunal**; **Indian Railway Catering and Tourism Corporation (IRCTC)** — catering, tourism, online ticketing (1999); **Rail Vikas Nigam Limited (RVNL)** — rail infrastructure; **Dedicated Freight Corridor Corporation of India (DFCCIL)** — Eastern DFC (Ludhiana–Dankuni/Sonnagar) and Western DFC (Dadri–JNPT/Mumbai); **High Speed Rail Corporation (NHSRCL)** — Mumbai–Ahmedabad bullet train; **Indian Railways Finance Corporation (IRFC)** — financing; **RailTel** — telecom; **Railway Energy Management Company (REMCL)**; **National Academy of Indian Railways (NAIR), Vadodara** — training; **IRISET Secunderabad** (signal engineering), **IRIMEE Jamalpur** (mechanical), **IRICEN Pune** (civil), **IRIEEN Nashik** (electrical). **Railway Budget:** separated from general budget in 1924 (Acworth Committee 1920–21), merged in 2017. **Freight:** coal is the largest commodity carried; **passenger** services are cross-subsidised by freight (passenger fares are below cost). **Project** — **Mission Raftaar** (2016) to double average speed of freight trains and increase mail/express speed; **rapid electrification** of broad-gauge routes (nearly the entire broad-gauge network is now electrified). **Kavach** (indigenous ATP), **TCAS**, **POS** (Point of Sale hand-held terminals for ticket checking; UTS mobile app). **Types of passenger coaches:** ICF, LHB (Linke-Hofmann-Busch, higher speed, anti-telescopic), Vande Bharat (self-propelled EMU trainset), Amrit Bharat (push-pull non-AC), Namo Bharat (RRTS). **Signals:** Indian Railways uses multi-aspect colour light signalling; **absolute block system** for lines; **interlocking**; **route relay interlocking**; **centralised traffic control** (CTC).
+**Railway institutions & finances:** **Railway Board** — apex policy body under the Ministry of Railways; Chairman & CEO (ex-officio Secretary to Government of India) + functional members (Infrastructure, Rolling Stock, Finance, Operations & Business Development, Staff, S&T and Traffic). **Zones** headed by General Managers; divisions by Divisional Railway Managers (DRMs); **Railway Recruitment Boards (RRBs)** under **Railway Recruitment Control Board (RRCB)**; **Railway Protection Force (RPF)** — security (Railway Protection Force Act, 1957); **Railway Claims Tribunal** (Railways Claims Tribunal Act 1987); **Railway Rates Tribunal**; **Indian Railway Catering and Tourism Corporation (IRCTC)** — catering, tourism, online ticketing (1999); **Rail Vikas Nigam Limited (RVNL)** — rail infrastructure; **Dedicated Freight Corridor Corporation of India (DFCCIL)** — Eastern DFC (Ludhiana–Dankuni/Sonnagar) and Western DFC (Dadri–JNPT/Mumbai); **High Speed Rail Corporation (NHSRCL)** — Mumbai–Ahmedabad bullet train; **Indian Railways Finance Corporation (IRFC)** — financing; **RailTel** — telecom; **Railway Energy Management Company (REMCL)**; **National Academy of Indian Railways (NAIR), Vadodara** — training; **IRISET Secunderabad** (signal engineering), **IRIMEE Jamalpur** (mechanical), **IRICEN Pune** (civil), **IRIEEN Nashik** (electrical). **Railway Budget:** separated from general budget in 1924 (Acworth Committee 1920–21), merged in 2017. **Freight:** coal is the largest commodity carried; **passenger** services are cross-subsidised by freight (passenger fares are below cost). **Project** — **Mission Raftaar** (2016) to double average speed of freight trains and increase mail/express speed; **rapid electrification** of broad-gauge routes (nearly the entire broad-gauge network is now electrified). **Kavach** (indigenous ATP), **TCAS**, **POS** (Point of Sale hand-held terminals for ticket checking; UTS mobile app). **Types of passenger coaches:** ICF, LHB (Linke-Hofmann-Busch, higher speed, anti-telescopic), Vande Bharat (self-propelled EMU trainset), Amrit Bharat (push-pull non-AC), Namo Bharat (RRTS). **Signals:** Indian Railways uses multi-aspect colour light signalling; **absolute block system** for lines; **interlocking**; **route relay interlocking**; **centralised traffic control** (CTC).
 
-> 💡 **Full Prep study method for this lesson:** do not read it in one sitting. Split it into four one-page notes — (1) ancient/medieval administration, (2) British Acts & Viceroys, (3) post-independence + constitutional bodies, (4) economy terms + railway institutions. Revise each note on day 1, 3, 7, 15 and 30. For NTPC, the sprint lessons still carry most marks; this lesson is how you move from 25 to 35+ in GA over months.
+> 💡 **Study method for this lesson:** do not read it in one sitting. Split it into four one-page notes — (1) ancient/medieval administration, (2) British Acts & Viceroys, (3) post-independence + constitutional bodies, (4) economy terms + railway institutions. Revise each note on day 1, 3, 7, 15 and 30. For NTPC, the core GA chapters still carry most marks; this lesson is how you move from 25 to 35+ in GA over months.
 
 ## Remember this
 
@@ -2802,19 +2901,28 @@ The sprint GA lessons give you the 70% that repeats. This Full Prep lesson adds 
 
 ---
 
-> **Chapter practice:** this full-prep extension has no dedicated bank questions yet. Finish the core chapters first, then use the [Question Bank](RRB-NTPC-Question-Bank-312.md) for mixed practice.
+> **Chapter practice:** this chapter has no dedicated bank questions yet. Use the [Question Bank](RRB-NTPC-Question-Bank-312.md) for mixed practice after the other chapters.
 
 ---
 
-**Up next → Chapter 13: Full Prep: environment, science–tech & the current-affairs system**
+## Optional lecture — only if stuck
 
-# Chapter 13 · Full Prep: environment, science–tech & the current-affairs system
+> **This is completely optional.** The lesson above is enough on its own. If one topic still feels unclear, watch one lecture, then return and revise the chapter. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+history+polity+economy+railways+GK)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
+**Up next → Chapter 13: Environment, science–tech & the current-affairs system**
+
+# Chapter 13 · Environment, science–tech & the current-affairs system
 
 > Climate conventions, space and defence, biotech, computers and a repeatable monthly CA method.
 
-**Subject:** General Awareness · **Track:** Full Prep · **Read time:** 15 min · **Chapter 13 of 20**
+**Subject:** General Awareness · **Read time:** 15 min · **Chapter 13 of 20**
 
-This is the Full Prep layer for the science-and-technology and environment questions that go beyond one-liners, plus a concrete system for collecting current affairs for the next attempt. You cannot 'finish' current affairs — you can only build a habit that keeps converting news into exam facts. Read this once in Phase 1, then use the workflow section every week.
+This chapter goes deeper into the science-and-technology and environment questions that go beyond one-liners, plus a concrete system for collecting current affairs for your exam. You cannot 'finish' current affairs — you can only build a habit that keeps converting news into exam facts. Read this once in Phase 1, then use the workflow section every week.
 
 ## 1 · Ecology & environment — the concepts behind the news
 
@@ -2846,13 +2954,13 @@ This is the Full Prep layer for the science-and-technology and environment quest
 
 > 💡 **How to study science & tech for NTPC:** NTPC rarely asks deep technical details. It asks **names, firsts, locations and full forms** — Chandrayaan-3 landing date (23 August 2023), Aditya-L1 (L1), Apsara (1956), BrahMos (India–Russia), Agni-V (ICBM class), National Quantum Mission (2023), India Semiconductor Mission, IndiaAI Mission (2024), DPDP Act 2023, Vikram-S (first private rocket, 2022). Make a one-page table of *Mission/Project → Year → Ministry/Agency → One-line purpose* and revise it monthly.
 
-## 3 · The current-affairs system for the next attempt
+## 3 · The current-affairs system for your preparation
 
 Current affairs is where most aspirants waste the most time: ten PDFs, five Telegram channels, zero recall. The fix is a small system, run daily, with a fixed source list and a revision cycle. You can start this system straight away.
 
 1. **Choose one daily source (20–30 minutes).** A newspaper's national/editorial page plus a monthly compilation is enough. Add one monthly magazine/capsule (any standard one) and one official PIB press-release scan for schemes and appointments. Do not add a second daily source unless the first is consistently finished.
 2. **Read with a question filter.** For every news item, ask: *Could this become a one-line question?* If yes, extract a fact in one of six buckets — **Awards & honours, Sports, Summits & visits, Defence & exercises, Schemes & appointments, Science & space / Reports & indices**. Ignore political commentary and speculation unless it changes a fact.
-3. **Write one line per fact in a notebook (or in this app's notes).** Format: *Who/What — Where — When — Why it matters*. Example: 'PRAGATI 2026 — Umroi, Meghalaya — 2026 — first multilateral army exercise hosted by India, 13 nations.' Do not copy paragraphs.
+3. **Write one line per fact in a notebook (or in your notes).** Format: *Who/What — Where — When — Why it matters*. Example: 'PRAGATI 2026 — Umroi, Meghalaya — 2026 — first multilateral army exercise hosted by India, 13 nations.' Do not copy paragraphs.
 4. **Revise on a schedule:** same evening (5 min) → day 3 → day 7 → day 15 → day 30. Cover the answer, say it aloud, then check. This is active recall, not re-reading.
 5. **Build monthly one-pagers.** On the last day of each month, condense that month's facts onto one page per bucket. By the exam you will have 12–18 pages, not 1,000 pages of PDFs.
 6. **Do a monthly 30-question CA test** from your own one-pagers or a standard CA quiz. Log wrong answers as facts to revise, not as 'I am bad at CA'.
@@ -2939,13 +3047,22 @@ Current affairs is where most aspirants waste the most time: ten PDFs, five Tele
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+environment+science+technology+GK)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
 **Up next → Chapter 14: Indian literature from zero**
 
 # Chapter 14 · Indian literature from zero
 
 > Classical languages, ancient epics, Bhakti & Sufi poets, modern authors, regional writers and literary awards.
 
-**Subject:** General Awareness · **Track:** Full Prep · **Read time:** 12 min · **Chapter 14 of 20**
+**Subject:** General Awareness · **Read time:** 12 min · **Chapter 14 of 20**
 
 Indian literature questions in RRB NTPC are mostly direct pairs: who wrote a famous book, which language is classical, which award is the highest literary honour, or which author won the Nobel or Jnanpith. This chapter builds the full picture from the beginning — ancient Sanskrit and Tamil works, medieval Bhakti and Sufi poetry, modern Indian writing in English and regional languages, and the awards and institutions — with tables and memory tricks so the pairs stay in your head.
 
@@ -3181,13 +3298,22 @@ Modern Indian writing covers the 19th and 20th centuries: the national awakening
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=Indian+literature+GK+for+competitive+exams)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
 **Up next → Chapter 15: Monuments & places from zero**
 
 # Chapter 15 · Monuments & places from zero
 
 > UNESCO World Heritage Sites, famous monuments and their builders, natural landmarks, dams and city nicknames.
 
-**Subject:** General Awareness · **Track:** Full Prep · **Read time:** 12 min · **Chapter 15 of 20**
+**Subject:** General Awareness · **Read time:** 12 min · **Chapter 15 of 20**
 
 Monuments and places questions ask two things: which dynasty or ruler built a famous monument, and which state or city it is in. A separate group asks about UNESCO World Heritage Sites and natural landmarks like national parks and dams. This chapter organises all of it into clean tables with the builder, place and one memory hook for each. Learn the tables column-wise and quiz yourself.
 
@@ -3473,13 +3599,22 @@ Monuments and places questions ask two things: which dynasty or ruler built a fa
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=important+monuments+and+places+India+GK)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
 **Up next → Chapter 16: World & social–economic geography from zero**
 
 # Chapter 16 · World & social–economic geography from zero
 
 > Earth basics, continents and oceans, world rivers and mountains, capitals and currencies, and human/economic geography.
 
-**Subject:** General Awareness · **Track:** Full Prep · **Read time:** 12 min · **Chapter 16 of 20**
+**Subject:** General Awareness · **Read time:** 12 min · **Chapter 16 of 20**
 
 World geography looks vast, but RRB NTPC asks a fixed set of high-frequency facts: largest/longest/highest, capitals and currencies, straits and canals, deserts and rivers, and a few world landmarks. Social and economic geography adds terms like population density, census, urbanisation and trade groupings. This chapter builds the basics first and then drills the tables.
 
@@ -3574,32 +3709,59 @@ The Earth is slightly flattened at the poles and bulging at the equator. Its **e
 
 ## 4 · Countries, capitals and currencies (high-frequency table)
 
-| Country | Capital | Currency | Country | Capital | Currency |
-| --- | --- | --- | --- | --- | --- |
-| USA | Washington, D.C. | US Dollar | United Kingdom | London | Pound Sterling |
-| France | Paris | Euro | Germany | Berlin | Euro |
-| Italy | Rome | Euro | Spain | Madrid | Euro |
-| Switzerland | Bern | Swiss Franc | Sweden | Stockholm | Krona |
-| Norway | Oslo | Krone | Denmark | Copenhagen | Krone |
-| Russia | Moscow | Rouble | China | Beijing | Yuan (Renminbi) |
-| Japan | Tokyo | Yen | South Korea | Seoul | Won |
-| North Korea | Pyongyang | Won | Australia | Canberra | Australian Dollar |
-| Canada | Ottawa | Canadian Dollar | Brazil | Brasília | Real |
-| Argentina | Buenos Aires | Peso | Mexico | Mexico City | Peso |
-| South Africa | Pretoria (administrative), Cape Town (legislative), Bloemfontein (judicial) | Rand | Egypt | Cairo | Egyptian Pound |
-| Saudi Arabia | Riyadh | Riyal | UAE | Abu Dhabi | Dirham |
-| Qatar | Doha | Qatari Riyal | Israel | Jerusalem | Shekel |
-| Turkey (Türkiye) | Ankara | Lira | Iran | Tehran | Iranian Rial |
-| Pakistan | Islamabad | Pakistani Rupee | Bangladesh | Dhaka | Taka |
-| Nepal | Kathmandu | Nepalese Rupee | Bhutan | Thimphu | Ngultrum |
-| Sri Lanka | Colombo (commercial) / Sri Jayawardenepura Kotte (official) | Sri Lankan Rupee | Myanmar | Naypyidaw | Kyat |
-| Thailand | Bangkok | Baht | Malaysia | Kuala Lumpur | Ringgit |
-| Singapore | Singapore | Singapore Dollar | Indonesia | Jakarta | Rupiah |
-| Maldives | Malé | Rufiyaa | Mauritius | Port Louis | Mauritian Rupee |
-| Afghanistan | Kabul | Afghani | Kenya | Nairobi | Shilling |
-| Nigeria | Abuja | Naira | Ethiopia | Addis Ababa | Birr |
-| New Zealand | Wellington | New Zealand Dollar | Peru | Lima | Sol |
-| Chile | Santiago | Peso | Colombia | Bogotá | Peso |
+| Country | Capital | Currency |
+| --- | --- | --- |
+| USA | Washington, D.C. | US Dollar |
+| France | Paris | Euro |
+| Italy | Rome | Euro |
+| Switzerland | Bern | Swiss Franc |
+| Norway | Oslo | Krone |
+| Russia | Moscow | Rouble |
+| Japan | Tokyo | Yen |
+| North Korea | Pyongyang | Won |
+| Canada | Ottawa | Canadian Dollar |
+| Argentina | Buenos Aires | Peso |
+| South Africa | Pretoria (administrative), Cape Town (legislative), Bloemfontein (judicial) | Rand |
+| Saudi Arabia | Riyadh | Riyal |
+| Qatar | Doha | Qatari Riyal |
+| Turkey (Türkiye) | Ankara | Lira |
+| Pakistan | Islamabad | Pakistani Rupee |
+| Nepal | Kathmandu | Nepalese Rupee |
+| Sri Lanka | Colombo (commercial) / Sri Jayawardenepura Kotte (official) | Sri Lankan Rupee |
+| Thailand | Bangkok | Baht |
+| Singapore | Singapore | Singapore Dollar |
+| Maldives | Malé | Rufiyaa |
+| Afghanistan | Kabul | Afghani |
+| Nigeria | Abuja | Naira |
+| New Zealand | Wellington | New Zealand Dollar |
+| Chile | Santiago | Peso |
+
+| Country | Capital | Currency |
+| --- | --- | --- |
+| United Kingdom | London | Pound Sterling |
+| Germany | Berlin | Euro |
+| Spain | Madrid | Euro |
+| Sweden | Stockholm | Krona |
+| Denmark | Copenhagen | Krone |
+| China | Beijing | Yuan (Renminbi) |
+| South Korea | Seoul | Won |
+| Australia | Canberra | Australian Dollar |
+| Brazil | Brasília | Real |
+| Mexico | Mexico City | Peso |
+| Egypt | Cairo | Egyptian Pound |
+| UAE | Abu Dhabi | Dirham |
+| Israel | Jerusalem | Shekel |
+| Iran | Tehran | Iranian Rial |
+| Bangladesh | Dhaka | Taka |
+| Bhutan | Thimphu | Ngultrum |
+| Myanmar | Naypyidaw | Kyat |
+| Malaysia | Kuala Lumpur | Ringgit |
+| Indonesia | Jakarta | Rupiah |
+| Mauritius | Port Louis | Mauritian Rupee |
+| Kenya | Nairobi | Shilling |
+| Ethiopia | Addis Ababa | Birr |
+| Peru | Lima | Sol |
+| Colombia | Bogotá | Peso |
 
 **World landmarks quick list:** Great Wall of China (China), Petra (Jordan), Colosseum (Rome, Italy), Chichen Itza (Mexico), Machu Picchu (Peru), Christ the Redeemer (Rio de Janeiro, Brazil), Pyramids of Giza (Egypt), Statue of Liberty (New York, USA), Eiffel Tower (Paris, France), Big Ben (London, UK), Sydney Opera House (Australia), Burj Khalifa (Dubai, UAE — world's tallest building), Leaning Tower of Pisa (Italy), Great Barrier Reef (Australia), Victoria Falls (Zambia–Zimbabwe), Niagara Falls (USA–Canada).
 
@@ -3736,13 +3898,22 @@ The Earth is slightly flattened at the poles and bulging at the equator. Its **e
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=world+geography+and+social+economic+geography+GK)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
 **Up next → Chapter 17: Abbreviations & full forms from zero**
 
 # Chapter 17 · Abbreviations & full forms from zero
 
 > Government, banking, railway, defence, international organisations, science, computer and everyday abbreviations in organised tables.
 
-**Subject:** General Awareness · **Track:** Full Prep · **Read time:** 12 min · **Chapter 17 of 20**
+**Subject:** General Awareness · **Read time:** 12 min · **Chapter 17 of 20**
 
 Abbreviation questions are guaranteed easy marks: if you know the full form, you get the mark in five seconds. The syllabus asks for 'Abbreviations' in General Awareness, and NTPC also uses them in Computer and Railway questions. The trick is not to memorise a random list but to group them by field — finance, railways, defence, international organisations, science and computers — and revise each group as a table. This chapter does exactly that.
 
@@ -4198,13 +4369,22 @@ An **abbreviation** is a shortened form of a word or phrase (RBI = Reserve Bank 
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=important+abbreviations+and+full+forms+GK)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
 **Up next → Chapter 18: Transport systems from zero**
 
 # Chapter 18 · Transport systems from zero
 
 > Indian Railways, roads, aviation, waterways, ports, pipelines, freight corridors and multimodal logistics — facts NTPC loves.
 
-**Subject:** General Awareness · **Track:** Full Prep · **Read time:** 12 min · **Chapter 18 of 20**
+**Subject:** General Awareness · **Read time:** 12 min · **Chapter 18 of 20**
 
 Transport is a core General Awareness area for a railway exam. Questions come from all five modes — rail, road, air, water and pipelines — and from the organisations that run them. Because this is a railway recruitment exam, Indian Railways gets extra attention: zones, production units, train types, PSUs and passenger systems. This chapter gives each mode a clear structure, tables of must-know facts and the traps that separate a correct mark from a guess.
 
@@ -4483,13 +4663,22 @@ Transport is a core General Awareness area for a railway exam. Questions come fr
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=transport+systems+in+India+GK)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
 **Up next → Chapter 19: Great personalities & awards from zero**
 
 # Chapter 19 · Great personalities & awards from zero
 
 > National awards, Bharat Ratna, freedom fighters, scientists, artists, sportspersons and the famous titles attached to them.
 
-**Subject:** General Awareness · **Track:** Full Prep · **Read time:** 12 min · **Chapter 19 of 20**
+**Subject:** General Awareness · **Read time:** 12 min · **Chapter 19 of 20**
 
 Personalities questions come in two shapes: a title or award is given and you name the person (or the reverse), or a list of firsts is asked. The syllabus covers 'awards and honours' and 'important personalities' across the social–economic and general awareness areas. The reliable way to learn this is to group people by field — national leaders, scientists, artists, sportspersons — and for each person remember a three-part card: what they are known for, their famous title, and one award or first linked to them. This chapter builds those cards and drills the traps.
 
@@ -4788,13 +4977,22 @@ Sports personality questions ask **who + sport + award or first**. The awards la
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=great+personalities+and+awards+GK)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
 **Up next → Chapter 20: Organisations & institutions from zero**
 
 # Chapter 20 · Organisations & institutions from zero
 
 > United Nations system, world financial and trade bodies, regional groupings, and India's constitutional, regulatory, research and railway organisations with headquarters.
 
-**Subject:** General Awareness · **Track:** Full Prep · **Read time:** 12 min · **Chapter 20 of 20**
+**Subject:** General Awareness · **Read time:** 12 min · **Chapter 20 of 20**
 
 Organisation questions are mostly of three types: what does the abbreviation stand for (covered in the abbreviations chapter), where is it headquartered, and which year/members are associated with it. This chapter turns that into a system: the United Nations family, international financial and trade institutions, regional groupings, and India's own constitutional, regulatory, research and railway bodies — each with headquarters and one anchor fact. Learn the four anchors for every organisation: founding year, headquarters, membership, and India's link.
 
@@ -4922,25 +5120,45 @@ These are the institutions behind the news on the economy. The key exam points a
 
 Grouping questions test **members, HQ, founding year and India's role**. Make a grid with these columns.
 
-| Grouping | Founded | Members | Headquarters | Key point |
-| --- | --- | --- | --- | --- |
-| **SAARC** | 1985 (Dhaka) | 8: Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka | Kathmandu | Afghanistan joined in 2007; 19th summit held in Islamabad (2016); 20th summit not held |
-| **ASEAN** | 1967 (Bangkok) | 11: Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, Philippines, Singapore, Thailand, Vietnam, Timor-Leste | Jakarta | Timor-Leste joined on 26 October 2025 as the 11th member; decisions by consensus; ASEAN+3, East Asia Summit, ARF and RCEP are linked to it |
-| **BIMSTEC** | 1997 (Bangkok) | 7: Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka, Thailand | Dhaka | Bridges South Asia and Southeast Asia (Bay of Bengal); free-trade agreement framework under negotiation |
-| **SCO** | 2001 (Shanghai) | 10: China, Russia, Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan, India, Pakistan, Iran, Belarus | Beijing | Eurasian political, economic and security organisation; India and Pakistan joined in 2017; Iran in 2023; Belarus in 2024; Regional Anti-Terrorist Structure (RATS) in Tashkent |
-| **BRICS** | 2006 (BRIC); first summit 2009 | 10: Brazil, Russia, India, China, South Africa, Egypt, Ethiopia, Indonesia, Iran, UAE | No single HQ; NDB in Shanghai | South Africa joined 2010; Egypt, Ethiopia, Iran and UAE joined in 2024; Indonesia became a full member in 2025; 'BRICS+' outreach with partner countries |
-| **G20** | 1999 (finance track); leaders' summit since 2008 | 19 countries + European Union + African Union | No permanent HQ | Au (African Union) joined in 2023; India hosted the 2023 summit in New Delhi; works by consensus |
-| **G7** | 1975 | Canada, France, Germany, Italy, Japan, UK, USA; EU attends | No HQ | Major advanced economies; Russia was suspended in 2014 after the Crimea annexation (earlier G8) |
-| **NAM** | 1961 (Belgrade) | 120 member states | No HQ | Founding leaders include Nehru, Tito, Nasser, Sukarno and Nkrumah; largest grouping after the UN; India hosted the 1983 summit in New Delhi |
-| **Commonwealth of Nations** | Modern form 1949 (London Declaration) | 56 member states | London (Marlborough House) | Mostly former British territories; Mozambique and Rwanda joined though not former British colonies; Gabon and Togo joined in 2022; Commonwealth Games every four years |
-| **European Union** | 1993 (Maastricht Treaty) | 27 member states; 21 use the euro | Brussels | Originated in the European Coal and Steel Community (1951) and Rome Treaties (1957); single market; European Parliament meets in Strasbourg, European Central Bank in Frankfurt |
-| **African Union** | 2002 (replaced OAU, 1963) | 55 member states | Addis Ababa | Agenda 2063; African Continental Free Trade Area (AfCFTA) secretariat in Accra |
-| **NATO** | 1949 (Washington Treaty) | 32 member states | Brussels | Collective defence under Article 5; Finland joined 2023 and Sweden 2024 |
-| **OIC** | 1969 (Rabat) | 57 member states | Jeddah, Saudi Arabia | Organisation of Islamic Cooperation; renamed from 'Islamic Conference' in 2011; India is not a member |
-| **Arab League** | 1945 | 22 member states | Cairo | Regional organisation of Arab countries |
-| **GCC** | 1981 | 6: Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, UAE | Riyadh | Gulf Cooperation Council |
-| **Quad** | Revived 2017 (first Malabar exercises 2007) | India, USA, Japan, Australia | No HQ | Not a military alliance; 'free, open and inclusive Indo-Pacific'; leaders' summits and working groups on vaccines, critical technology, climate and infrastructure |
-| **IORA** | 1997 | Indian Ocean rim countries (23 members) | Port Louis, Mauritius | Indian Ocean Rim Association; promotes regional trade and maritime co-operation |
+| Grouping | Founded | Members |
+| --- | --- | --- |
+| **SAARC** | 1985 (Dhaka) | 8: Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka |
+| **ASEAN** | 1967 (Bangkok) | 11: Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, Philippines, Singapore, Thailand, Vietnam, Timor-Leste |
+| **BIMSTEC** | 1997 (Bangkok) | 7: Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka, Thailand |
+| **SCO** | 2001 (Shanghai) | 10: China, Russia, Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan, India, Pakistan, Iran, Belarus |
+| **BRICS** | 2006 (BRIC); first summit 2009 | 10: Brazil, Russia, India, China, South Africa, Egypt, Ethiopia, Indonesia, Iran, UAE |
+| **G20** | 1999 (finance track); leaders' summit since 2008 | 19 countries + European Union + African Union |
+| **G7** | 1975 | Canada, France, Germany, Italy, Japan, UK, USA; EU attends |
+| **NAM** | 1961 (Belgrade) | 120 member states |
+| **Commonwealth of Nations** | Modern form 1949 (London Declaration) | 56 member states |
+| **European Union** | 1993 (Maastricht Treaty) | 27 member states; 21 use the euro |
+| **African Union** | 2002 (replaced OAU, 1963) | 55 member states |
+| **NATO** | 1949 (Washington Treaty) | 32 member states |
+| **OIC** | 1969 (Rabat) | 57 member states |
+| **Arab League** | 1945 | 22 member states |
+| **GCC** | 1981 | 6: Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, UAE |
+| **Quad** | Revived 2017 (first Malabar exercises 2007) | India, USA, Japan, Australia |
+| **IORA** | 1997 | Indian Ocean rim countries (23 members) |
+
+| Grouping | Headquarters | Key point |
+| --- | --- | --- |
+| **SAARC** | Kathmandu | Afghanistan joined in 2007; 19th summit held in Islamabad (2016); 20th summit not held |
+| **ASEAN** | Jakarta | Timor-Leste joined on 26 October 2025 as the 11th member; decisions by consensus; ASEAN+3, East Asia Summit, ARF and RCEP are linked to it |
+| **BIMSTEC** | Dhaka | Bridges South Asia and Southeast Asia (Bay of Bengal); free-trade agreement framework under negotiation |
+| **SCO** | Beijing | Eurasian political, economic and security organisation; India and Pakistan joined in 2017; Iran in 2023; Belarus in 2024; Regional Anti-Terrorist Structure (RATS) in Tashkent |
+| **BRICS** | No single HQ; NDB in Shanghai | South Africa joined 2010; Egypt, Ethiopia, Iran and UAE joined in 2024; Indonesia became a full member in 2025; 'BRICS+' outreach with partner countries |
+| **G20** | No permanent HQ | Au (African Union) joined in 2023; India hosted the 2023 summit in New Delhi; works by consensus |
+| **G7** | No HQ | Major advanced economies; Russia was suspended in 2014 after the Crimea annexation (earlier G8) |
+| **NAM** | No HQ | Founding leaders include Nehru, Tito, Nasser, Sukarno and Nkrumah; largest grouping after the UN; India hosted the 1983 summit in New Delhi |
+| **Commonwealth of Nations** | London (Marlborough House) | Mostly former British territories; Mozambique and Rwanda joined though not former British colonies; Gabon and Togo joined in 2022; Commonwealth Games every four years |
+| **European Union** | Brussels | Originated in the European Coal and Steel Community (1951) and Rome Treaties (1957); single market; European Parliament meets in Strasbourg, European Central Bank in Frankfurt |
+| **African Union** | Addis Ababa | Agenda 2063; African Continental Free Trade Area (AfCFTA) secretariat in Accra |
+| **NATO** | Brussels | Collective defence under Article 5; Finland joined 2023 and Sweden 2024 |
+| **OIC** | Jeddah, Saudi Arabia | Organisation of Islamic Cooperation; renamed from 'Islamic Conference' in 2011; India is not a member |
+| **Arab League** | Cairo | Regional organisation of Arab countries |
+| **GCC** | Riyadh | Gulf Cooperation Council |
+| **Quad** | No HQ | Not a military alliance; 'free, open and inclusive Indo-Pacific'; leaders' summits and working groups on vaccines, critical technology, climate and infrastructure |
+| **IORA** | Port Louis, Mauritius | Indian Ocean Rim Association; promotes regional trade and maritime co-operation |
 
 > 📝 **Worked example**
 > **Example 14.** Which country joined ASEAN as its 11th member in October 2025? → **Timor-Leste**.
@@ -4956,36 +5174,67 @@ Grouping questions test **members, HQ, founding year and India's role**. Make a 
 
 For Indian organisations, the questions are usually **which article/Act created it** and **where its headquarters is**.
 
-| Body | Created by | Year | Headquarters | Key point |
-| --- | --- | --- | --- | --- |
-| **Election Commission of India** | Article 324 | 1950 | New Delhi | Multi-member since 1993 (Chief Election Commissioner + two Election Commissioners) |
-| **UPSC** | Article 315 | Public Service Commission 1926; UPSC 1950 | New Delhi | Recruits Group A and B officers; independence protected by the Constitution |
-| **Finance Commission** | Article 280 | 1951 (first commission) | New Delhi | Constituted every five years; recommends devolution of taxes between the Centre and States |
-| **CAG** — Comptroller and Auditor General | Article 148 | 1950 | New Delhi | Audits Central and State accounts; 'guardian of public purse'; CAG of India since 1950 (earlier Auditor General of India, 1860) |
-| **GST Council** | Article 279A (101st Amendment) | 2016 | New Delhi | Chaired by the Union Finance Minister; recommends GST rates; States have 2/3 representation |
-| **NITI Aayog** | Cabinet resolution (replaced Planning Commission) | 2015 | New Delhi | Think tank; Governing Council of all Chief Ministers; indices such as SDG India Index |
-| **RBI** | RBI Act 1934 | 1935 | Mumbai | Central bank; central office moved to Mumbai in 1937; nationalised 1949 |
-| **SEBI** | SEBI Act 1992 | 1988 (statutory 1992) | Mumbai | Regulates securities and stock markets |
-| **IRDAI** | IRDA Act 1999 | 1999 | Hyderabad | Insurance regulator |
-| **PFRDA** | PFRDA Act 2013 | 2003 (statutory 2013) | New Delhi | Regulates pensions and the National Pension System |
-| **NABARD** | NABARD Act 1981 | 1981 | Mumbai | Apex bank for agricultural and rural development |
-| **SIDBI** | Act of Parliament | 1990 | Lucknow | Apex bank for MSMEs |
-| **EXIM Bank** | Export-Import Bank of India Act 1981 | 1982 | Mumbai | Trade finance |
-| **NHB** | National Housing Bank Act 1987 | 1988 | New Delhi | Housing finance regulator (earlier regulated by RBI) |
-| **NPCI** | Section 8 company under Companies Act (RBI/Indian Banks' Association initiative) | 2008 | Mumbai | Runs UPI, RuPay, IMPS, NACH, FASTag |
-| **UIDAI** | Aadhaar Act 2016 (earlier executive resolution 2009) | 2009 | New Delhi | Issues Aadhaar numbers |
-| **TRAI** | TRAI Act 1997 | 1997 | New Delhi | Telecom regulator |
-| **NHAI** | NHAI Act 1988 | 1988 | New Delhi | Builds and manages national highways |
-| **AAI** | Airports Authority of India Act 1994 | 1995 | New Delhi | Manages airports and air traffic control |
-| **IWAI** | IWAI Act 1985 | 1986 | Noida | Inland waterways authority |
-| **FSSAI** | Food Safety and Standards Act 2006 | 2008 | New Delhi | Food safety regulator |
-| **BIS** | Bureau of Indian Standards Act 1986 (new Act 2016) | 1986 (successor to ISI, 1947) | New Delhi | Standards and certification; ISI mark |
-| **NHRC** | Protection of Human Rights Act 1993 | 1993 | New Delhi | Human rights watchdog; statutory (not constitutional) |
-| **NCW** | National Commission for Women Act 1990 | 1992 | New Delhi | Women's rights |
-| **CVC** | Central Vigilance Commission Act 2003 (earlier 1964 resolution) | 1964/2003 | New Delhi | Vigilance oversight of government organisations |
-| **CIC** | Right to Information Act 2005 | 2005 | New Delhi | Information Commission; RTI appeals |
-| **Lokpal** | Lokpal and Lokayuktas Act 2013 | 2013 | New Delhi | Anti-corruption ombudsman; Chairperson + maximum 8 members |
-| **NGT** | National Green Tribunal Act 2010 | 2010 | New Delhi (principal bench) | Environmental disputes; regional benches at Pune, Bhopal, Kolkata and Chennai |
+| Body | Created by | Year |
+| --- | --- | --- |
+| **Election Commission of India** | Article 324 | 1950 |
+| **UPSC** | Article 315 | Public Service Commission 1926; UPSC 1950 |
+| **Finance Commission** | Article 280 | 1951 (first commission) |
+| **CAG** — Comptroller and Auditor General | Article 148 | 1950 |
+| **GST Council** | Article 279A (101st Amendment) | 2016 |
+| **NITI Aayog** | Cabinet resolution (replaced Planning Commission) | 2015 |
+| **RBI** | RBI Act 1934 | 1935 |
+| **SEBI** | SEBI Act 1992 | 1988 (statutory 1992) |
+| **IRDAI** | IRDA Act 1999 | 1999 |
+| **PFRDA** | PFRDA Act 2013 | 2003 (statutory 2013) |
+| **NABARD** | NABARD Act 1981 | 1981 |
+| **SIDBI** | Act of Parliament | 1990 |
+| **EXIM Bank** | Export-Import Bank of India Act 1981 | 1982 |
+| **NHB** | National Housing Bank Act 1987 | 1988 |
+| **NPCI** | Section 8 company under Companies Act (RBI/Indian Banks' Association initiative) | 2008 |
+| **UIDAI** | Aadhaar Act 2016 (earlier executive resolution 2009) | 2009 |
+| **TRAI** | TRAI Act 1997 | 1997 |
+| **NHAI** | NHAI Act 1988 | 1988 |
+| **AAI** | Airports Authority of India Act 1994 | 1995 |
+| **IWAI** | IWAI Act 1985 | 1986 |
+| **FSSAI** | Food Safety and Standards Act 2006 | 2008 |
+| **BIS** | Bureau of Indian Standards Act 1986 (new Act 2016) | 1986 (successor to ISI, 1947) |
+| **NHRC** | Protection of Human Rights Act 1993 | 1993 |
+| **NCW** | National Commission for Women Act 1990 | 1992 |
+| **CVC** | Central Vigilance Commission Act 2003 (earlier 1964 resolution) | 1964/2003 |
+| **CIC** | Right to Information Act 2005 | 2005 |
+| **Lokpal** | Lokpal and Lokayuktas Act 2013 | 2013 |
+| **NGT** | National Green Tribunal Act 2010 | 2010 |
+
+| Body | Headquarters | Key point |
+| --- | --- | --- |
+| **Election Commission of India** | New Delhi | Multi-member since 1993 (Chief Election Commissioner + two Election Commissioners) |
+| **UPSC** | New Delhi | Recruits Group A and B officers; independence protected by the Constitution |
+| **Finance Commission** | New Delhi | Constituted every five years; recommends devolution of taxes between the Centre and States |
+| **CAG** — Comptroller and Auditor General | New Delhi | Audits Central and State accounts; 'guardian of public purse'; CAG of India since 1950 (earlier Auditor General of India, 1860) |
+| **GST Council** | New Delhi | Chaired by the Union Finance Minister; recommends GST rates; States have 2/3 representation |
+| **NITI Aayog** | New Delhi | Think tank; Governing Council of all Chief Ministers; indices such as SDG India Index |
+| **RBI** | Mumbai | Central bank; central office moved to Mumbai in 1937; nationalised 1949 |
+| **SEBI** | Mumbai | Regulates securities and stock markets |
+| **IRDAI** | Hyderabad | Insurance regulator |
+| **PFRDA** | New Delhi | Regulates pensions and the National Pension System |
+| **NABARD** | Mumbai | Apex bank for agricultural and rural development |
+| **SIDBI** | Lucknow | Apex bank for MSMEs |
+| **EXIM Bank** | Mumbai | Trade finance |
+| **NHB** | New Delhi | Housing finance regulator (earlier regulated by RBI) |
+| **NPCI** | Mumbai | Runs UPI, RuPay, IMPS, NACH, FASTag |
+| **UIDAI** | New Delhi | Issues Aadhaar numbers |
+| **TRAI** | New Delhi | Telecom regulator |
+| **NHAI** | New Delhi | Builds and manages national highways |
+| **AAI** | New Delhi | Manages airports and air traffic control |
+| **IWAI** | Noida | Inland waterways authority |
+| **FSSAI** | New Delhi | Food safety regulator |
+| **BIS** | New Delhi | Standards and certification; ISI mark |
+| **NHRC** | New Delhi | Human rights watchdog; statutory (not constitutional) |
+| **NCW** | New Delhi | Women's rights |
+| **CVC** | New Delhi | Vigilance oversight of government organisations |
+| **CIC** | New Delhi | Information Commission; RTI appeals |
+| **Lokpal** | New Delhi | Anti-corruption ombudsman; Chairperson + maximum 8 members |
+| **NGT** | New Delhi (principal bench) | Environmental disputes; regional benches at Pune, Bhopal, Kolkata and Chennai |
 
 **Constitutional vs statutory vs executive:** **constitutional** bodies are named in the Constitution (Election Commission, UPSC, Finance Commission, CAG, GST Council, Inter-State Council); **statutory** bodies are created by an Act of Parliament (RBI, SEBI, NHRC, NGT, NABARD, TRAI); **executive** bodies are created by a government resolution (NITI Aayog, CVC before 2003, UIDAI before 2016). Do not call NITI Aayog a statutory body.
 
@@ -5147,6 +5396,15 @@ Because this is a railway recruitment exam, the **railway organisations and thei
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=international+organisations+and+institutions+GK)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
 **You have finished the General Awareness book.** Next book: [Full Prep Roadmap](RRB-NTPC-Full-Prep-Roadmap.md). For extra mixed practice use the [Question Bank](RRB-NTPC-Question-Bank-312.md) and [Flashcards](RRB-NTPC-Flashcards-195.md).
 
-**Back to:** [All files & how to use](README.md)
+**Back to:** [All files & how to use](../README.md)

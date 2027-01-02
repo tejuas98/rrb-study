@@ -2,7 +2,7 @@
 
 > Ordering, grouping, matching and truth-teller puzzles solved with tables and elimination — no guesswork.
 
-**Subject:** Reasoning · **Chapter 9 of 16** · **Full Prep** · **Read time:** 12 min
+**Subject:** Reasoning · **Chapter 9 of 16** · **Read time:** 12 min
 
 Analytical reasoning asks you to arrange the facts given in a puzzle and find what must be true. It looks hard only because the clues are mixed up. The fix is mechanical: make a table or line, mark fixed positions, write negative clues with crosses, and test each possibility. No special talent is needed — just a clean method and checking every condition. We start with one-line ordering and build up to selection and truth-teller puzzles.
 
@@ -204,4 +204,13 @@ Some puzzles give people who always speak the truth or always lie. Do not guess 
 
 ---
 
-**Previous chapter:** [Full Prep: calendar, clock, Venn & non-verbal](reason-full-extra.md) · **Next chapter:** [Jumbling: words, sentences & paragraphs](reason-jumbling.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=analytical+reasoning+for+competitive+exams)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
+**Previous chapter:** [Calendar, clock, Venn & non-verbal](reason-full-extra.md) · **Next chapter:** [Jumbling: words, sentences & paragraphs](reason-jumbling.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

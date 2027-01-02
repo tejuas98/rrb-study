@@ -2,7 +2,7 @@
 
 > Physical features, rivers, climate, soils, forests and the terms the channel flagged.
 
-**Subject:** General Awareness · **Chapter 4 of 20** · **Sprint must-do (also in Full Prep)** · **Read time:** 12 min
+**Subject:** General Awareness · **Chapter 4 of 20** · **Read time:** 12 min
 
 Geography questions are usually one-line: which state does the Tropic of Cancer pass through, which river is called Dakshin Ganga, which soil is best for cotton, which is the highest peak of the Andaman & Nicobar Islands. You do not need a detailed atlas for CBT-1. Learn this India map plus the world superlatives and the channel's flagged terms.
 
@@ -261,4 +261,13 @@ India is divided into six major physiographic units:
 
 ---
 
-**Previous chapter:** [Indian polity & Constitution](ga-polity.md) · **Next chapter:** [Economy: money, banks, budget & taxes](ga-economy.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+Indian+geography+world+geography)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
+**Previous chapter:** [Indian polity & Constitution](ga-polity.md) · **Next chapter:** [Economy: money, banks, budget & taxes](ga-economy.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

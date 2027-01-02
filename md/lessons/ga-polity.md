@@ -2,7 +2,7 @@
 
 > Parts, Articles, rights, Parliament and amendments — the channel's second favourite zone.
 
-**Subject:** General Awareness · **Chapter 3 of 20** · **Sprint must-do (also in Full Prep)** · **Read time:** 13 min
+**Subject:** General Awareness · **Chapter 3 of 20** · **Read time:** 13 min
 
 Polity is the most predictable part of GA: the same Articles and concepts come back in different words. Do not try to memorise the whole Constitution. Learn the parts and Article numbers below, understand how Parliament and the courts work, and practise the quiz.
 
@@ -152,7 +152,7 @@ Polity is the most predictable part of GA: the same Articles and concepts come b
 
 **8th Schedule languages (22):** Assamese, Bengali, Bodo, Dogri, Gujarati, Hindi, Kannada, Kashmiri, Konkani, Maithili, Malayalam, Manipuri, Marathi, Nepali, Odia, Punjabi, Sanskrit, Santhali, Sindhi, Tamil, Telugu, Urdu. Additions: Sindhi by 21st Amendment (1967); Konkani, Manipuri and Nepali by 71st Amendment (1992); Bodo, Dogri, Maithili and Santhali by 92nd Amendment (2003).
 
-> 💡 **Sprint revision:** if you remember only 10 polity numbers, make them these: 14–32 (FR), 36–51 (DPSP), 51A (FD), 32 (SC writs), 226 (HC writs), 105 (MP privileges), 249 (State List in national interest), 279A (GST Council), 352/356/360 (emergencies), 368 (amendment).
+> 💡 **Quick revision:** if you remember only 10 polity numbers, make them these: 14–32 (FR), 36–51 (DPSP), 51A (FD), 32 (SC writs), 226 (HC writs), 105 (MP privileges), 249 (State List in national interest), 279A (GST Council), 352/356/360 (emergencies), 368 (amendment).
 
 ## Remember this
 
@@ -216,4 +216,13 @@ Polity is the most predictable part of GA: the same Articles and concepts come b
 
 ---
 
-**Previous chapter:** [History: ancient, medieval & modern India](ga-history.md) · **Next chapter:** [Geography: India & the world in one map](ga-geography.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+Indian+polity+constitution)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
+**Previous chapter:** [History: ancient, medieval & modern India](ga-history.md) · **Next chapter:** [Geography: India & the world in one map](ga-geography.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

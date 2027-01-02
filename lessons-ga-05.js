@@ -2,9 +2,7 @@
 (window.NTPC.lessons = window.NTPC.lessons || []).push(
   {
     id: "ga-economy",
-    track: "both",
     subject: "GA",
-    mustSprint: true,
     title: "Economy: money, banks, budget & taxes",
     subtitle: "The basics RRB asks — plus the channel's exact economy facts.",
     read: 12,

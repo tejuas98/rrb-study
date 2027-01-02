@@ -1,8 +1,8 @@
 # RRB NTPC CBT-1 — Question Bank (312 questions)
 
-Every question from the app, with four options, the correct answer and a full explanation. **Maths 78 · Reasoning 88 · General Awareness 114 · Current Affairs 32.**
+Every practice question, with four options, the correct answer and a full explanation. **Maths 78 · Reasoning 88 · General Awareness 114 · Current Affairs 32.**
 
-> **How to practise:** cover the answer and explanation, give yourself 45–60 seconds, and write your choice. In the app, Quick Practice gives instant explanations, Sectional Tests and the Full Mock use real negative marking, and every wrong answer is added to your error log automatically.
+> **How to practise:** cover the answer and explanation, give yourself 45–60 seconds, and write your choice. Afterwards, check the answer, write down why you missed it, and add it to your error log. For timed practice with negative marking (+1 / −1⁄3), use the mock-test system in the Topper Playbook.
 
 ## Contents
 
@@ -1793,7 +1793,7 @@ Every question from the app, with four options, the correct answer and a full ex
 - **B.** Only II is sufficient
 - **C.** Both together are necessary **(correct)**
 - **D.** Even both are not sufficient
-- **.** Either alone is sufficient
+- **E.** Either alone is sufficient
 
 **Answer: C.** Both together are necessary
 
@@ -1807,7 +1807,7 @@ Every question from the app, with four options, the correct answer and a full ex
 - **B.** Only II is sufficient
 - **C.** Both together are necessary
 - **D.** Even both are not sufficient **(correct)**
-- **.** Either alone is sufficient
+- **E.** Either alone is sufficient
 
 **Answer: D.** Even both are not sufficient
 
@@ -1821,9 +1821,9 @@ Every question from the app, with four options, the correct answer and a full ex
 - **B.** Only II is sufficient
 - **C.** Both together are necessary
 - **D.** Even both are not sufficient
-- **.** Either alone is sufficient **(correct)**
+- **E.** Either alone is sufficient **(correct)**
 
-**Answer: .** Either alone is sufficient
+**Answer: E.** Either alone is sufficient
 
 **Why:** I alone: a number divisible by 4 is always even (e.g., 8, 12) → definite Yes, sufficient. II alone: a number divisible by 8 is also always even → definite Yes, sufficient. Since either statement alone is sufficient, the answer is E.
 
@@ -1835,7 +1835,7 @@ Every question from the app, with four options, the correct answer and a full ex
 - **B.** Only II is sufficient
 - **C.** Both together are necessary
 - **D.** Even both are not sufficient **(correct)**
-- **.** Either alone is sufficient
+- **E.** Either alone is sufficient
 
 **Answer: D.** Even both are not sufficient
 
@@ -1849,7 +1849,7 @@ Every question from the app, with four options, the correct answer and a full ex
 - **B.** Only II is sufficient
 - **C.** Both together are necessary **(correct)**
 - **D.** Even both are not sufficient
-- **.** Either alone is sufficient
+- **E.** Either alone is sufficient
 
 **Answer: C.** Both together are necessary
 
@@ -1863,7 +1863,7 @@ Every question from the app, with four options, the correct answer and a full ex
 - **B.** Only II is sufficient
 - **C.** Both together are necessary
 - **D.** Even both are not sufficient
-- **.** Either alone is sufficient
+- **E.** Either alone is sufficient
 
 **Answer: A.** Only I is sufficient
 
@@ -4223,4 +4223,4 @@ Every question from the app, with four options, the correct answer and a full ex
 
 ---
 
-**See also:** [Flashcards](RRB-NTPC-Flashcards-195.md) · [Current Affairs 2026](RRB-NTPC-Current-Affairs-2026.md) · [All files](README.md)
+**See also:** [Flashcards](RRB-NTPC-Flashcards-195.md) · [Current Affairs 2026](RRB-NTPC-Current-Affairs-2026.md) · [All files](../README.md)

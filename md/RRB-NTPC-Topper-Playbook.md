@@ -15,13 +15,13 @@ I checked Reddit threads, public GitHub study projects and coaching exam-pattern
 7. **Error log.** Track question type, reason and the one-line correct method. Re-solve the log every 10 days until repeats disappear.
 8. **Exam temperament.** Breathe, pause, skip. One hard question early can make you rush the rest; one 5-second pause can save the paper.
 9. **Short notes for the final week.** Formulas, tricky question types, GA one-pagers and current-affairs facts. The last 7 days are for revision, not new books.
-10. **Daily non-negotiable minimum.** On bad days, do the 2-hour minimum in Full Prep. Consistency protects the score more than occasional 14-hour days.
+10. **Daily non-negotiable minimum.** On bad days, do the 2-hour minimum from the roadmap. Consistency protects the score more than occasional 14-hour days.
 
 ## Current-affairs system (20–30 minutes daily)
 
 General Awareness is 40 of 100 questions in CBT-1. Current affairs is where most aspirants drown in PDFs. Do not.
 
-- \*\*Daily (20 min):\*\* read one current-affairs source only — the app's current-affairs lesson plus one monthly compilation or YouTube round-up.
+- \*\*Daily (20 min):\*\* read one current-affairs source only — the current-affairs capsule in this course plus one monthly compilation or YouTube round-up.
 - \*\*Write 5–10 facts in a current-affairs notebook:\*\* date, fact, one-line context, and the static-GK link (state, scheme, organisation, person).
 - \*\*Next day (10 min):\*\* cover the facts and recall them before reading anything new. Add flashcards for facts you forget twice.
 - \*\*Weekly (30 min):\*\* take a current-affairs quiz / self-test. Add every miss to the error log.
@@ -32,7 +32,7 @@ General Awareness is 40 of 100 questions in CBT-1. Current affairs is where most
 - **One Sunday full mock at real exam time** (100 Qs, 90 min, +1 / −1⁄3) + **2 hours of analysis** beats three unanalysed tests.
 - **Classify every mistake:** concept gap, silly calculation, misread question, time pressure, or guess. Write the correct method in one line in the error log.
 - **Re-solve the same questions after 2 days.** Repeat until the same mistake type stops appearing.
-- **Log offline mocks** in the app (Practice → Log mock) so your trend and average stay in one place.
+- **Keep a mock log** in your notebook or a spreadsheet (date, score, accuracy, mistake types) so your trend and average stay in one place.
 - **Every lucky guess counts as a mistake** even if it went right. Add it to the error log.
 - **Track section accuracy, not just the score.** A 60-mark mock with 45 correct and 45 wrong is a different problem from 60 correct and 0 wrong.
 
@@ -57,8 +57,8 @@ General Awareness is 40 of 100 questions in CBT-1. Current affairs is where most
 ### Books (pick one per subject)
 
 - **Lucent's General Knowledge** *(book — borrow, buy or find in a library; no single official link)* — One static-GK book for History, Polity, Geography, Economy, Science and misc. Read + make short notes; don't just highlight.
-- **R.S. Aggarwal — Quantitative Aptitude** *(book — borrow, buy or find in a library; no single official link)* — For Full Prep: chapter explanations + practice. Solve on paper; don't read solutions like a novel.
-- **R.S. Aggarwal — Verbal & Non-Verbal Reasoning** *(book — borrow, buy or find in a library; no single official link)* — For Full Prep: one chapter at a time, then topic-wise PYQs.
+- **R.S. Aggarwal — Quantitative Aptitude** *(book — borrow, buy or find in a library; no single official link)* — Chapter explanations + practice. Solve on paper; don't read solutions like a novel.
+- **R.S. Aggarwal — Verbal & Non-Verbal Reasoning** *(book — borrow, buy or find in a library; no single official link)* — One chapter at a time, then topic-wise PYQs.
 - **Kiran / a PYQ compilation** *(book — borrow, buy or find in a library; no single official link)* — One previous-year compilation for RRB NTPC/Group D. Analyse solutions even for lucky correct answers.
 - [NCERT Science & Geography (Class 6–10)](https://ncert.nic.in/textbook.php) — Free official PDFs. Use for concepts you missed; not for memorising every line. For NTPC, basic science sits inside GA.
 
@@ -72,7 +72,7 @@ General Awareness is 40 of 100 questions in CBT-1. Current affairs is where most
 
 - [jit8899/railprep-ntpc](https://github.com/jit8899/railprep-ntpc) — Offline bilingual RRB NTPC planner with 44 chapters, 179 topics, spaced revision and mock tracking.
 - [dev10068/devmahi-prep-hub](https://github.com/dev10068/devmahi-prep-hub) — Offline PWA with planner, streak and tests. Check the live app from its README.
-- [madhurimarawat/Government-Exams-Resources](https://github.com/madhurimarawat/Government-Exams-Resources) — Large government-exam resource collection. For later, not for the 4-day sprint.
+- [madhurimarawat/Government-Exams-Resources](https://github.com/madhurimarawat/Government-Exams-Resources) — Large government-exam resource collection. Pick one specific book or notes source when you need it; do not hoard files.
 - [klg-real/RRB-NTPC-PLANNER](https://github.com/klg-real/RRB-NTPC-PLANNER) — Syllabus tracker, mock analytics and timer ideas.
 
 ## Sources checked
@@ -132,7 +132,7 @@ Scores and journeys on Reddit are self-reported. GitHub projects are independent
 - Full mixed mocks train the brain to switch between Maths, Reasoning and GA. Only-sectional tests do not build that skill.
 - Skip first, score later — the paper rewards marks, not heroics.
 
-**What to steal:** Use the 3-pass method in this app: Pass 1 collect sure marks, Pass 2 solve medium questions, Pass 3 review.
+**What to steal:** Use the 3-pass method from the Strategy book: Pass 1 collect sure marks, Pass 2 solve medium questions, Pass 3 review.
 
 ### A near-miss story: clearing prelims but missing the next stage by tiny margins
 
@@ -183,7 +183,7 @@ Scores and journeys on Reddit are self-reported. GitHub projects are independent
 - Take mocks regularly and analyse them; focus more on high-weight and weak-but-fixable areas.
 - Balance speed with accuracy and keep current affairs running alongside static subjects.
 
-**What to steal:** Follow the Full Prep phases in this app — they turn this advice into a weekly routine.
+**What to steal:** Follow the roadmap phases in this course — they turn this advice into a weekly routine.
 
 ### RailPrep: 44 chapters, 179 topics, spaced revision and mock tracking
 
@@ -196,19 +196,19 @@ Scores and journeys on Reddit are self-reported. GitHub projects are independent
 - Scores mocks with +1 / −1/3 and tracks accuracy separately from net marks.
 - Prioritises chapters using previous-year question counts (the project clearly labels its evidence and limits).
 
-**What to steal:** Use this app's Progress, Flashcards and Mock mistakes as your lightweight version of that system.
+**What to steal:** Use this course's flashcards, error log and mock analysis as your lightweight version of that system.
 
 ### Devmahi Prep Hub: offline-first PWA with planner, streak and mock tests
 
 *GitHub · offline PWA · dev10068/devmahi-prep-hub · 2026 · [Open source](https://github.com/dev10068/devmahi-prep-hub)*
 
-> A phone-first, no-login, offline study tool keeps friction low. That is the model I used for this app.
+> A phone-first, no-login, offline study tool keeps friction low. Keep these Markdown files downloaded on your phone for low-friction, offline revision.
 
 - Runs offline as an installable PWA; no login or ads.
 - Includes a daily planner, streak, mock tests and practice questions.
 - Third-party claim: 2,500+ practice questions and 5 years of PYQs. Not independently verified here.
 
-**What to steal:** Install this app to your home screen, keep it offline, and use the Today tab every morning before opening any other app.
+**What to steal:** Keep these Markdown files downloaded on your phone and open the daily plan every morning before anything else.
 
 ### A huge government-exam resource collection — useful later, dangerous now if you hoard it
 
@@ -232,7 +232,7 @@ Scores and journeys on Reddit are self-reported. GitHub projects are independent
 - The repo says it is no longer updated and points to a Google Sheets database.
 - Treat it as a starting point for PYQ practice; always cross-check answers and current patterns.
 
-**What to steal:** For Full Prep, schedule PYQs chapter-wise — not as a one-time PDF download.
+**What to steal:** Schedule PYQs chapter-wise — not as a one-time PDF download.
 
 ### A syllabus tracker + mock analytics + focus timer built for RRB NTPC
 
@@ -244,7 +244,7 @@ Scores and journeys on Reddit are self-reported. GitHub projects are independent
 - Third-party app; features and accuracy are not verified by RRB.
 - The useful habit is simple: know exactly what is done, what is weak and when you last revised it.
 
-**What to steal:** Check off syllabus items in Plan → Full prep, and use a 45/10 focus cycle: 45 minutes study, 10 minutes walk/no phone.
+**What to steal:** Check off syllabus items in Plan → Roadmap → Syllabus tracker, and use a 45/10 focus cycle: 45 minutes study, 10 minutes walk/no phone.
 
 ## Official-notice caveats
 
@@ -252,4 +252,4 @@ Scores and journeys on Reddit are self-reported. GitHub projects are independent
 - CBT-2 pattern (120 questions in 90 minutes — GA 50, Maths 35, Reasoning 35), qualifying marks (UR/EWS 40%, OBC-NCL 30%, SC 30%, ST 25%) and the selection stages follow the CEN 07/2026 notice: CBT-1 → CBT-2 → Document Verification and Medical Examination, with the Computer-Based Typing Skill Test (CBTST) dispensed with for this notification. Re-verify in the official notice for your cycle.
 - Current affairs for 2027 and later are not pre-filled. Use the daily workflow above with a source you trust, and verify facts before memorising them.
 
-**See also:** [Full Prep Roadmap](RRB-NTPC-Full-Prep-Roadmap.md) · [Current Affairs 2026](RRB-NTPC-Current-Affairs-2026.md) · [All files](README.md)
+**See also:** [Full Prep Roadmap](RRB-NTPC-Full-Prep-Roadmap.md) · [Current Affairs 2026](RRB-NTPC-Current-Affairs-2026.md) · [All files](../README.md)

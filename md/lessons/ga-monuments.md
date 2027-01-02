@@ -2,7 +2,7 @@
 
 > UNESCO World Heritage Sites, famous monuments and their builders, natural landmarks, dams and city nicknames.
 
-**Subject:** General Awareness · **Chapter 15 of 20** · **Full Prep** · **Read time:** 12 min
+**Subject:** General Awareness · **Chapter 15 of 20** · **Read time:** 12 min
 
 Monuments and places questions ask two things: which dynasty or ruler built a famous monument, and which state or city it is in. A separate group asks about UNESCO World Heritage Sites and natural landmarks like national parks and dams. This chapter organises all of it into clean tables with the builder, place and one memory hook for each. Learn the tables column-wise and quiz yourself.
 
@@ -288,4 +288,13 @@ Monuments and places questions ask two things: which dynasty or ruler built a fa
 
 ---
 
-**Previous chapter:** [Indian literature from zero](ga-literature.md) · **Next chapter:** [World & social–economic geography from zero](ga-world-geography.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=important+monuments+and+places+India+GK)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
+**Previous chapter:** [Indian literature from zero](ga-literature.md) · **Next chapter:** [World & social–economic geography from zero](ga-world-geography.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

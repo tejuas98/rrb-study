@@ -2,7 +2,7 @@
 
 > Decide whether the given statements are enough to answer the question — without fully solving it.
 
-**Subject:** Reasoning · **Chapter 11 of 16** · **Full Prep** · **Read time:** 11 min
+**Subject:** Reasoning · **Chapter 11 of 16** · **Read time:** 11 min
 
 Data sufficiency does not ask you for the answer — it asks whether the information given is enough to find a single answer. You get a question and two statements I and II. The skill is to test each statement alone, then both together, and to stop as soon as you know. This chapter teaches the standard five options, the exact checking method, and the traps that make people choose 'both needed' unnecessarily.
 
@@ -191,7 +191,7 @@ These two options confuse students most. Compare:
 - **B.** Only II is sufficient
 - **C.** Both together are necessary
 - **D.** Even both are not sufficient
-- **.** Either alone is sufficient
+- **E.** Either alone is sufficient
 
 **Answer: C — Both together are necessary**
 **How to solve:** I alone gives Meera = brother + 4, but brother's age is unknown → not sufficient. II alone gives brother = 16, but no link to Meera → not sufficient. Together: Meera = 16 + 4 = 20 → unique answer. So both statements together are necessary.
@@ -202,7 +202,7 @@ These two options confuse students most. Compare:
 - **B.** Only II is sufficient
 - **C.** Both together are necessary
 - **D.** Even both are not sufficient
-- **.** Either alone is sufficient
+- **E.** Either alone is sufficient
 
 **Answer: D — Even both are not sufficient**
 **How to solve:** I alone: x = 4 or x = −4 → cannot decide. II alone: many integers, positive and negative → cannot decide. Both: x = 4 or −4, and both are integers → still two possibilities (positive 4 and negative −4). Even together they are not sufficient. Answer: D.
@@ -213,9 +213,9 @@ These two options confuse students most. Compare:
 - **B.** Only II is sufficient
 - **C.** Both together are necessary
 - **D.** Even both are not sufficient
-- **.** Either alone is sufficient
+- **E.** Either alone is sufficient
 
-**Answer:  — Either alone is sufficient**
+**Answer: E — Either alone is sufficient**
 **How to solve:** I alone: a number divisible by 4 is always even (e.g., 8, 12) → definite Yes, sufficient. II alone: a number divisible by 8 is also always even → definite Yes, sufficient. Since either statement alone is sufficient, the answer is E.
 
 ### Q4. What is the two-digit number? I. The sum of its digits is 7. II. The number is a prime number.
@@ -224,7 +224,7 @@ These two options confuse students most. Compare:
 - **B.** Only II is sufficient
 - **C.** Both together are necessary
 - **D.** Even both are not sufficient
-- **.** Either alone is sufficient
+- **E.** Either alone is sufficient
 
 **Answer: D — Even both are not sufficient**
 **How to solve:** I alone: 16, 25, 34, 43, 52, 61, 70 → many numbers, not sufficient. II alone: 11, 13, 17, 19 … many primes, not sufficient. Together: two-digit numbers with digit sum 7 are 16, 25, 34, 43, 52, 61, 70; the primes among them are 43 and 61 — two possibilities remain. So even together they are not sufficient → D.
@@ -235,7 +235,7 @@ These two options confuse students most. Compare:
 - **B.** Only II is sufficient
 - **C.** Both together are necessary
 - **D.** Even both are not sufficient
-- **.** Either alone is sufficient
+- **E.** Either alone is sufficient
 
 **Answer: C — Both together are necessary**
 **How to solve:** I alone: breadth unknown → not sufficient. II alone: 2(l + b) = 36 → l + b = 18, many pairs (1,17), (2,16) … → not sufficient. Together: l = 10 → b = 8 → area = 10 × 8 = 80 cm² → unique. Both needed → C.
@@ -246,11 +246,20 @@ These two options confuse students most. Compare:
 - **B.** Only II is sufficient
 - **C.** Both together are necessary
 - **D.** Even both are not sufficient
-- **.** Either alone is sufficient
+- **E.** Either alone is sufficient
 
 **Answer: A — Only I is sufficient**
 **How to solve:** The question asks 'how long' (duration), not the distance. I alone gives 10 a.m. to 1 p.m. = 3 hours → sufficient. II alone gives speed only; we cannot find time without distance → not sufficient. Answer: A. (This is the trap: you do not need speed when the departure and arrival times are given.)
 
 ---
 
-**Previous chapter:** [Jumbling: words, sentences & paragraphs](reason-jumbling.md) · **Next chapter:** [Statement & conclusion from zero](reason-statement-conclusion.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=data+sufficiency+reasoning+for+competitive+exams)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
+**Previous chapter:** [Jumbling: words, sentences & paragraphs](reason-jumbling.md) · **Next chapter:** [Statement & conclusion from zero](reason-statement-conclusion.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

@@ -2,7 +2,7 @@
 
 > Two formulas for ranks; strict BODMAS after symbol substitution.
 
-**Subject:** Reasoning · **Chapter 5 of 16** · **Sprint must-do (also in Full Prep)** · **Read time:** 7 min
+**Subject:** Reasoning · **Chapter 5 of 16** · **Read time:** 7 min
 
 Ranking questions are pure formula questions once you visualise the row. Mathematical operations questions are BODMAS questions in disguise — the only new step is replacing the symbols before solving.
 
@@ -56,7 +56,7 @@ These questions give an equation with a wrong sign and ask which interchange mak
 > Original: 8 × 4 + 2 − 6 ÷ 3 = 32 + 2 − 2 = 32, not 13.
 > Test interchanging + and ÷: 8 × 4 ÷ 2 − 6 + 3 = 16 − 6 + 3 = **13** ✓. So the answer is **+ and ÷**.
 
-> 💡 **Sprint strategy:** symbol-substitution questions are usually quick marks. "Which two signs" questions can be time-consuming if the numbers do not work out; give them 45 seconds, then mark and move.
+> 💡 **Exam strategy:** symbol-substitution questions are usually quick marks. "Which two signs" questions can be time-consuming if the numbers do not work out; give them 45 seconds, then mark and move.
 
 ## Remember this
 
@@ -126,4 +126,13 @@ These questions give an equation with a wrong sign and ask which interchange mak
 
 ---
 
-**Previous chapter:** [Blood relations & direction sense](reason-blood-direction.md) · **Next chapter:** [Syllogism, alphabet & word formation](reason-syllogism-alphabet.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+reasoning+ranking+mathematical+operations)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
+**Previous chapter:** [Blood relations & direction sense](reason-blood-direction.md) · **Next chapter:** [Syllogism, alphabet & word formation](reason-syllogism-alphabet.md) · **Subject book:** [Reasoning — Zero to Top](../RRB-NTPC-Reasoning-Zero-to-Top.md) · [All files & how to use](../../README.md)

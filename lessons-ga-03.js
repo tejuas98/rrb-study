@@ -2,9 +2,7 @@
 (window.NTPC.lessons = window.NTPC.lessons || []).push(
   {
     id: "ga-polity",
-    track: "both",
     subject: "GA",
-    mustSprint: true,
     title: "Indian polity & Constitution",
     subtitle: "Parts, Articles, rights, Parliament and amendments — the channel's second favourite zone.",
     read: 13,
@@ -155,7 +153,7 @@
 </table>
 <p><strong>Schedules at a glance:</strong> 1st (States &amp; UTs), 2nd (salaries/allowances of senior officials), 3rd (forms of oath), 4th (Rajya Sabha seats per state/UT), 5th (Scheduled Areas and Scheduled Tribes), 6th (tribal areas in Assam, Meghalaya, Tripura, Mizoram), 7th (three lists), 8th (22 languages), 9th (land reform laws), 10th (anti-defection), 11th (Panchayati Raj — 29 subjects), 12th (Municipalities — 18 subjects).</p>
 <p><strong>8th Schedule languages (22):</strong> Assamese, Bengali, Bodo, Dogri, Gujarati, Hindi, Kannada, Kashmiri, Konkani, Maithili, Malayalam, Manipuri, Marathi, Nepali, Odia, Punjabi, Sanskrit, Santhali, Sindhi, Tamil, Telugu, Urdu. Additions: Sindhi by 21st Amendment (1967); Konkani, Manipuri and Nepali by 71st Amendment (1992); Bodo, Dogri, Maithili and Santhali by 92nd Amendment (2003).</p>
-<div class="callout"><strong>Sprint revision:</strong> if you remember only 10 polity numbers, make them these: 14–32 (FR), 36–51 (DPSP), 51A (FD), 32 (SC writs), 226 (HC writs), 105 (MP privileges), 249 (State List in national interest), 279A (GST Council), 352/356/360 (emergencies), 368 (amendment).</div>`
+<div class="callout"><strong>Quick revision:</strong> if you remember only 10 polity numbers, make them these: 14–32 (FR), 36–51 (DPSP), 51A (FD), 32 (SC writs), 226 (HC writs), 105 (MP privileges), 249 (State List in national interest), 279A (GST Council), 352/356/360 (emergencies), 368 (amendment).</div>`
       }
     ],
     takeaways: [

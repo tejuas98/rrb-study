@@ -2,7 +2,7 @@
 
 > The basics RRB asks — plus the channel's exact economy facts.
 
-**Subject:** General Awareness · **Chapter 5 of 20** · **Sprint must-do (also in Full Prep)** · **Read time:** 12 min
+**Subject:** General Awareness · **Chapter 5 of 20** · **Read time:** 12 min
 
 Economy questions in NTPC are usually definition-based or "who does what": Who issues currency? Who chairs the GST Council? What is repo rate? When was GST launched? Read this lesson for the logic, then memorise the tables and channel facts.
 
@@ -234,4 +234,13 @@ Economy questions in NTPC are usually definition-based or "who does what": Who i
 
 ---
 
-**Previous chapter:** [Geography: India & the world in one map](ga-geography.md) · **Next chapter:** [Physics one-liners that actually get asked](ga-physics.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+Indian+economy+budget+banking)
+- [Parmar SSC — Railway GK/GS playlist](https://www.youtube.com/playlist?list=PLg0qMaBWeNGPvVV5PAJ26A_tkyK5eLM6Z)
+
+---
+
+**Previous chapter:** [Geography: India & the world in one map](ga-geography.md) · **Next chapter:** [Physics one-liners that actually get asked](ga-physics.md) · **Subject book:** [General Awareness — Zero to Top](../RRB-NTPC-General-Awareness-Zero-to-Top.md) · [All files & how to use](../../README.md)

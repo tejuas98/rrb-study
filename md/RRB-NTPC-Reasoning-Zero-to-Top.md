@@ -2,26 +2,26 @@
 
 **16 complete chapters** · **88 chapter-practice questions with step-by-step solutions** · zero-base explanations, worked examples, memory hooks and "Remember this" boxes.
 
-> **How this book works:** read one chapter slowly (concept → worked examples → "Remember this"), then solve the **Chapter practice** at the end of that chapter, check each **How to solve**, and only then move to the next chapter. Every chapter is included below in full. The chapter links open the same chapter as a single file with the practice and next-chapter link at the end.
+> **How this book works:** read one chapter slowly (concept → worked examples → "Remember this"), then solve the **Chapter practice** at the end of that chapter, check each **How to solve**, and only then move to the next chapter. Every chapter is included below in full. The chapter links open the same chapter as a single file. A completely optional lecture link sits at the very end of each chapter — use it only if a topic still feels unclear.
 
 ## Chapters in this book
 
-1. [Analogy & odd one out](lessons/reason-analogy-odd.md) — Find the relationship first; then apply the same relationship. · *4 practice Qs* **(Sprint must-do)**
-2. [Number & letter series](lessons/reason-series.md) — Check differences first; then ratios, squares and alternating patterns. · *6 practice Qs* **(Sprint must-do)**
-3. [Coding–decoding](lessons/reason-coding.md) — Letter shifts, reverse alphabet, digit codes and substitutions. · *4 practice Qs* **(Sprint must-do)**
-4. [Blood relations & direction sense](lessons/reason-blood-direction.md) — Draw a family tree. Draw an axis. Never solve these in your head. · *6 practice Qs* **(Sprint must-do)**
-5. [Ranking & mathematical operations](lessons/reason-ranking-ops.md) — Two formulas for ranks; strict BODMAS after symbol substitution. · *5 practice Qs* **(Sprint must-do)**
-6. [Syllogism, alphabet & word formation](lessons/reason-syllogism-alphabet.md) — Venn diagrams for logic; careful filtering for letter–symbol questions. · *7 practice Qs* **(Sprint must-do)**
-7. [Seating arrangement & puzzles](lessons/reason-puzzles.md) — For Full Prep: draw slots, use definite clues first, eliminate. · *3 practice Qs* *(Full Prep)*
-8. [Full Prep: calendar, clock, Venn & non-verbal](lessons/reason-full-extra.md) — The remaining Reasoning chapters — formulas, rules and a practice plan. · *5 practice Qs* *(Full Prep)*
-9. [Analytical reasoning from zero](lessons/reason-analytical.md) — Ordering, grouping, matching and truth-teller puzzles solved with tables and elimination — no guesswork. · *6 practice Qs* *(Full Prep)*
-10. [Jumbling: words, sentences & paragraphs](lessons/reason-jumbling.md) — Unscramble letter groups into words, jumbled sentence parts into a sentence, and paragraphs into a logical order. · *6 practice Qs* *(Full Prep)*
-11. [Data sufficiency from zero](lessons/reason-data-sufficiency.md) — Decide whether the given statements are enough to answer the question — without fully solving it. · *6 practice Qs* *(Full Prep)*
-12. [Statement & conclusion from zero](lessons/reason-statement-conclusion.md) — Decide which conclusions logically follow from a statement — using strict logic, not opinion. · *6 practice Qs* *(Full Prep)*
-13. [Statement & courses of action](lessons/reason-courses-action.md) — Choose actions that are practical, relevant and proportionate — reject extreme or unrelated ones. · *6 practice Qs* *(Full Prep)*
-14. [Decision making from zero](lessons/reason-decision-making.md) — Pick the most appropriate response to a real-life situation — lawful, practical, timely and people-first. · *6 practice Qs* *(Full Prep)*
-15. [Maps: directions, scale & routes](lessons/reason-maps.md) — Read map symbols and scale, find relative directions, trace routes and calculate real distances. · *6 practice Qs* *(Full Prep)*
-16. [Interpretation of graphs & data](lessons/reason-graphs-di.md) — Read tables, bar graphs, line graphs and pie charts; compute average, percentage, ratio and difference quickly. · *6 practice Qs* *(Full Prep)*
+1. [Analogy & odd one out](lessons/reason-analogy-odd.md) — Find the relationship first; then apply the same relationship. · *4 practice Qs*
+2. [Number & letter series](lessons/reason-series.md) — Check differences first; then ratios, squares and alternating patterns. · *6 practice Qs*
+3. [Coding–decoding](lessons/reason-coding.md) — Letter shifts, reverse alphabet, digit codes and substitutions. · *4 practice Qs*
+4. [Blood relations & direction sense](lessons/reason-blood-direction.md) — Draw a family tree. Draw an axis. Never solve these in your head. · *6 practice Qs*
+5. [Ranking & mathematical operations](lessons/reason-ranking-ops.md) — Two formulas for ranks; strict BODMAS after symbol substitution. · *5 practice Qs*
+6. [Syllogism, alphabet & word formation](lessons/reason-syllogism-alphabet.md) — Venn diagrams for logic; careful filtering for letter–symbol questions. · *7 practice Qs*
+7. [Seating arrangement & puzzles](lessons/reason-puzzles.md) — Draw slots, use definite clues first, eliminate. · *3 practice Qs*
+8. [Calendar, clock, Venn & non-verbal](lessons/reason-full-extra.md) — Formulas, rules and a practice plan for the remaining Reasoning chapters. · *5 practice Qs*
+9. [Analytical reasoning from zero](lessons/reason-analytical.md) — Ordering, grouping, matching and truth-teller puzzles solved with tables and elimination — no guesswork. · *6 practice Qs*
+10. [Jumbling: words, sentences & paragraphs](lessons/reason-jumbling.md) — Unscramble letter groups into words, jumbled sentence parts into a sentence, and paragraphs into a logical order. · *6 practice Qs*
+11. [Data sufficiency from zero](lessons/reason-data-sufficiency.md) — Decide whether the given statements are enough to answer the question — without fully solving it. · *6 practice Qs*
+12. [Statement & conclusion from zero](lessons/reason-statement-conclusion.md) — Decide which conclusions logically follow from a statement — using strict logic, not opinion. · *6 practice Qs*
+13. [Statement & courses of action](lessons/reason-courses-action.md) — Choose actions that are practical, relevant and proportionate — reject extreme or unrelated ones. · *6 practice Qs*
+14. [Decision making from zero](lessons/reason-decision-making.md) — Pick the most appropriate response to a real-life situation — lawful, practical, timely and people-first. · *6 practice Qs*
+15. [Maps: directions, scale & routes](lessons/reason-maps.md) — Read map symbols and scale, find relative directions, trace routes and calculate real distances. · *6 practice Qs*
+16. [Interpretation of graphs & data](lessons/reason-graphs-di.md) — Read tables, bar graphs, line graphs and pie charts; compute average, percentage, ratio and difference quickly. · *6 practice Qs*
 
 ---
 
@@ -29,7 +29,7 @@
 
 > Find the relationship first; then apply the same relationship.
 
-**Subject:** Reasoning · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 7 min · **Chapter 1 of 16**
+**Subject:** Reasoning · **Read time:** 7 min · **Chapter 1 of 16**
 
 Analogy asks: A is related to B in the same way C is related to what? Odd one out asks: which item does not belong to the group? Both are pattern-recognition questions, and both can be solved in under 30 seconds once you know what to look for.
 
@@ -146,13 +146,22 @@ Ask: what do three of these share that the fourth does not? Check categories in 
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+reasoning+analogy+odd+one+out)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
 **Up next → Chapter 2: Number & letter series**
 
 # Chapter 2 · Number & letter series
 
 > Check differences first; then ratios, squares and alternating patterns.
 
-**Subject:** Reasoning · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 8 min · **Chapter 2 of 16**
+**Subject:** Reasoning · **Read time:** 8 min · **Chapter 2 of 16**
 
 A series is a sequence with a hidden rule. Most NTPC series use only five rules: add a changing number, multiply, squares/cubes, primes, or alternate between two series. If you check in the right order, you will not waste 60 seconds guessing.
 
@@ -285,13 +294,22 @@ You may see a mixed string like `5 R T 7 # A 9 & K 2` followed by "How many numb
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+reasoning+number+letter+series)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
 **Up next → Chapter 3: Coding–decoding**
 
 # Chapter 3 · Coding–decoding
 
 > Letter shifts, reverse alphabet, digit codes and substitutions.
 
-**Subject:** Reasoning · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 8 min · **Chapter 3 of 16**
+**Subject:** Reasoning · **Read time:** 8 min · **Chapter 3 of 16**
 
 Coding–decoding looks scary because it is a jumble of letters. Underneath, there are only a few patterns. Write the letters with their positions and test each pattern one by one.
 
@@ -409,13 +427,22 @@ Sometimes letters are coded as their position numbers, or as sums/products of po
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+reasoning+coding+decoding)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
 **Up next → Chapter 4: Blood relations & direction sense**
 
 # Chapter 4 · Blood relations & direction sense
 
 > Draw a family tree. Draw an axis. Never solve these in your head.
 
-**Subject:** Reasoning · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 9 min · **Chapter 4 of 16**
+**Subject:** Reasoning · **Read time:** 9 min · **Chapter 4 of 16**
 
 These two topics are diagram questions. If you try to hold the relationships or directions in your head, you will make a careless error. Draw once and the answer is obvious.
 
@@ -552,13 +579,22 @@ Fix North = up (+y), South = down (−y), East = right (+x), West = left (−x).
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+reasoning+blood+relations+direction+sense)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
 **Up next → Chapter 5: Ranking & mathematical operations**
 
 # Chapter 5 · Ranking & mathematical operations
 
 > Two formulas for ranks; strict BODMAS after symbol substitution.
 
-**Subject:** Reasoning · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 7 min · **Chapter 5 of 16**
+**Subject:** Reasoning · **Read time:** 7 min · **Chapter 5 of 16**
 
 Ranking questions are pure formula questions once you visualise the row. Mathematical operations questions are BODMAS questions in disguise — the only new step is replacing the symbols before solving.
 
@@ -612,7 +648,7 @@ These questions give an equation with a wrong sign and ask which interchange mak
 > Original: 8 × 4 + 2 − 6 ÷ 3 = 32 + 2 − 2 = 32, not 13.
 > Test interchanging + and ÷: 8 × 4 ÷ 2 − 6 + 3 = 16 − 6 + 3 = **13** ✓. So the answer is **+ and ÷**.
 
-> 💡 **Sprint strategy:** symbol-substitution questions are usually quick marks. "Which two signs" questions can be time-consuming if the numbers do not work out; give them 45 seconds, then mark and move.
+> 💡 **Exam strategy:** symbol-substitution questions are usually quick marks. "Which two signs" questions can be time-consuming if the numbers do not work out; give them 45 seconds, then mark and move.
 
 ## Remember this
 
@@ -682,13 +718,22 @@ These questions give an equation with a wrong sign and ask which interchange mak
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+reasoning+ranking+mathematical+operations)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
 **Up next → Chapter 6: Syllogism, alphabet & word formation**
 
 # Chapter 6 · Syllogism, alphabet & word formation
 
 > Venn diagrams for logic; careful filtering for letter–symbol questions.
 
-**Subject:** Reasoning · **Track:** Sprint must-do (also in Full Prep) · **Read time:** 8 min · **Chapter 6 of 16**
+**Subject:** Reasoning · **Read time:** 8 min · **Chapter 6 of 16**
 
 Syllogism is about what must be true in every possible case, not what is likely. Alphabet and word-formation questions are punctuation marks: easy if you slow down and follow the exact instruction.
 
@@ -841,15 +886,24 @@ You may get a string like `7 R # 4 A M 2 @ K 9` and a condition such as "number 
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+reasoning+syllogism+alphabet+word+formation)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
 **Up next → Chapter 7: Seating arrangement & puzzles**
 
 # Chapter 7 · Seating arrangement & puzzles
 
-> For Full Prep: draw slots, use definite clues first, eliminate.
+> Draw slots, use definite clues first, eliminate.
 
-**Subject:** Reasoning · **Track:** Full Prep · **Read time:** 9 min · **Chapter 7 of 16**
+**Subject:** Reasoning · **Read time:** 9 min · **Chapter 7 of 16**
 
-When time is short, long puzzles are a time trap: one 5-person puzzle can eat 5–8 minutes and give one mark. For Full Prep, though, puzzles are learnable and can become reliable marks. This lesson gives you the basic framework; build speed with daily practice later.
+Long puzzles can be a time trap in the exam: one 5-person puzzle can eat 5–8 minutes and give one mark. With the right method, though, puzzles are learnable and can become reliable marks. This lesson gives you the basic framework; build speed with daily practice.
 
 ## 1 · Linear seating
 
@@ -892,7 +946,7 @@ In a 90-minute paper, a 5-question puzzle set can be gold or a grave:
 - **Bad set:** many "either/or" possibilities. Skip; do one-line reasoning instead.
 - **Rule:** spend 45 seconds reading the clues. If you cannot place at least two items definitely, skip the set.
 
-> 💡 **Sprint plan:** skip this lesson if you have not finished the core reasoning lessons. **Full Prep plan:** from Phase 1–2, solve 2 easy puzzles per day, then 1 moderate set under a timer; always review the clue that cracked it.
+> 💡 **Study plan:** finish the core reasoning lessons first. From Phase 1–2, solve 2 easy puzzles per day, then 1 moderate set under a timer; always review the clue that cracked it.
 
 ## Remember this
 
@@ -901,7 +955,7 @@ In a 90-minute paper, a 5-question puzzle set can be gold or a grave:
 - Scheduling: grid with rows/columns; use ticks and crosses.
 - Immediately before/after = adjacent. Two between = one slot between.
 - 45-second set test: if two items cannot be placed, skip the set.
-- Full Prep: 2 easy puzzles daily; puzzles become reliable marks with steady practice.
+- Puzzles: 2 easy puzzles daily; they become reliable marks with steady practice.
 
 ---
 
@@ -941,15 +995,24 @@ In a 90-minute paper, a 5-question puzzle set can be gold or a grave:
 
 ---
 
-**Up next → Chapter 8: Full Prep: calendar, clock, Venn & non-verbal**
+## Optional lecture — only if stuck
 
-# Chapter 8 · Full Prep: calendar, clock, Venn & non-verbal
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
 
-> The remaining Reasoning chapters — formulas, rules and a practice plan.
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+reasoning+seating+arrangement+puzzles)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
 
-**Subject:** Reasoning · **Track:** Full Prep · **Read time:** 10 min · **Chapter 8 of 16**
+---
 
-These topics appear in NTPC reasoning at basic-to-moderate level. They are not worth cramming; learn them one at a time in Full Prep after your core arithmetic and one-line reasoning are strong.
+**Up next → Chapter 8: Calendar, clock, Venn & non-verbal**
+
+# Chapter 8 · Calendar, clock, Venn & non-verbal
+
+> Formulas, rules and a practice plan for the remaining Reasoning chapters.
+
+**Subject:** Reasoning · **Read time:** 10 min · **Chapter 8 of 16**
+
+These topics appear in NTPC reasoning at basic-to-moderate level. They are not worth cramming; learn them one at a time after your core arithmetic and one-line reasoning are strong.
 
 ## 1 · Calendar
 
@@ -1001,7 +1064,7 @@ Other facts: hands coincide 11 times in 12 hours; the minute hand gains 55 minut
 - **Figure counting:** count smallest triangles/squares, then size-2, size-3 combinations systematically; do not just guess.
 - **Embedded figure:** find the exact outline hidden inside the complex figure; rotate mentally if needed.
 
-> 💡 **Full Prep plan:** one topic per week, 20–30 questions per topic, then a mixed reasoning sectional. Start with mirror/water images (quick marks) before complex paper folding.
+> 💡 **Study plan:** one topic per week, 20–30 questions per topic, then a mixed reasoning sectional. Start with mirror/water images (quick marks) before complex paper folding.
 
 ## Remember this
 
@@ -1011,7 +1074,7 @@ Other facts: hands coincide 11 times in 12 hours; the minute hand gains 55 minut
 - Angle = |30H − 5.5M|; take the smaller angle if >180°.
 - n(A∪B) = n(A) + n(B) − n(A∩B); neither = total − union.
 - Mirror swaps left-right; water swaps top-bottom.
-- Full Prep: topic-wise practice + PYQs; learn steadily rather than cramming.
+- Extensions: topic-wise practice + PYQs; learn steadily rather than cramming.
 
 ---
 
@@ -1071,13 +1134,22 @@ Other facts: hands coincide 11 times in 12 hours; the minute hand gains 55 minut
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=RRB+NTPC+reasoning+calendar+clock+venn+non+verbal)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
 **Up next → Chapter 9: Analytical reasoning from zero**
 
 # Chapter 9 · Analytical reasoning from zero
 
 > Ordering, grouping, matching and truth-teller puzzles solved with tables and elimination — no guesswork.
 
-**Subject:** Reasoning · **Track:** Full Prep · **Read time:** 12 min · **Chapter 9 of 16**
+**Subject:** Reasoning · **Read time:** 12 min · **Chapter 9 of 16**
 
 Analytical reasoning asks you to arrange the facts given in a puzzle and find what must be true. It looks hard only because the clues are mixed up. The fix is mechanical: make a table or line, mark fixed positions, write negative clues with crosses, and test each possibility. No special talent is needed — just a clean method and checking every condition. We start with one-line ordering and build up to selection and truth-teller puzzles.
 
@@ -1279,13 +1351,22 @@ Some puzzles give people who always speak the truth or always lie. Do not guess 
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=analytical+reasoning+for+competitive+exams)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
 **Up next → Chapter 10: Jumbling: words, sentences & paragraphs**
 
 # Chapter 10 · Jumbling: words, sentences & paragraphs
 
 > Unscramble letter groups into words, jumbled sentence parts into a sentence, and paragraphs into a logical order.
 
-**Subject:** Reasoning · **Track:** Full Prep · **Read time:** 11 min · **Chapter 10 of 16**
+**Subject:** Reasoning · **Read time:** 11 min · **Chapter 10 of 16**
 
 Jumbling questions come in three forms: jumbled letters that make a word, jumbled parts of one sentence, and jumbled sentences of a paragraph. Each has a fixed method. For words, use letter patterns and vowels; for sentences, find the subject–verb core and connecting words; for paragraphs, find the opening sentence, the closing sentence and mandatory pairs (links that must stay together). This chapter teaches all three with worked examples and checking habits.
 
@@ -1503,13 +1584,22 @@ Learn these connector groups — they are the signposts of every jumbled paragra
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=jumbling+words+sentences+paragraphs+reasoning)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
 **Up next → Chapter 11: Data sufficiency from zero**
 
 # Chapter 11 · Data sufficiency from zero
 
 > Decide whether the given statements are enough to answer the question — without fully solving it.
 
-**Subject:** Reasoning · **Track:** Full Prep · **Read time:** 11 min · **Chapter 11 of 16**
+**Subject:** Reasoning · **Read time:** 11 min · **Chapter 11 of 16**
 
 Data sufficiency does not ask you for the answer — it asks whether the information given is enough to find a single answer. You get a question and two statements I and II. The skill is to test each statement alone, then both together, and to stop as soon as you know. This chapter teaches the standard five options, the exact checking method, and the traps that make people choose 'both needed' unnecessarily.
 
@@ -1698,7 +1788,7 @@ These two options confuse students most. Compare:
 - **B.** Only II is sufficient
 - **C.** Both together are necessary
 - **D.** Even both are not sufficient
-- **.** Either alone is sufficient
+- **E.** Either alone is sufficient
 
 **Answer: C — Both together are necessary**
 **How to solve:** I alone gives Meera = brother + 4, but brother's age is unknown → not sufficient. II alone gives brother = 16, but no link to Meera → not sufficient. Together: Meera = 16 + 4 = 20 → unique answer. So both statements together are necessary.
@@ -1709,7 +1799,7 @@ These two options confuse students most. Compare:
 - **B.** Only II is sufficient
 - **C.** Both together are necessary
 - **D.** Even both are not sufficient
-- **.** Either alone is sufficient
+- **E.** Either alone is sufficient
 
 **Answer: D — Even both are not sufficient**
 **How to solve:** I alone: x = 4 or x = −4 → cannot decide. II alone: many integers, positive and negative → cannot decide. Both: x = 4 or −4, and both are integers → still two possibilities (positive 4 and negative −4). Even together they are not sufficient. Answer: D.
@@ -1720,9 +1810,9 @@ These two options confuse students most. Compare:
 - **B.** Only II is sufficient
 - **C.** Both together are necessary
 - **D.** Even both are not sufficient
-- **.** Either alone is sufficient
+- **E.** Either alone is sufficient
 
-**Answer:  — Either alone is sufficient**
+**Answer: E — Either alone is sufficient**
 **How to solve:** I alone: a number divisible by 4 is always even (e.g., 8, 12) → definite Yes, sufficient. II alone: a number divisible by 8 is also always even → definite Yes, sufficient. Since either statement alone is sufficient, the answer is E.
 
 ### Q4. What is the two-digit number? I. The sum of its digits is 7. II. The number is a prime number.
@@ -1731,7 +1821,7 @@ These two options confuse students most. Compare:
 - **B.** Only II is sufficient
 - **C.** Both together are necessary
 - **D.** Even both are not sufficient
-- **.** Either alone is sufficient
+- **E.** Either alone is sufficient
 
 **Answer: D — Even both are not sufficient**
 **How to solve:** I alone: 16, 25, 34, 43, 52, 61, 70 → many numbers, not sufficient. II alone: 11, 13, 17, 19 … many primes, not sufficient. Together: two-digit numbers with digit sum 7 are 16, 25, 34, 43, 52, 61, 70; the primes among them are 43 and 61 — two possibilities remain. So even together they are not sufficient → D.
@@ -1742,7 +1832,7 @@ These two options confuse students most. Compare:
 - **B.** Only II is sufficient
 - **C.** Both together are necessary
 - **D.** Even both are not sufficient
-- **.** Either alone is sufficient
+- **E.** Either alone is sufficient
 
 **Answer: C — Both together are necessary**
 **How to solve:** I alone: breadth unknown → not sufficient. II alone: 2(l + b) = 36 → l + b = 18, many pairs (1,17), (2,16) … → not sufficient. Together: l = 10 → b = 8 → area = 10 × 8 = 80 cm² → unique. Both needed → C.
@@ -1753,10 +1843,19 @@ These two options confuse students most. Compare:
 - **B.** Only II is sufficient
 - **C.** Both together are necessary
 - **D.** Even both are not sufficient
-- **.** Either alone is sufficient
+- **E.** Either alone is sufficient
 
 **Answer: A — Only I is sufficient**
 **How to solve:** The question asks 'how long' (duration), not the distance. I alone gives 10 a.m. to 1 p.m. = 3 hours → sufficient. II alone gives speed only; we cannot find time without distance → not sufficient. Answer: A. (This is the trap: you do not need speed when the departure and arrival times are given.)
+
+---
+
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=data+sufficiency+reasoning+for+competitive+exams)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
 
 ---
 
@@ -1766,7 +1865,7 @@ These two options confuse students most. Compare:
 
 > Decide which conclusions logically follow from a statement — using strict logic, not opinion.
 
-**Subject:** Reasoning · **Track:** Full Prep · **Read time:** 11 min · **Chapter 12 of 16**
+**Subject:** Reasoning · **Read time:** 11 min · **Chapter 12 of 16**
 
 A statement–conclusion question gives a short statement (a fact, report or announcement) and two or more conclusions. You must decide which conclusion follows from the statement alone. 'Follows' has a strict meaning: if the statement is true, the conclusion must also be true. Your personal opinion, general knowledge or likely consequences do not count unless the statement logically forces them. This chapter builds that strict habit with clear rules and worked examples.
 
@@ -1985,13 +2084,22 @@ Some statement–conclusion questions use categorical sentences (all, some, no).
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=statement+and+conclusion+reasoning+for+competitive+exams)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
 **Up next → Chapter 13: Statement & courses of action**
 
 # Chapter 13 · Statement & courses of action
 
 > Choose actions that are practical, relevant and proportionate — reject extreme or unrelated ones.
 
-**Subject:** Reasoning · **Track:** Full Prep · **Read time:** 10 min · **Chapter 13 of 16**
+**Subject:** Reasoning · **Read time:** 10 min · **Chapter 13 of 16**
 
 A courses-of-action question gives a statement describing a problem or situation, followed by two suggested actions. You must decide which action logically follows — meaning it is a practical, relevant and proportionate step to deal with the situation. This is not about what you would personally like to do; it is about which action actually addresses the problem. Learn the tests, and the answer usually becomes obvious in one reading.
 
@@ -2189,13 +2297,22 @@ For each proposed action, ask:
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=statement+and+course+of+action+reasoning)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
 **Up next → Chapter 14: Decision making from zero**
 
 # Chapter 14 · Decision making from zero
 
 > Pick the most appropriate response to a real-life situation — lawful, practical, timely and people-first.
 
-**Subject:** Reasoning · **Track:** Full Prep · **Read time:** 10 min · **Chapter 14 of 16**
+**Subject:** Reasoning · **Read time:** 10 min · **Chapter 14 of 16**
 
 Decision making questions give you a situation and a few possible responses. You must choose the best and most appropriate course of action — the one a sensible, honest and responsible person in that position would take. There is usually one option that is lawful, practical, timely and protects people, while the others are careless, extreme, selfish or dishonest. This chapter gives a clear priority order, railway-flavoured examples, and the traps that make a wrong option look attractive.
 
@@ -2394,13 +2511,22 @@ Among the remaining serious options, choose the one that is most immediate, lawf
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=decision+making+reasoning+for+competitive+exams)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
 **Up next → Chapter 15: Maps: directions, scale & routes**
 
 # Chapter 15 · Maps: directions, scale & routes
 
 > Read map symbols and scale, find relative directions, trace routes and calculate real distances.
 
-**Subject:** Reasoning · **Track:** Full Prep · **Read time:** 10 min · **Chapter 15 of 16**
+**Subject:** Reasoning · **Read time:** 10 min · **Chapter 15 of 16**
 
 Map questions test whether you can read a simple map: its directions, symbols, scale, and positions of places. You do not need to memorise any map. You only need four skills: (1) know that on a standard map north is at the top, (2) find the direction of one place from another, (3) use the scale to convert map distance to real distance, and (4) follow a route with turns. This chapter teaches each skill with examples.
 
@@ -2485,12 +2611,19 @@ Route questions describe a person moving on a map: "walks 3 km north, turns righ
 
 Here is a small grid map. Columns A–D go from west to east; rows 1–4 go from north to south.
 
-|  | A | B | C | D |
-| --- | --- | --- | --- | --- |
-| 1 | School | — | Park | — |
-| 2 | — | Hospital | — | Market |
-| 3 | Station | — | Library | — |
-| 4 | — | Bank | — | Lake |
+|  | A | B |
+| --- | --- | --- |
+| 1 | School | — |
+| 2 | — | Hospital |
+| 3 | Station | — |
+| 4 | — | Bank |
+
+|  | C | D |
+| --- | --- | --- |
+| 1 | Park | — |
+| 2 | — | Market |
+| 3 | Library | — |
+| 4 | — | Lake |
 
 (Each grid cell is 2 km × 2 km.)
 
@@ -2610,13 +2743,22 @@ Map questions often describe symbols in words, for example: "On a map, a red cro
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=maps+direction+scale+routes+reasoning)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
 **Up next → Chapter 16: Interpretation of graphs & data**
 
 # Chapter 16 · Interpretation of graphs & data
 
 > Read tables, bar graphs, line graphs and pie charts; compute average, percentage, ratio and difference quickly.
 
-**Subject:** Reasoning · **Track:** Full Prep · **Read time:** 11 min · **Chapter 16 of 16**
+**Subject:** Reasoning · **Read time:** 11 min · **Chapter 16 of 16**
 
 Graph and data interpretation questions give you information in a table, bar chart, line graph or pie chart and ask a short calculation: total, average, percentage, ratio, difference or highest/lowest. You do not need any advanced maths — only careful reading and the percentage/ratio/average skills you already know. The marks are lost in reading the wrong column, forgetting a unit like 'in thousands', or dividing by the wrong number. This chapter shows how to read each graph type and how to solve the common question types step by step.
 
@@ -2673,9 +2815,12 @@ In a bar graph, the height (or length) of each bar represents the value. In a **
 
 **Bar graph data: Books sold by a shop in four quarters (in copies)**
 
-| Quarter | Q1 | Q2 | Q3 | Q4 |
-| --- | --- | --- | --- | --- |
-| Books sold | 120 | 150 | 180 | 210 |
+| Quarter | Books sold |
+| --- | --- |
+| Q1 | 120 |
+| Q2 | 150 |
+| Q3 | 180 |
+| Q4 | 210 |
 
 > 📝 **Worked example**
 > **Example 6.** What is the average number of books sold per quarter?
@@ -2695,9 +2840,14 @@ A line graph shows how a quantity changes over time. A rising line = increase, a
 
 **Line graph data: Temperature of a city at different times (°C)**
 
-| Time | 6 am | 9 am | 12 noon | 3 pm | 6 pm | 9 pm |
-| --- | --- | --- | --- | --- | --- | --- |
-| Temperature (°C) | 20 | 26 | 34 | 36 | 30 | 24 |
+| Time | Temperature (°C) |
+| --- | --- |
+| 6 am | 20 |
+| 9 am | 26 |
+| 12 noon | 34 |
+| 3 pm | 36 |
+| 6 pm | 30 |
+| 9 pm | 24 |
 
 > 📝 **Worked example**
 > **Example 10.** At what time was the temperature highest, and what was it?
@@ -2722,9 +2872,13 @@ A pie chart divides a whole (360° = 100%) into sectors proportional to the valu
 
 **Pie chart data: Monthly expenditure of a family = ₹36,000**
 
-| Item | Food | Rent | Education | Transport | Savings |
-| --- | --- | --- | --- | --- | --- |
-| Central angle | 120° | 90° | 60° | 45° | 45° |
+| Item | Central angle |
+| --- | --- |
+| Food | 120° |
+| Rent | 90° |
+| Education | 60° |
+| Transport | 45° |
+| Savings | 45° |
 
 Check: 120 + 90 + 60 + 45 + 45 = 360° ✓
 
@@ -2846,6 +3000,15 @@ Check: 120 + 90 + 60 + 45 + 45 = 360° ✓
 
 ---
 
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=graph+interpretation+data+interpretation+reasoning)
+- [Maths Mania — Complete Reasoning playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPt23tnesBrDFBoRGQRZd2qk)
+
+---
+
 **You have finished the Reasoning book.** Next book: [General Awareness — Zero to Top](RRB-NTPC-General-Awareness-Zero-to-Top.md). For extra mixed practice use the [Question Bank](RRB-NTPC-Question-Bank-312.md) and [Flashcards](RRB-NTPC-Flashcards-195.md).
 
-**Back to:** [All files & how to use](README.md)
+**Back to:** [All files & how to use](../README.md)

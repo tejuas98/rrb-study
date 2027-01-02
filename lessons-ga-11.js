@@ -2,9 +2,7 @@
 (window.NTPC.lessons = window.NTPC.lessons || []).push(
   {
     id: "ga-current-affairs",
-    track: "both",
     subject: "GA",
-    mustSprint: true,
     title: "Current Affairs 2026: the verified capsule",
     subtitle: "Nobel, awards, sports, summits, defence, films and the channel's high-probability list — all checked.",
     read: 14,

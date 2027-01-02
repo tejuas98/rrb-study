@@ -2,7 +2,7 @@
 
 > Mean, median, mode, range, frequency tables, chart reading and basic probability — step by step.
 
-**Subject:** Maths · **Chapter 13 of 13** · **Full Prep** · **Read time:** 11 min
+**Subject:** Maths · **Chapter 13 of 13** · **Read time:** 11 min
 
 Statistics collects, organises and summarises data. The three most important averages are the mean, median and mode; the simplest measure of spread is the range. Probability measures how likely an event is, as a number from 0 to 1. Both topics are easy marks once you learn the exact definitions and the order of steps. Every formula here is explained with an example you can copy on paper.
 
@@ -238,4 +238,13 @@ The **mean** is the sum of all observations divided by the number of observation
 
 ---
 
-**Previous chapter:** [Geometry & trigonometry from zero](maths-geometry-trig.md) · **Next chapter:** [Analogy & odd one out](reason-analogy-odd.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../README.md)
+## Optional lecture — only if stuck
+
+> **This is completely optional.** The lesson and step-by-step solutions above are enough on their own. If one topic still feels unclear, watch one lecture, then return and redo the chapter practice. Do not replace solving questions with watching videos.
+
+- [Find a free lecture for this chapter on YouTube](https://www.youtube.com/results?search_query=statistics+and+probability+for+competitive+exams)
+- [Maths Mania — Complete Arithmetic playlist](https://www.youtube.com/playlist?list=PLWoFohRKBLPvncUnyjgJctjJ02fhR30aI)
+
+---
+
+**Previous chapter:** [Geometry & trigonometry from zero](maths-geometry-trig.md) · **Next chapter:** [Analogy & odd one out](reason-analogy-odd.md) · **Subject book:** [Maths — Zero to Top](../RRB-NTPC-Maths-Zero-to-Top.md) · [All files & how to use](../../README.md)
